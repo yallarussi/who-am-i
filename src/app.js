@@ -435,8 +435,8 @@
       ctx.fillText(wordTxt, startX + wNum + gap, y + 2);
     } else {
       ctx.direction = "ltr";
-      ctx.fillText(wordTxt, startX, y + 2);
-      ctx.fillText(numTxt, startX + wWord + gap, y + 2);
+      ctx.fillText(numTxt, startX, y + 2);
+      ctx.fillText(wordTxt, startX + wNum + gap, y + 2);
     }
     ctx.direction = ar ? "rtl" : "ltr";
     ctx.textAlign = "center";
