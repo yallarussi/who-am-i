@@ -226,3 +226,9 @@ html[data-theme="light"] .tag-list.bad li{color:#8a5b06}
 }
 .brand-txt b{direction:ltr;unicode-bidi:isolate;display:inline-block}
 h1.hero-title{direction:ltr;unicode-bidi:isolate;display:block}
+
+/* ad slot: always below the card and the share row, never overlapping them */
+.ad-slot{display:flex;justify-content:center;align-items:center;margin:36px auto 8px;padding:0 16px;max-width:960px}
+.ad-slot:empty{display:none}
+.ad-inner{min-height:250px;width:300px;max-width:100%;overflow:hidden}
+.ad-slot::before{content:"";display:block}

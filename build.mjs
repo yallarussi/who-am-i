@@ -69,6 +69,15 @@ function pageMeta(q) {
   return { title: ar, desc: ar + " | " + en };
 }
 
+function adSlot() {
+  let cfg = null;
+  const p = path.join(ROOT, "ads.json");
+  if (fs.existsSync(p)) cfg = JSON.parse(fs.readFileSync(p, "utf8"));
+  if (!cfg || !cfg.key) return "";                      // no unit configured: render nothing at all
+  const src = (cfg.src || "https://bauval.org/22/") + cfg.key;
+  return `<div class="ad-slot" aria-hidden="true"><div class="ad-inner"><script>atOptions = { 'key' : '${cfg.key}', 'format' : 'iframe', 'height' : 250, 'width' : 300, 'params' : {} };<\/script><script async data-cfasync="false" src="${src}"><\/script></div></div>`;
+}
+
 function html(template, q) {
   const m = pageMeta(q);
   const url = q ? `${SITE}/q/${q.slug}/` : `${SITE}/`;
@@ -77,7 +86,8 @@ function html(template, q) {
     .replaceAll("{{DESC}}", m.desc.replace(/"/g, "&quot;"))
     .replaceAll("{{URL}}", url)
     .replaceAll("{{OGIMAGE}}", `${SITE}/og/home.png`)
-    .replaceAll("{{QUIZ}}", q ? q.slug : "");
+    .replaceAll("{{QUIZ}}", q ? q.slug : "")
+    .replaceAll("{{ADSLOT}}", adSlot());
 }
 
 function main() {
@@ -135,6 +145,12 @@ function main() {
     ...quizzes.map(q => `<url><loc>${SITE}/q/${q.slug}/</loc></url>`), "</urlset>"].join("\n");
   fs.writeFileSync(path.join(DIST, "sitemap.xml"), sitemap);
   fs.writeFileSync(path.join(DIST, "robots.txt"), `User-agent: *\nAllow: /\nSitemap: ${SITE}/sitemap.xml\n`);
+  const inKey = path.join(ROOT, "indexnow-key.txt");
+  if (fs.existsSync(inKey)) {
+    const k = fs.readFileSync(inKey, "utf8").trim();
+    if (!/^[a-f0-9]{32}$/.test(k)) { console.error("indexnow-key.txt must be 32 lowercase hex chars"); process.exit(1); }
+    fs.writeFileSync(path.join(DIST, k + ".txt"), k);
+  }
   fs.writeFileSync(path.join(DIST, "_headers"), `/assets/*\n  Cache-Control: public, max-age=31536000, immutable\n/data/*\n  Cache-Control: public, max-age=3600\n`);
   fs.writeFileSync(path.join(DIST, "404.html"), html(template, null));
 
