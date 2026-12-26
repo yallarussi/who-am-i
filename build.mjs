@@ -182,6 +182,10 @@ function main() {
   }
   fs.writeFileSync(path.join(DIST, "_headers"), `/assets/*\n  Cache-Control: public, max-age=31536000, immutable\n/data/*\n  Cache-Control: public, max-age=3600\n`);
   fs.writeFileSync(path.join(DIST, "404.html"), html(template, null));
+  // Google Search Console HTML-file ownership proof for https://whoam-i-8mt.pages.dev/
+  fs.writeFileSync(path.join(DIST, "googleead00db948172135.html"),
+    "google-site-verification: googleead00db948172135.html\n");
+
 
   const qCount = quizzes.length;
   const qn = quizzes.reduce((n, q) => n + q.questions.length, 0);
