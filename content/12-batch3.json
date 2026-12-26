@@ -1,0 +1,1515 @@
+{
+ "quizzes": [
+  {
+   "slug": "introvert-extrovert",
+   "cat": "personality",
+   "emoji": "🧩",
+   "title": {
+    "ar": "انطوائي ولا اجتماعي؟",
+    "en": "Introvert or Extrovert?"
+   },
+   "desc": {
+    "ar": "مش كل هادي انطوائي، ومش كل بيسكت خجول. ٧ أسئلة تقولك طاقتك بتيجي منين.",
+    "en": "Not everyone quiet is an introvert, and not everyone silent is shy. Seven questions on where your energy comes from."
+   },
+   "results": [
+    {
+     "id": "deep",
+     "emoji": "🌑",
+     "color": "#8b5cf6",
+     "name": {
+      "ar": "الانطوائي العميق",
+      "en": "The Deep Introvert"
+     },
+     "tagline": {
+      "ar": "لوحدك مش هروب، ده مكانك اللي بترجع فيه.",
+      "en": "Alone isn't an escape for you, it's where you recharge."
+     },
+     "desc": {
+      "ar": "الزحمة بتسحب منك، والكلام الكتير بيرجّعك مصدع. عندك عالم داخلي غني: أفكار، مشاريع، ملاحظات عن الناس محدش عارفها. المشكلة إنك ساعات تختفي عن ناس بتحبك من غير ما تقصد.",
+      "en": "Crowds drain you and too much talk leaves you with a headache. You have a rich inner world: ideas, projects, notes about people nobody knows. The problem is you sometimes vanish from people who love you without meaning to."
+     },
+     "advice": {
+      "ar": "قول للناس اللي بتختفي عنهم جملة واحدة: «أنا كويس، محتاج وقت لوحدي» — ده بيوفر عليهم القلق وعليك الأسئلة.",
+      "en": "Tell the people you vanish from one line: I'm fine, I just need time alone. It saves them the worry and you the questions."
+     },
+     "strengths": {
+      "ar": [
+       "بتفكر بعمق",
+       "بتشتغل أحسن لوحدك"
+      ],
+      "en": [
+       "You think deeply",
+       "You work better alone"
+      ]
+     },
+     "weaknesses": {
+      "ar": [
+       "بتختفي بدون سبب واضح",
+       "الزحمة بتتعبك بسرعة"
+      ],
+      "en": [
+       "You disappear without explaining",
+       "Crowds tire you fast"
+      ]
+     }
+    },
+    {
+     "id": "social-introvert",
+     "emoji": "🌗",
+     "color": "#22d3ee",
+     "name": {
+      "ar": "انطوائي بس اجتماعي",
+      "en": "Social Introvert"
+     },
+     "tagline": {
+      "ar": "بتحب الناس، وبتحتاج تسيبهم بدري.",
+      "en": "You like people, and you need to leave early."
+     },
+     "desc": {
+      "ar": "إنت بتستمتع بالقعدة وبتحب أصحابك، بس بعد ساعتين بتدور على الباب. ده مش تناقض: إنت انطوائي في الطاقة واجتماعي في الرغبة، والفرق إنك لازم تحسب التكلفة.",
+      "en": "You enjoy the gathering and love your friends, but after two hours you look for the door. Not a contradiction: introvert in energy, social in appetite, and the difference is that you have to budget the cost."
+     },
+     "advice": {
+      "ar": "خطّط الخروج قبل ما تدخل: تقول لنفسك «هقعد ساعتين»، وده بيخلي القعدة أحلى وأخف.",
+      "en": "Plan the exit before you arrive: tell yourself two hours, and the evening gets lighter."
+     },
+     "strengths": {
+      "ar": [
+       "بتوازن بين الاتنين",
+       "بتختار وقتك بعناية"
+      ],
+      "en": [
+       "You balance both",
+       "You choose your time carefully"
+      ]
+     },
+     "weaknesses": {
+      "ar": [
+       "ساعات بتسيب القعدة بدري",
+       "بتفوت حاجات كانت هتعجبك"
+      ],
+      "en": [
+       "You leave early sometimes",
+       "You miss things you would have enjoyed"
+      ]
+     }
+    },
+    {
+     "id": "ambivert",
+     "emoji": "☀️",
+     "color": "#34d399",
+     "name": {
+      "ar": "الوسط",
+      "en": "The Middle"
+     },
+     "tagline": {
+      "ar": "بتاخد من الاتنين، وبتتعب من الاتنين.",
+      "en": "You take from both, and get tired of both."
+     },
+     "desc": {
+      "ar": "إنت مرن: لو المكان فيه ناس محترمة بتبقى روح القعدة، ولو المكان مليان كلام فاضي بتسكت. ده مريح، بس بيمنعك تعرف نفسك؛ ساعات بتعمل شخصية حسب المكان.",
+      "en": "You are flexible: with good people you are the life of the room, with noise you go quiet. It is comfortable, but it keeps you from knowing yourself; sometimes you become whoever the room needs."
+     },
+     "advice": {
+      "ar": "اختار مرة واحدة القعدة اللي إنت بتحبها فعلًا وروحها لوحدك، وشوف إنت مين من غير الناس.",
+      "en": "Pick one gathering you genuinely like and go to it alone once, and see who you are without the crowd."
+     },
+     "strengths": {
+      "ar": [
+       "بتأقلم نفسك",
+       "بتفهم المكان بسرعة"
+      ],
+      "en": [
+       "You adapt",
+       "You read a room fast"
+      ]
+     },
+     "weaknesses": {
+      "ar": [
+       "مش واضح إنت مين",
+       "بتتعب من غير ما تعرف السبب"
+      ],
+      "en": [
+       "It's unclear who you are",
+       "You tire without knowing why"
+      ]
+     }
+    },
+    {
+     "id": "extro",
+     "emoji": "🔥",
+     "color": "#f59e0b",
+     "name": {
+      "ar": "الاجتماعي",
+      "en": "The Extrovert"
+     },
+     "tagline": {
+      "ar": "الكلام مع الناس هو شحن البطارية.",
+      "en": "Talking to people is how you charge."
+     },
+     "desc": {
+      "ar": "إنت بتفكر وإنت بتتكلم، وبتلاقي أفكارك أحسن وسط الناس. القعدة لوحدك طويل بتزهقك. ده مش سطحية: إنت بتشتغل بالطاقة اللي جاية من التفاعل، بس ساعات بتوافق على حاجات أكتر من وقتك.",
+      "en": "You think out loud and your ideas are better in company. Long stretches alone bore you. This is not shallowness: you run on the energy of interaction, but sometimes you say yes to more than your time allows."
+     },
+     "advice": {
+      "ar": "احجز ساعة لوحدك كل يوم، مش عقاب — ده وقت بتسمع فيه نفسك بدل ما تسمع رد فعلك.",
+      "en": "Book one hour alone every day, not as punishment — that is when you hear yourself instead of your reactions."
+     },
+     "strengths": {
+      "ar": [
+       "بتوصل للناس بسهولة",
+       "طاقتك بتحرك المكان"
+      ],
+      "en": [
+       "You reach people easily",
+       "Your energy moves a room"
+      ]
+     },
+     "weaknesses": {
+      "ar": [
+       "بتوافق على كتير",
+       "الهدوء بيزهقك"
+      ],
+      "en": [
+       "You say yes too often",
+       "Quiet bores you"
+      ]
+     }
+    }
+   ],
+   "questions": [
+    {
+     "q": {
+      "ar": "بعد يوم طويل ومحتاج ترتاح، هتعمل إيه؟",
+      "en": "After a long day, to recover you…"
+     },
+     "o": [
+      {
+       "t": {
+        "ar": "بقعد لوحدي في أوضة هادية",
+        "en": "Sit alone in a quiet room"
+       },
+       "w": {
+        "deep": 2,
+        "social-introvert": 1
+       }
+      },
+      {
+       "t": {
+        "ar": "بقعد مع واحد أو اتنين بس",
+        "en": "Sit with one or two people only"
+       },
+       "w": {
+        "social-introvert": 2,
+        "ambivert": 1
+       }
+      },
+      {
+       "t": {
+        "ar": "حسب اليوم، ساعات لوحدي وساعات مع الناس",
+        "en": "Depends on the day, sometimes alone sometimes with people"
+       },
+       "w": {
+        "ambivert": 2
+       }
+      },
+      {
+       "t": {
+        "ar": "لازم أشوف ناس، القعدة لوحدي بتزهقني",
+        "en": "I need to see people, being alone bores me"
+       },
+       "w": {
+        "extro": 2,
+        "ambivert": 1
+       }
+      }
+     ]
+    },
+    {
+     "q": {
+      "ar": "في قعدة فيها ١٠ ناس مش عارفهم، إنت…",
+      "en": "At a gathering with ten strangers, you…"
+     },
+     "o": [
+      {
+       "t": {
+        "ar": "بتقعد في الركن وبتراقب",
+        "en": "Sit in the corner and watch"
+       },
+       "w": {
+        "deep": 2,
+        "social-introvert": 1
+       }
+      },
+      {
+       "t": {
+        "ar": "بتتكلم مع واحد أو اتنين وبس",
+        "en": "Talk to one or two people only"
+       },
+       "w": {
+        "social-introvert": 2,
+        "ambivert": 1
+       }
+      },
+      {
+       "t": {
+        "ar": "بتدور على حد تعرفه وتقعد معاه",
+        "en": "Look for someone you know"
+       },
+       "w": {
+        "ambivert": 2,
+        "deep": 1
+       }
+      },
+      {
+       "t": {
+        "ar": "بتعرّف نفسك وبتفتح كلام مع أي حد",
+        "en": "Introduce yourself and start talking to anyone"
+       },
+       "w": {
+        "extro": 2,
+        "ambivert": 1
+       }
+      }
+     ]
+    },
+    {
+     "q": {
+      "ar": "لما تكون مضايق، إنت…",
+      "en": "When you're upset, you…"
+     },
+     "o": [
+      {
+       "t": {
+        "ar": "بتقفل على نفسك ومش بتتكلم",
+        "en": "Shut down and don't talk"
+       },
+       "w": {
+        "deep": 2,
+        "social-introvert": 1
+       }
+      },
+      {
+       "t": {
+        "ar": "بتتكلم مع شخص واحد بس قريب",
+        "en": "Talk to one close person only"
+       },
+       "w": {
+        "social-introvert": 2,
+        "ambivert": 1
+       }
+      },
+      {
+       "t": {
+        "ar": "بتتكلم لما حد يسأل، مش قبل كده",
+        "en": "Talk when someone asks, not before"
+       },
+       "w": {
+        "ambivert": 2
+       }
+      },
+      {
+       "t": {
+        "ar": "لازم تحكي لحد، الكلام بيريّحك",
+        "en": "Have to tell someone, talking calms me"
+       },
+       "w": {
+        "extro": 2,
+        "social-introvert": 1
+       }
+      }
+     ]
+    },
+    {
+     "q": {
+      "ar": "التليفون بيرن من رقم مش متسجل، إنت…",
+      "en": "An unknown number calls, you…"
+     },
+     "o": [
+      {
+       "t": {
+        "ar": "مش بترد أصلًا",
+        "en": "Don't answer at all"
+       },
+       "w": {
+        "deep": 2,
+        "social-introvert": 1
+       }
+      },
+      {
+       "t": {
+        "ar": "بترد بس مستعجل تخلص",
+        "en": "Answer but want it over fast"
+       },
+       "w": {
+        "social-introvert": 2,
+        "ambivert": 1
+       }
+      },
+      {
+       "t": {
+        "ar": "بترد عادي",
+        "en": "Answer normally"
+       },
+       "w": {
+        "ambivert": 2
+       }
+      },
+      {
+       "t": {
+        "ar": "بترد وبتحب تتكلم",
+        "en": "Answer and enjoy the talk"
+       },
+       "w": {
+        "extro": 2
+       }
+      }
+     ]
+    },
+    {
+     "q": {
+      "ar": "شغلك المفضل فيه…",
+      "en": "Your ideal work has…"
+     },
+     "o": [
+      {
+       "t": {
+        "ar": "مهام لوحدك ووقت طويل من غير مقاطعة",
+        "en": "Solo tasks and long uninterrupted time"
+       },
+       "w": {
+        "deep": 2,
+        "social-introvert": 1
+       }
+      },
+      {
+       "t": {
+        "ar": "شغل لوحدك بس فريق صغير قريب",
+        "en": "Solo work with a small close team"
+       },
+       "w": {
+        "social-introvert": 2,
+        "ambivert": 1
+       }
+      },
+      {
+       "t": {
+        "ar": "خليط بين الاتنين",
+        "en": "A mix of both"
+       },
+       "w": {
+        "ambivert": 2
+       }
+      },
+      {
+       "t": {
+        "ar": "اجتماعات وناس طول اليوم",
+        "en": "Meetings and people all day"
+       },
+       "w": {
+        "extro": 2
+       }
+      }
+     ]
+    },
+    {
+     "q": {
+      "ar": "لو حد قال لك «تعالى معانا النهاردة» في آخر لحظة، إنت…",
+      "en": "Someone says come out with us right now. You…"
+     },
+     "o": [
+      {
+       "t": {
+        "ar": "بتقول لأ، محتاج أعرف قبلها بيوم",
+        "en": "Say no, I need a day's notice"
+       },
+       "w": {
+        "deep": 2,
+        "social-introvert": 1
+       }
+      },
+      {
+       "t": {
+        "ar": "بتفكر كتير وبعدين بتقرر",
+        "en": "Think hard, then decide"
+       },
+       "w": {
+        "social-introvert": 2,
+        "ambivert": 1
+       }
+      },
+      {
+       "t": {
+        "ar": "بتقول تمام لو مش تعبان",
+        "en": "Say yes if I'm not tired"
+       },
+       "w": {
+        "ambivert": 2
+       }
+      },
+      {
+       "t": {
+        "ar": "بتقول تمام على طول",
+        "en": "Say yes immediately"
+       },
+       "w": {
+        "extro": 2,
+        "ambivert": 1
+       }
+      }
+     ]
+    },
+    {
+     "q": {
+      "ar": "بعد قعدة حلوة، بتحس إنك…",
+      "en": "After a good gathering, you feel…"
+     },
+     "o": [
+      {
+       "t": {
+        "ar": "محتاج يوم كامل لاستعادة طاقتي",
+        "en": "Need a whole day to recover"
+       },
+       "w": {
+        "deep": 2,
+        "social-introvert": 1
+       }
+      },
+      {
+       "t": {
+        "ar": "مبسوط وتعبان في نفس الوقت",
+        "en": "Happy and tired at once"
+       },
+       "w": {
+        "social-introvert": 2,
+        "ambivert": 1
+       }
+      },
+      {
+       "t": {
+        "ar": "مبسوط وعادي",
+        "en": "Happy and normal"
+       },
+       "w": {
+        "ambivert": 2,
+        "extro": 1
+       }
+      },
+      {
+       "t": {
+        "ar": "مشحون وعايز أكمل",
+        "en": "Charged and want more"
+       },
+       "w": {
+        "extro": 2
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "mental-age",
+   "cat": "fun",
+   "emoji": "🧠",
+   "title": {
+    "ar": "اختبار العمر العقلي",
+    "en": "Mental Age Test"
+   },
+   "desc": {
+    "ar": "عمرك في البطاقة حاجة، وعمرك في دماغك حاجة تانية. ٧ أسئلة تقولك إنت عايش في أنهي سن.",
+    "en": "Your ID says one age, your head says another. Seven questions on the age you actually live at."
+   },
+   "results": [
+    {
+     "id": "kid",
+     "emoji": "🧸",
+     "color": "#f472b6",
+     "name": {
+      "ar": "طفل",
+      "en": "The Kid"
+     },
+     "tagline": {
+      "ar": "بتفضل تسأل «ليه» عن كل حاجة.",
+      "en": "You still ask why about everything."
+     },
+     "desc": {
+      "ar": "الفضول عندك لسه زي ما هو: بتضحك على حاجات بسيطة، وبتزهق من الروتين بسرعة، وبتكتشف حاجات الناس عدّت جانبها من زمان. ده مش سذاجة، ده إنك لسه بتشوف الدنيا بشكل حلو.",
+      "en": "Your curiosity is intact: simple things make you laugh, routine bores you fast, and you notice what everyone else walked past years ago. Not naivety — you still see the world in colour."
+     },
+     "advice": {
+      "ar": "خلي الطفل ده يظهر أكتر مع الناس اللي بتحبها، مش بس لما تكون لوحدك.",
+      "en": "Let that kid out more often with people you love, not only when you're alone."
+     },
+     "strengths": {
+      "ar": [
+       "فضول عالي",
+       "بتضحك بسهولة"
+      ],
+      "en": [
+       "High curiosity",
+       "You laugh easily"
+      ]
+     },
+     "weaknesses": {
+      "ar": [
+       "بتزهق بسرعة",
+       "ساعات مش بتاخد الحاجات بجدية"
+      ],
+      "en": [
+       "You get bored fast",
+       "You sometimes don't take things seriously"
+      ]
+     }
+    },
+    {
+     "id": "teen",
+     "emoji": "🎧",
+     "color": "#a78bfa",
+     "name": {
+      "ar": "مراهق",
+      "en": "The Teenager"
+     },
+     "tagline": {
+      "ar": "بتتحمس بسرعة، وبتتكسف من نفسك بعدها.",
+      "en": "You get excited fast, then cringe at yourself."
+     },
+     "desc": {
+      "ar": "إنت عايش في سن الحماس والتقلب: مود بيتغير في نص يوم، رأي بيتغير بعد نقاش، وحماس لحاجة جديدة بيكمل أسبوعين. ده مش عيب، دي طاقة لسه بتدور على شكل.",
+      "en": "You live at the age of enthusiasm and swings: a mood that changes mid-day, an opinion that flips after one argument, a new obsession that lasts two weeks. Not a flaw — energy still looking for a shape."
+     },
+     "advice": {
+      "ar": "قبل ما تبدأ حاجة جديدة، اسأل نفسك: هعملها كمان شهر؟ لو الإجابة لأ، خدها كهواية مش كمشروع.",
+      "en": "Before starting something new, ask: will I still be doing this in a month? If not, take it as a hobby, not a project."
+     },
+     "strengths": {
+      "ar": [
+       "طاقة عالية",
+       "بتجرب حاجات كتير"
+      ],
+      "en": [
+       "High energy",
+       "You try many things"
+      ]
+     },
+     "weaknesses": {
+      "ar": [
+       "بتسيب الحاجات في النص",
+       "بتتأثر بسرعة"
+      ],
+      "en": [
+       "You drop things halfway",
+       "You're easily swayed"
+      ]
+     }
+    },
+    {
+     "id": "adult",
+     "emoji": "🏠",
+     "color": "#34d399",
+     "name": {
+      "ar": "راشد",
+      "en": "The Adult"
+     },
+     "tagline": {
+      "ar": "بتوازن بين اللي عايزه واللي لازم.",
+      "en": "You balance what you want with what's needed."
+     },
+     "desc": {
+      "ar": "إنت بتفكر في بكرة، وبتخطط للمصاريف، وبتقول «خلاص مش مهم» للحاجات اللي مش مستاهلة. الناس بتحس إنك كبير في تصرفاتك، وده مريح ليهم ومرهق ليك ساعات.",
+      "en": "You think about tomorrow, plan the money, and let go of things that don't matter. People feel you act older than you are, which is comfortable for them and tiring for you sometimes."
+     },
+     "advice": {
+      "ar": "سيب لنفسك يوم في الشهر تعمل فيه حاجة ملهاش فايدة، ده اللي بيخلي الرشد مستمر.",
+      "en": "Keep one day a month for something completely pointless. That is what makes adulthood sustainable."
+     },
+     "strengths": {
+      "ar": [
+       "مسؤول",
+       "بتخطط صح"
+      ],
+      "en": [
+       "Responsible",
+       "You plan well"
+      ]
+     },
+     "weaknesses": {
+      "ar": [
+       "بتشيل هم أكتر من اللازم",
+       "بتنسى تستمتع"
+      ],
+      "en": [
+       "You carry more worry than needed",
+       "You forget to enjoy"
+      ]
+     }
+    },
+    {
+     "id": "wise",
+     "emoji": "🕯️",
+     "color": "#f59e0b",
+     "name": {
+      "ar": "حكيم",
+      "en": "The Old Soul"
+     },
+     "tagline": {
+      "ar": "بتبص للدنيا من بعيد، وبتحس إنك شفت كتير.",
+      "en": "You look at the world from a distance, as if you've seen a lot."
+     },
+     "desc": {
+      "ar": "إنت بتفكر في المعنى، وبتزهق من الكلام السطحي، وبتلاقي راحتك في الهدوء والكتب والناس القليلة اللي بتفهمك. المشكلة إن الحكمة دي بتحبسك ساعات في مكان مش عايز تتحرك منه.",
+      "en": "You think about meaning, tire of small talk, and find rest in quiet, books and the few people who get you. The catch is that this wisdom sometimes locks you in a place you won't move from."
+     },
+     "advice": {
+      "ar": "جرّب حاجة جديدة كل شهر من غير ما تحتاج تكون مفيدة — الحكمة مش كلها تفكير، فيها تجربة كمان.",
+      "en": "Try one new thing a month that doesn't have to be useful — wisdom isn't all thinking, some of it is doing."
+     },
+     "strengths": {
+      "ar": [
+       "بتشوف الصورة الكبيرة",
+       "هادي في الأزمات"
+      ],
+      "en": [
+       "You see the bigger picture",
+       "Calm in a crisis"
+      ]
+     },
+     "weaknesses": {
+      "ar": [
+       "بتتجاهل المتعة البسيطة",
+       "ساعات بتبعد عن الناس"
+      ],
+      "en": [
+       "You skip simple pleasures",
+       "You drift away from people"
+      ]
+     }
+    }
+   ],
+   "questions": [
+    {
+     "q": {
+      "ar": "لقيت مبلغ صغير زيادة آخر الشهر، هتعمل بيه إيه؟",
+      "en": "You find a little extra money at month's end. You…"
+     },
+     "o": [
+      {
+       "t": {
+        "ar": "هصرفه على حاجة نفسي فيها على طول",
+        "en": "Spend it on something I want right now"
+       },
+       "w": {
+        "kid": 2,
+        "teen": 1
+       }
+      },
+      {
+       "t": {
+        "ar": "هحوش نصه وأصرف نصه",
+        "en": "Save half, spend half"
+       },
+       "w": {
+        "teen": 2,
+        "adult": 1
+       }
+      },
+      {
+       "t": {
+        "ar": "هحوشه، ممكن أحتاجه",
+        "en": "Save it, I might need it"
+       },
+       "w": {
+        "adult": 2,
+        "wise": 1
+       }
+      },
+      {
+       "t": {
+        "ar": "هديه لحد محتاجه أو أشتري كتاب بيه",
+        "en": "Give it to someone who needs it, or buy a book"
+       },
+       "w": {
+        "wise": 2,
+        "adult": 1
+       }
+      }
+     ]
+    },
+    {
+     "q": {
+      "ar": "قعدة فيها كلام عن السياسة والاقتصاد، إنت…",
+      "en": "A gathering turns to politics and the economy. You…"
+     },
+     "o": [
+      {
+       "t": {
+        "ar": "بزهق وبفتح موضوع تاني",
+        "en": "Get bored and change the subject"
+       },
+       "w": {
+        "kid": 2
+       }
+      },
+      {
+       "t": {
+        "ar": "بقول رأيي بسرعة وبعدين أسمع",
+        "en": "Say my view fast, then listen"
+       },
+       "w": {
+        "teen": 2,
+        "adult": 1
+       }
+      },
+      {
+       "t": {
+        "ar": "بسمع وبشارك برأي متوازن",
+        "en": "Listen and share a balanced view"
+       },
+       "w": {
+        "adult": 2
+       }
+      },
+      {
+       "t": {
+        "ar": "بسمع أكتر من ما بتكلم، وبفكر في اللي ورا الكلام",
+        "en": "Listen more than I talk, and think about what's underneath"
+       },
+       "w": {
+        "wise": 2,
+        "adult": 1
+       }
+      }
+     ]
+    },
+    {
+     "q": {
+      "ar": "حاجة اتكسرت في بيتك، إنت…",
+      "en": "Something breaks at home. You…"
+     },
+     "o": [
+      {
+       "t": {
+        "ar": "بزعل شوية وبعدين بنسى",
+        "en": "Get upset a bit, then forget"
+       },
+       "w": {
+        "kid": 2
+       }
+      },
+      {
+       "t": {
+        "ar": "بحاول أصلحها بنفسي وبعمل مشكلة أكبر",
+        "en": "Try to fix it myself and make it worse"
+       },
+       "w": {
+        "teen": 2
+       }
+      },
+      {
+       "t": {
+        "ar": "بشوف إصلاحها بكام وبصلحها",
+        "en": "Check the cost and get it fixed"
+       },
+       "w": {
+        "adult": 2
+       }
+      },
+      {
+       "t": {
+        "ar": "بفكر إن الحاجات بتتكسر وبتتغير، وبتصرف عادي",
+        "en": "Think things break and get replaced, and move on"
+       },
+       "w": {
+        "wise": 2
+       }
+      }
+     ]
+    },
+    {
+     "q": {
+      "ar": "خطة نهاية الأسبوع، إنت…",
+      "en": "Your weekend plan is…"
+     },
+     "o": [
+      {
+       "t": {
+        "ar": "مفيش خطة، هنشوف",
+        "en": "No plan, we'll see"
+       },
+       "w": {
+        "kid": 2,
+        "teen": 1
+       }
+      },
+      {
+       "t": {
+        "ar": "خروج مع أصحابي",
+        "en": "Out with friends"
+       },
+       "w": {
+        "teen": 2
+       }
+      },
+      {
+       "t": {
+        "ar": "حاجات البيت والشغل اللي فاضل",
+        "en": "House stuff and leftover work"
+       },
+       "w": {
+        "adult": 2
+       }
+      },
+      {
+       "t": {
+        "ar": "وقت هادي لوحدي أو مع كتاب",
+        "en": "Quiet time alone or with a book"
+       },
+       "w": {
+        "wise": 2,
+        "adult": 1
+       }
+      }
+     ]
+    },
+    {
+     "q": {
+      "ar": "حد اختلف معاك بحدّة، إنت…",
+      "en": "Someone argues with you sharply. You…"
+     },
+     "o": [
+      {
+       "t": {
+        "ar": "بزعل وبقفل",
+        "en": "Get hurt and shut down"
+       },
+       "w": {
+        "kid": 2
+       }
+      },
+      {
+       "t": {
+        "ar": "برد بنفس الحدة",
+        "en": "Answer with the same heat"
+       },
+       "w": {
+        "teen": 2
+       }
+      },
+      {
+       "t": {
+        "ar": "بهدي النقاش وبوضح وجهة نظري",
+        "en": "Calm it down and explain my view"
+       },
+       "w": {
+        "adult": 2
+       }
+      },
+      {
+       "t": {
+        "ar": "بسيب النقاش، مش كل خلاف محتاج رد",
+        "en": "Let it go, not every argument needs an answer"
+       },
+       "w": {
+        "wise": 2,
+        "adult": 1
+       }
+      }
+     ]
+    },
+    {
+     "q": {
+      "ar": "حلمك دلوقتي…",
+      "en": "Your dream right now is…"
+     },
+     "o": [
+      {
+       "t": {
+        "ar": "حاجة كبيرة ومش واقعية وخلاص",
+        "en": "Something big and unrealistic, whatever"
+       },
+       "w": {
+        "kid": 2
+       }
+      },
+      {
+       "t": {
+        "ar": "حاجة متغيرة كل شهر",
+        "en": "Something that changes every month"
+       },
+       "w": {
+        "teen": 2
+       }
+      },
+      {
+       "t": {
+        "ar": "حاجة واضحة وشغال عليها",
+        "en": "Something clear I'm working on"
+       },
+       "w": {
+        "adult": 2
+       }
+      },
+      {
+       "t": {
+        "ar": "إن الناس اللي حواليا يبقوا كويسين",
+        "en": "That the people around me are all right"
+       },
+       "w": {
+        "wise": 2,
+        "adult": 1
+       }
+      }
+     ]
+    },
+    {
+     "q": {
+      "ar": "لما تفكر في السنين اللي فاتت، إحساسك…",
+      "en": "Thinking about the past few years, you feel…"
+     },
+     "o": [
+      {
+       "t": {
+        "ar": "ذكريات حلوة وبس",
+        "en": "Mostly good memories"
+       },
+       "w": {
+        "kid": 2
+       }
+      },
+      {
+       "t": {
+        "ar": "حاجات كتير كنت هعملها غير كده",
+        "en": "Lots I would do differently"
+       },
+       "w": {
+        "teen": 2,
+        "adult": 1
+       }
+      },
+      {
+       "t": {
+        "ar": "إني اتعلمت وحاجات اتحسنت",
+        "en": "I learned, things improved"
+       },
+       "w": {
+        "adult": 2
+       }
+      },
+      {
+       "t": {
+        "ar": "إني بقيت أفهم الناس والدنيا أكتر",
+        "en": "I understand people and the world better now"
+       },
+       "w": {
+        "wise": 2
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "emotional-iq",
+   "cat": "self",
+   "emoji": "💡",
+   "title": {
+    "ar": "اختبار الذكاء العاطفي",
+    "en": "Emotional Intelligence Test"
+   },
+   "desc": {
+    "ar": "الذكاء العاطفي مش إنك تبقى طيب — إنك تفهم اللي جواك وجوا غيرك. ٧ أسئلة تقيسه.",
+    "en": "Emotional intelligence isn't being nice — it's reading what's inside you and other people. Seven questions that measure it."
+   },
+   "results": [
+    {
+     "id": "reader",
+     "emoji": "🔍",
+     "color": "#8b5cf6",
+     "name": {
+      "ar": "قارئ المشاعر",
+      "en": "The Reader"
+     },
+     "tagline": {
+      "ar": "بتشوف اللي حد حاسس بيه قبل ما يقول.",
+      "en": "You see what someone feels before they say it."
+     },
+     "desc": {
+      "ar": "إنت بتقرا نبرة الصوت والوش والهدوء اللي بيبقى فيه معنى. ده بيخليك شخص الناس بترتاح له، بس بيعمل حاجة تانية: بتشيل إحساس غيرك وتحسبه مسؤوليتك، وده بيتعبك.",
+      "en": "You read tone, faces, and the kind of silence that means something. It makes people relax around you, and it does one other thing: you pick up other people's feelings and treat them as your responsibility, which wears you out."
+     },
+     "advice": {
+      "ar": "مش كل إحساس حد حاسس بيه محتاج منك حل. اسأله: عايز حد يسمعك ولا عايز مساعدة؟",
+      "en": "Not every feeling someone has needs you to fix it. Ask: do you want me to listen, or do you want help?"
+     },
+     "strengths": {
+      "ar": [
+       "بتفهم من غير كلام",
+       "بتطمّن الناس"
+      ],
+      "en": [
+       "You understand without words",
+       "You put people at ease"
+      ]
+     },
+     "weaknesses": {
+      "ar": [
+       "بتشيل هم غيرك",
+       "بتنسى إحساسك إنت"
+      ],
+      "en": [
+       "You carry others' worry",
+       "You forget your own feelings"
+      ]
+     }
+    },
+    {
+     "id": "balanced",
+     "emoji": "⚖️",
+     "color": "#22d3ee",
+     "name": {
+      "ar": "المتوازن",
+      "en": "The Balanced One"
+     },
+     "tagline": {
+      "ar": "بتحس، وبتفكر، وبين الاتنين بتقرر.",
+      "en": "You feel, you think, and decide between the two."
+     },
+     "desc": {
+      "ar": "إنت بتعرف تسمّي إحساسك، وبتعرف تفرّق بين إن حد ضايقك وإن حد قال حاجة ناقصة. ده مش موهبة، ده حاجة اتعلمتها من مواقف عدّت عليك، وهي اللي بتخليك ثابت.",
+      "en": "You can name what you feel and tell the difference between someone hurting you and someone simply saying something incomplete. Not a talent — something you learned from situations you went through, and it is what keeps you steady."
+     },
+     "advice": {
+      "ar": "كمّل، وحاول تقول إحساسك بصوت عالي قبل ما تحتاجه — الكلام عن الإحساس بيخليه أوضح.",
+      "en": "Keep going, and try saying your feeling out loud before you need to — naming it makes it clearer."
+     },
+     "strengths": {
+      "ar": [
+       "بتسمّي إحساسك",
+       "بتفصل بين الفعل والنوايا"
+      ],
+      "en": [
+       "You name your feelings",
+       "You separate action from intent"
+      ]
+     },
+     "weaknesses": {
+      "ar": [
+       "ساعات بتحلل بدل ما تحس",
+       "بتأجل الرد لحد ما تفكر"
+      ],
+      "en": [
+       "You sometimes analyze instead of feeling",
+       "You delay your response to think"
+      ]
+     }
+    },
+    {
+     "id": "direct",
+     "emoji": "🎯",
+     "color": "#f59e0b",
+     "name": {
+      "ar": "المباشر",
+      "en": "The Direct One"
+     },
+     "tagline": {
+      "ar": "بتقول الحقيقة، وبعدين بتلاقي الناس زعلانة.",
+      "en": "You tell the truth, then find people upset."
+     },
+     "desc": {
+      "ar": "عندك نية كويسة وبتقول اللي شايفه، بس بتقول الحاجة من غير ما تحسب اللي قدامك هيسمعها إزاي. ده مش قسوة، ده إنك بتبص للحقيقة أكتر من الشكل اللي هتوصل بيه.",
+      "en": "Your intentions are good and you say what you see, but you say it without working out how the other person will hear it. Not cruelty — you look at the truth more than the shape it arrives in."
+     },
+     "advice": {
+      "ar": "قبل ما تقول حاجة صعبة، اسأل نفسك سؤال واحد: لو حد قالهالي أنا، هسمعها إزاي؟",
+      "en": "Before saying something hard, ask one question: if someone said this to me, how would I hear it?"
+     },
+     "strengths": {
+      "ar": [
+       "صادق وواضح",
+       "مش بتلف وتدور"
+      ],
+      "en": [
+       "Honest and clear",
+       "You don't go around things"
+      ]
+     },
+     "weaknesses": {
+      "ar": [
+       "الكلام بيوصلك غلط",
+       "ساعات بتجرح من غير قصد"
+      ],
+      "en": [
+       "Your words land wrong",
+       "You sometimes hurt without meaning to"
+      ]
+     }
+    },
+    {
+     "id": "reactive",
+     "emoji": "🌪️",
+     "color": "#ef4444",
+     "name": {
+      "ar": "المنفعل",
+      "en": "The Reactive One"
+     },
+     "tagline": {
+      "ar": "بتحس بسرعة، وبتتصرف أسرع.",
+      "en": "You feel fast, and act faster."
+     },
+     "desc": {
+      "ar": "إحساسك بيوصل قبل ما تفكر، فبترد في اللحظة. ده بيخليك صادق في رد فعلك، بس بيخليك ساعات تقول أو تعمل حاجة مش إنت اللي عايزها. الحل مش إنك تبقى بارد، الحل مسافة صغيرة بين الإحساس والفعل.",
+      "en": "Feelings arrive before thought, so you answer in the moment. It keeps your reactions honest, and sometimes makes you say or do something you didn't intend. The fix isn't becoming cold, it's a small gap between feeling and acting."
+     },
+     "advice": {
+      "ar": "جرّب مرة واحدة: خد نفس واحد قبل ما ترد على حاجة ضايقتك، وبعدها شوف الفرق.",
+      "en": "Try once: take one breath before answering something that stung, and see the difference."
+     },
+     "strengths": {
+      "ar": [
+       "صادق في رد فعلك",
+       "الناس عارفة إنت فين"
+      ],
+      "en": [
+       "Your reactions are honest",
+       "People know where you stand"
+      ]
+     },
+     "weaknesses": {
+      "ar": [
+       "بتقول حاجات مش قاصدها",
+       "ساعات بتخسر مواقف كانت هتتحل"
+      ],
+      "en": [
+       "You say things you don't mean",
+       "You lose situations that could have been fixed"
+      ]
+     }
+    }
+   ],
+   "questions": [
+    {
+     "q": {
+      "ar": "صاحبك بيقول «أنا كويس» بصوت مش مقنع، إنت…",
+      "en": "A friend says I'm fine in a voice that isn't fine. You…"
+     },
+     "o": [
+      {
+       "t": {
+        "ar": "بتحس إنه مش كويس وبسأله تاني لوحده",
+        "en": "Sense it's not true and ask again, alone"
+       },
+       "w": {
+        "reader": 2,
+        "balanced": 1
+       }
+      },
+      {
+       "t": {
+        "ar": "بسأله لو محتاج يتكلم وبسيبه يقرر",
+        "en": "Ask if he wants to talk and let him decide"
+       },
+       "w": {
+        "balanced": 2,
+        "reader": 1
+       }
+      },
+      {
+       "t": {
+        "ar": "بصدق الكلام وبكمّل",
+        "en": "Take it at face value and move on"
+       },
+       "w": {
+        "direct": 2
+       }
+      },
+      {
+       "t": {
+        "ar": "بزعل إنه مش بيقولي وبتخانق",
+        "en": "Get upset that he's hiding it and push"
+       },
+       "w": {
+        "reactive": 2
+       }
+      }
+     ]
+    },
+    {
+     "q": {
+      "ar": "حد انتقد شغلك قدام ناس، إنت…",
+      "en": "Someone criticizes your work in front of others. You…"
+     },
+     "o": [
+      {
+       "t": {
+        "ar": "بسمع، وبعدين أرد على الجزء اللي فيه حق",
+        "en": "Listen, then answer the part that's fair"
+       },
+       "w": {
+        "balanced": 2,
+        "reader": 1
+       }
+      },
+      {
+       "t": {
+        "ar": "بحس بالحرج وبسكت لحد ما أخرج",
+        "en": "Feel embarrassed, stay quiet until it's over"
+       },
+       "w": {
+        "reader": 2,
+        "balanced": 1
+       }
+      },
+      {
+       "t": {
+        "ar": "برد في نفس اللحظة وبوضح إنه غلط",
+        "en": "Answer on the spot and correct them"
+       },
+       "w": {
+        "direct": 2
+       }
+      },
+      {
+       "t": {
+        "ar": "بتعصب وبقول حاجة قوية",
+        "en": "Get angry and say something strong"
+       },
+       "w": {
+        "reactive": 2,
+        "direct": 1
+       }
+      }
+     ]
+    },
+    {
+     "q": {
+      "ar": "إحساسك دلوقتي، تقدر تسميه؟",
+      "en": "Your feeling right now — can you name it?"
+     },
+     "o": [
+      {
+       "t": {
+        "ar": "أيوه، وبعرف سببه",
+        "en": "Yes, and I know why"
+       },
+       "w": {
+        "balanced": 2,
+        "reader": 1
+       }
+      },
+      {
+       "t": {
+        "ar": "أيوه بس مش عارف سببه بالظبط",
+        "en": "Yes, but not exactly why"
+       },
+       "w": {
+        "reader": 2,
+        "balanced": 1
+       }
+      },
+      {
+       "t": {
+        "ar": "مش بفكر في الإحساس كتير",
+        "en": "I don't think about feelings much"
+       },
+       "w": {
+        "direct": 2
+       }
+      },
+      {
+       "t": {
+        "ar": "مش عارف، بيتغير بسرعة",
+        "en": "I don't know, it changes fast"
+       },
+       "w": {
+        "reactive": 2
+       }
+      }
+     ]
+    },
+    {
+     "q": {
+      "ar": "في خلاف بين اتنين من أصحابك، إنت…",
+      "en": "Two friends are in a fight. You…"
+     },
+     "o": [
+      {
+       "t": {
+        "ar": "بتسمع للاتنين وبتحاول تفهم كل واحد فيهم",
+        "en": "Hear both and try to understand each"
+       },
+       "w": {
+        "reader": 2,
+        "balanced": 1
+       }
+      },
+      {
+       "t": {
+        "ar": "بتقول رأيك بصراحة في مين غلط",
+        "en": "Say plainly who is wrong"
+       },
+       "w": {
+        "direct": 2
+       }
+      },
+      {
+       "t": {
+        "ar": "بتبعد، مش خلافي",
+        "en": "Stay out of it, it's not mine"
+       },
+       "w": {
+        "balanced": 2
+       }
+      },
+      {
+       "t": {
+        "ar": "بتزعل وبتنفعل معاهم",
+        "en": "Get upset and react with them"
+       },
+       "w": {
+        "reactive": 2
+       }
+      }
+     ]
+    },
+    {
+     "q": {
+      "ar": "لما تغلط في حق حد، إنت…",
+      "en": "When you wrong someone, you…"
+     },
+     "o": [
+      {
+       "t": {
+        "ar": "بتعتذر بسرعة وبتحاول تصلح",
+        "en": "Apologize quickly and try to fix it"
+       },
+       "w": {
+        "balanced": 2,
+        "reader": 1
+       }
+      },
+      {
+       "t": {
+        "ar": "بتفكر الأول في اللي حصل وبعدين بتعتذر",
+        "en": "Think it through first, then apologize"
+       },
+       "w": {
+        "reader": 2,
+        "balanced": 1
+       }
+      },
+      {
+       "t": {
+        "ar": "بتعتذر بس مش بحب أتكلم في الموضوع",
+        "en": "Apologize but don't want to discuss it"
+       },
+       "w": {
+        "direct": 2
+       }
+      },
+      {
+       "t": {
+        "ar": "بتعتذر وبعدين بزعل إنه لسه زعلان",
+        "en": "Apologize, then get upset that they're still upset"
+       },
+       "w": {
+        "reactive": 2
+       }
+      }
+     ]
+    },
+    {
+     "q": {
+      "ar": "حد بيحكي لك مشكلة، إنت…",
+      "en": "Someone tells you their problem. You…"
+     },
+     "o": [
+      {
+       "t": {
+        "ar": "بتسمع للآخر وبعدين تسأله عايز إيه",
+        "en": "Listen to the end, then ask what they need"
+       },
+       "w": {
+        "balanced": 2,
+        "reader": 1
+       }
+      },
+      {
+       "t": {
+        "ar": "بتحس معاه وبتبان في وشك",
+        "en": "Feel it with them and it shows"
+       },
+       "w": {
+        "reader": 2
+       }
+      },
+      {
+       "t": {
+        "ar": "بتديله حلول على طول",
+        "en": "Give solutions right away"
+       },
+       "w": {
+        "direct": 2
+       }
+      },
+      {
+       "t": {
+        "ar": "بتنرفز منه لو المشكلة مكررة",
+        "en": "Get frustrated if the problem repeats"
+       },
+       "w": {
+        "reactive": 2
+       }
+      }
+     ]
+    },
+    {
+     "q": {
+      "ar": "قرار مهم وإنت متوتر، إنت…",
+      "en": "A big decision while you're tense. You…"
+     },
+     "o": [
+      {
+       "t": {
+        "ar": "بتستنى لحد ما تهدى وبعدين تقرر",
+        "en": "Wait until you're calm, then decide"
+       },
+       "w": {
+        "balanced": 2
+       }
+      },
+      {
+       "t": {
+        "ar": "بتكتب إحساسك الأول وبعدين تقرر",
+        "en": "Write the feeling down, then decide"
+       },
+       "w": {
+        "reader": 2,
+        "balanced": 1
+       }
+      },
+      {
+       "t": {
+        "ar": "بتقرر على طول، التوتر مش هيغير حاجة",
+        "en": "Decide now, tension changes nothing"
+       },
+       "w": {
+        "direct": 2
+       }
+      },
+      {
+       "t": {
+        "ar": "بتقرر بسرعة وبتندم بعدين",
+        "en": "Decide fast and regret later"
+       },
+       "w": {
+        "reactive": 2,
+        "direct": 1
+       }
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
