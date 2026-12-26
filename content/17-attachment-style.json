@@ -1,0 +1,493 @@
+{
+ "quizzes": [
+  {
+   "slug": "attachment-style",
+   "cat": "love",
+   "emoji": "🧷",
+   "title": {
+    "ar": "إنت بتحب إزاي؟",
+    "en": "How Do You Attach?"
+   },
+   "desc": {
+    "ar": "طريقة حبك مش مزاج، دي حاجة اتعلمتها بدري. ٧ أسئلة تقولك إنت قريب، ولا خايف، ولا بتبعد أول ما تقرب.",
+    "en": "The way you love isn't a mood, it's something you learned early. Seven questions on whether you move close, get scared, or pull away the moment it gets real."
+   },
+   "results": [
+    {
+     "id": "secure",
+     "emoji": "🌿",
+     "color": "#22c55e",
+     "name": {
+      "ar": "قريب ومرتاح",
+      "en": "Close and Steady"
+     },
+     "tagline": {
+      "ar": "بتحب من غير ما تخاف تفقد نفسك.",
+      "en": "You love without fearing you'll lose yourself."
+     },
+     "desc": {
+      "ar": "بتقدر تقول «وحشتني» من غير ما تحس إنك ضعيف، وبتقدر تقعد لوحدك من غير ما تحس إنك متروك. لما يحصل خلاف بتتكلم مش بتختفي ومش بتتمسك. ده مش لأنك محظوظ، ده لأنك اتعلمت إن القرب مش خطر.",
+      "en": "You can say you missed someone without feeling weak, and be alone without feeling abandoned. In conflict you talk instead of vanishing or clinging. Not because you're lucky, but because you learned that closeness isn't a threat."
+     },
+     "advice": {
+      "ar": "أكبر خطر عليك إنك تفترض إن كل الناس بتشتغل زيك. اسأل شريكك إيه اللي بيطمنه بدل ما تفتكر إنه عارف.",
+      "en": "Your biggest risk is assuming everyone works like you. Ask your partner what reassures them instead of assuming they know."
+     },
+     "strengths": {
+      "ar": [
+       "بتعرف تطلب اللي محتاجه",
+       "الخلاف مش بيهددك"
+      ],
+      "en": [
+       "You can ask for what you need",
+       "Conflict doesn't threaten you"
+      ]
+     },
+     "weaknesses": {
+      "ar": [
+       "ساعات بتستغرب ليه غيرك بيتعب في حاجات سهلة عندك",
+       "بتسيب مساحة زيادة لما حد محتاج طمأنة"
+      ],
+      "en": [
+       "You're puzzled by what others find hard",
+       "You give space when someone needs reassurance"
+      ]
+     }
+    },
+    {
+     "id": "anxious",
+     "emoji": "🌊",
+     "color": "#f59e0b",
+     "name": {
+      "ar": "قريب أوي وخايف",
+      "en": "Close and Anxious"
+     },
+     "tagline": {
+      "ar": "بتحب بجدية، وبتخاف من أول علامة بعد.",
+      "en": "You love hard, and panic at the first sign of distance."
+     },
+     "desc": {
+      "ar": "لما حد يبقى مهم عندك، بتبدأ تراقب: بيرد بسرعة؟ بيتكلم بنفس الطريقة؟ لو حسيت بأي برود بتفضل تفكر فيه للساعة ٣ الصبح. مش لأنك مش واثق فيهم، ده لأن القرب عندك حاجة لازم تتأكد منها كل شوية. المشكلة إن التأكد ده بيرعب الناس اللي بتحبهم.",
+      "en": "Once someone matters, you start monitoring: do they reply fast, talk the same way? Any coldness and you're still on it at 3am. Not because you don't trust them, but because closeness is something you have to keep checking. The problem is that checking scares the people you love."
+     },
+     "advice": {
+      "ar": "بدل «إنت ليه كده؟»، قول «وحشتني، عايز نتكلم شوية». الأول بيحاسب، والتاني بيطلب. نفس الاحتياج، نتيجة مختلفة تماماً.",
+      "en": "Instead of 'why are you like this', say 'I miss you, can we talk a bit'. The first accuses, the second asks. Same need, completely different result."
+     },
+     "strengths": {
+      "ar": [
+       "بتحب بعمق وبجدية",
+       "بتلقط أي تغيّر في اللي قدامك"
+      ],
+      "en": [
+       "You love deeply and seriously",
+       "You notice any shift in the other person"
+      ]
+     },
+     "weaknesses": {
+      "ar": [
+       "بتفكر كتير في تفسيرات مش موجودة",
+       "ساعات بتحتاج طمأنة أكتر من قدرة حد يعطيها"
+      ],
+      "en": [
+       "You invent explanations that aren't there",
+       "You sometimes need more reassurance than someone can give"
+      ]
+     }
+    },
+    {
+     "id": "avoidant",
+     "emoji": "🚪",
+     "color": "#06b6d4",
+     "name": {
+      "ar": "قريب بس بتبعد",
+      "en": "Close Then Gone"
+     },
+     "tagline": {
+      "ar": "أول ما الحب يبقى حقيقي، بتلاقي سبب تمشي.",
+      "en": "The moment love gets real, you find a reason to leave."
+     },
+     "desc": {
+      "ar": "إنت مش بارد، إنت بتخاف. القرب الزيادة عندك بيحس زي فقدان مساحة، فبتبدأ تبعد شوية: تتأخر في الرد، تحتاج وقت لوحدك، تلاقي عيوب صغيرة. المشكلة إنك بتفهم البعد ده كـ«حرية»، واللي قدامك بيفهمه كـ«مش عايزني».",
+      "en": "You're not cold, you're scared. Too much closeness feels like losing room, so you step back: reply late, need time alone, find small flaws. You read that distance as freedom; the person across from you reads it as rejection."
+     },
+     "advice": {
+      "ar": "لما تحس إنك عايز تختفي، قولها بالكلام: «محتاج ساعتين لوحدي وهكلمك». البعد اللي بيتقال بيبقى أمان، والبعد اللي بيتخبى بيبقى خيانة.",
+      "en": "When you feel like disappearing, say it: 'I need two hours alone, I'll call you'. Announced distance feels safe; hidden distance feels like betrayal."
+     },
+     "strengths": {
+      "ar": [
+       "مستقل ومش بتدوب في حد",
+       "بتحافظ على حياتك وشغلك"
+      ],
+      "en": [
+       "Independent, you don't dissolve into someone",
+       "You keep your life and work intact"
+      ]
+     },
+     "weaknesses": {
+      "ar": [
+       "بتخسر ناس كويسين بسبب الخوف مش بسببهم",
+       "بتقول «مش وقته» بدل ما تقول «خايف»"
+      ],
+      "en": [
+       "You lose good people to fear, not to them",
+       "You say 'bad timing' instead of 'I'm scared'"
+      ]
+     }
+    },
+    {
+     "id": "fearful",
+     "emoji": "🔥",
+     "color": "#8b5cf6",
+     "name": {
+      "ar": "عايز قريب وخايف منه",
+      "en": "Want It, Fear It"
+     },
+     "tagline": {
+      "ar": "بتقرب بسرعة، وبتخاف بنفس السرعة.",
+      "en": "You get close fast, and get scared just as fast."
+     },
+     "desc": {
+      "ar": "عندك شدّة في الاتجاهين: بتحب بقوة وبتحتاج قرب، وفي نفس الوقت أي إحساس إنك بتتحكم فيك أو إنك هتتجرح بيخليك تهرب. النتيجة إن علاقاتك بتبقى فيها صعود وهبوط كبيرين، وإنت نفسك بتتعب من الإحساس ده أكتر من أي حد.",
+      "en": "You're pulled both ways: you love strongly and need closeness, and at the same time any sense of being controlled or about to be hurt makes you run. The result is relationships with big swings, and you get more tired of that feeling than anyone else does."
+     },
+     "advice": {
+      "ar": "ماتاخدش قرارات كبيرة وإنت في نص العاصفة. اتفق مع نفسك على قاعدة: مفيش قرار في العلاقة قبل ٢٤ ساعة من الهدوء. أغلب اللي كنت هتكسره هتلاقيه عادي الصبح.",
+      "en": "Don't make big decisions mid-storm. Agree with yourself: no relationship decision within 24 hours of calm. Most of what you were about to break looks fine in the morning."
+     },
+     "strengths": {
+      "ar": [
+       "حساس جداً لاحتياج اللي قدامك",
+       "بتدي حب كبير لما تحس بالأمان"
+      ],
+      "en": [
+       "You're very attuned to the other person's needs",
+       "You give a lot when you feel safe"
+      ]
+     },
+     "weaknesses": {
+      "ar": [
+       "قراراتك بتتغير مع المزاج",
+       "بتجرح حد وإنت بتدافع عن نفسك"
+      ],
+      "en": [
+       "Your decisions move with your mood",
+       "You hurt someone while defending yourself"
+      ]
+     }
+    }
+   ],
+   "questions": [
+    {
+     "q": {
+      "ar": "حد مهم بالنسبالك ماردّش على رسالتك ٤ ساعات. إنت…",
+      "en": "Someone important hasn't replied for four hours. You…"
+     },
+     "o": [
+      {
+       "t": {
+        "ar": "بكمل يومي وأسأل لما يرد",
+        "en": "Carry on and ask when they reply"
+       },
+       "w": {
+        "secure": 2
+       }
+      },
+      {
+       "t": {
+        "ar": "بفتح الشات كل شوية وأفكر أكتب تاني",
+        "en": "Open the chat repeatedly and consider texting again"
+       },
+       "w": {
+        "anxious": 2
+       }
+      },
+      {
+       "t": {
+        "ar": "بقرر إني مش هبعت تاني وأشوف هيحصل إيه",
+        "en": "Decide not to text again and see what happens"
+       },
+       "w": {
+        "avoidant": 2
+       }
+      },
+      {
+       "t": {
+        "ar": "أزعل وأبعد، وفي نفس الوقت أستنى منه هو ييجي",
+        "en": "Get upset and pull back, while waiting for them to come"
+       },
+       "w": {
+        "fearful": 2
+       }
+      }
+     ]
+    },
+    {
+     "q": {
+      "ar": "العلاقة بقت قريبة أوي وحقيقية. إحساسك إيه؟",
+      "en": "The relationship got close and real. How does it feel?"
+     },
+     "o": [
+      {
+       "t": {
+        "ar": "مرتاح، ده اللي كنت عايزه",
+        "en": "Comfortable, this is what I wanted"
+       },
+       "w": {
+        "secure": 2
+       }
+      },
+      {
+       "t": {
+        "ar": "حلو وخايف أخسره",
+        "en": "Nice, and scared of losing it"
+       },
+       "w": {
+        "anxious": 2
+       }
+      },
+      {
+       "t": {
+        "ar": "بحس إني محتاج مساحة",
+        "en": "I feel I need space"
+       },
+       "w": {
+        "avoidant": 2
+       }
+      },
+      {
+       "t": {
+        "ar": "بحس بحاجات متناقضة في نفس الوقت",
+        "en": "I feel contradictory things at once"
+       },
+       "w": {
+        "fearful": 2
+       }
+      }
+     ]
+    },
+    {
+     "q": {
+      "ar": "حصل خلاف. إنت بترد إزاي؟",
+      "en": "There's a conflict. What do you do?"
+     },
+     "o": [
+      {
+       "t": {
+        "ar": "بتكلم لحد ما نفهم بعض",
+        "en": "Talk until we understand each other"
+       },
+       "w": {
+        "secure": 2
+       }
+      },
+      {
+       "t": {
+        "ar": "بحاول أصلح على طول عشان مفيش زعل",
+        "en": "Fix it immediately so nobody's upset"
+       },
+       "w": {
+        "anxious": 2
+       }
+      },
+      {
+       "t": {
+        "ar": "باخد مسافة وأسكت فترة",
+        "en": "Take distance and go quiet"
+       },
+       "w": {
+        "avoidant": 2
+       }
+      },
+      {
+       "t": {
+        "ar": "بزعل أوي وبعدها بندم إني زعلت",
+        "en": "Get very upset then regret being upset"
+       },
+       "w": {
+        "fearful": 2
+       }
+      }
+     ]
+    },
+    {
+     "q": {
+      "ar": "لما تحب حد، بتخاف من إيه أكتر؟",
+      "en": "When you love someone, what scares you most?"
+     },
+     "o": [
+      {
+       "t": {
+        "ar": "مش خايف بشكل دايم، الخلاف بيحصل وبيتصلح",
+        "en": "Nothing constant, conflict happens and gets fixed"
+       },
+       "w": {
+        "secure": 2
+       }
+      },
+      {
+       "t": {
+        "ar": "إنه يزهق مني أو يلاقي أحسن",
+        "en": "That they get bored of me or find better"
+       },
+       "w": {
+        "anxious": 2
+       }
+      },
+      {
+       "t": {
+        "ar": "إنه يبقى معتمد عليّ أوي أو يقيّدني",
+        "en": "That they lean on me too much or tie me down"
+       },
+       "w": {
+        "avoidant": 2
+       }
+      },
+      {
+       "t": {
+        "ar": "إنه يجرحني زي ما حصل قبل كده",
+        "en": "That they hurt me like before"
+       },
+       "w": {
+        "fearful": 2
+       }
+      }
+     ]
+    },
+    {
+     "q": {
+      "ar": "شريكك طلب منك حاجة محتاجة وقت ومجهود. ردك؟",
+      "en": "Your partner asks for something that needs time and effort. You…"
+     },
+     "o": [
+      {
+       "t": {
+        "ar": "بقول أعمل إيه وأعمل إيه فعلاً",
+        "en": "Say what I'll do, and do it"
+       },
+       "w": {
+        "secure": 2
+       }
+      },
+      {
+       "t": {
+        "ar": "بوافق على طول ولو مش قادر، خوفاً من الزعل",
+        "en": "Agree instantly even if I can't, afraid of upsetting them"
+       },
+       "w": {
+        "anxious": 2
+       }
+      },
+      {
+       "t": {
+        "ar": "بحس إن ده كتير وبحتاج أفكر",
+        "en": "Feel it's a lot and need to think"
+       },
+       "w": {
+        "avoidant": 2
+       }
+      },
+      {
+       "t": {
+        "ar": "بوافق وبعدين أحس إن ده ضغط وبتملل",
+        "en": "Agree, then feel pressured and resent it"
+       },
+       "w": {
+        "fearful": 2
+       }
+      }
+     ]
+    },
+    {
+     "q": {
+      "ar": "الوقت اللي بتقضيه لوحدك بعيد عن أي علاقة…",
+      "en": "Time alone, away from any relationship…"
+     },
+     "o": [
+      {
+       "t": {
+        "ar": "حلو وبحبه ومش مقلق",
+        "en": "Good, I enjoy it, no worry"
+       },
+       "w": {
+        "secure": 2
+       }
+      },
+      {
+       "t": {
+        "ar": "بفكر إيه اللي بيحصل في العلاقة",
+        "en": "I think about what's happening in the relationship"
+       },
+       "w": {
+        "anxious": 2
+       }
+      },
+      {
+       "t": {
+        "ar": "أحسن وقت عندي، بحس إني أنا",
+        "en": "My best time, I feel like myself"
+       },
+       "w": {
+        "avoidant": 2
+       }
+      },
+      {
+       "t": {
+        "ar": "بين الاتنين، حسب اليوم",
+        "en": "Between the two, depends on the day"
+       },
+       "w": {
+        "fearful": 2
+       }
+      }
+     ]
+    },
+    {
+     "q": {
+      "ar": "لما حد يقولك «إنت مهم عندي»، إيه أول حاجة بتحسها؟",
+      "en": "When someone says you matter to them, first feeling?"
+     },
+     "o": [
+      {
+       "t": {
+        "ar": "دفء وثقة",
+        "en": "Warmth and trust"
+       },
+       "w": {
+        "secure": 2
+       }
+      },
+      {
+       "t": {
+        "ar": "فرحة كبيرة وبعدها خوف",
+        "en": "Big joy, then fear"
+       },
+       "w": {
+        "anxious": 2
+       }
+      },
+      {
+       "t": {
+        "ar": "ضيق بسيط، مش عارف أرد إزاي",
+        "en": "Slight discomfort, unsure how to respond"
+       },
+       "w": {
+        "avoidant": 2
+       }
+      },
+      {
+       "t": {
+        "ar": "فرحة وخوف وإحساس إني عايز أمشي",
+        "en": "Joy, fear, and a pull to leave"
+       },
+       "w": {
+        "fearful": 2
+       }
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

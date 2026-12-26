@@ -1,0 +1,497 @@
+{
+ "quizzes": [
+  {
+   "slug": "friendship-balance",
+   "cat": "friends",
+   "emoji": "🤝",
+   "title": {
+    "ar": "بتدي ولا بتاخد؟",
+    "en": "Giver or Taker?"
+   },
+   "desc": {
+    "ar": "الصداقة مش محاسبة، بس فيه ناس بتدي أكتر من اللي بتاخد من غير ما تحس. ٧ أسئلة على الميزان.",
+    "en": "Friendship isn't bookkeeping, but some people give more than they take without noticing. Seven questions on the balance."
+   },
+   "results": [
+    {
+     "id": "giver",
+     "emoji": "🫶",
+     "color": "#f59e0b",
+     "name": {
+      "ar": "اللي بيدي دايماً",
+      "en": "The Constant Giver"
+     },
+     "tagline": {
+      "ar": "إنت أول واحد بيتصل، وأول واحد بيتنسى.",
+      "en": "You call first, and get forgotten first."
+     },
+     "desc": {
+      "ar": "إنت اللي بيفتكر الميلاد، وبيسمع للساعة ٢ الصبح، وبيوصل حد مشواره. وبتعمل ده من غير ما تقول، وبتتضايق في سرك لما محدش يعمل معاك نفس الحاجة. المشكلة إنك بتدي بصمت، وبعدين بتستغرب إن الناس ماعرفوش إنك محتاج.",
+      "en": "You remember birthdays, listen at 2am, drive people around. You do it without saying, then quietly resent that nobody does it back. The trouble is you give silently, then are surprised that nobody knew you needed anything."
+     },
+     "advice": {
+      "ar": "اطلب مرة واحدة بالوضوح: «محتاج أتكلم معاك النهاردة». اللي بيحبك هييجي. واللي مايجيش، ده رد كافي إنك تعيد حساب المكان اللي واخده.",
+      "en": "Ask once, clearly: 'I need to talk today'. Whoever loves you will show. Whoever doesn't has given you enough of an answer to re-weigh their place."
+     },
+     "strengths": {
+      "ar": [
+       "بتخلي الناس حاسة إنها مش لوحدها",
+       "ذاكرتك لتفاصيل الناس قوية"
+      ],
+      "en": [
+       "You make people feel less alone",
+       "You remember people's details"
+      ]
+     },
+     "weaknesses": {
+      "ar": [
+       "بتدي لحد ما تفضى",
+       "بتزعل في سرك بدل ما تتكلم"
+      ],
+      "en": [
+       "You give until you're empty",
+       "You resent quietly instead of speaking"
+      ]
+     }
+    },
+    {
+     "id": "balanced",
+     "emoji": "⚖️",
+     "color": "#22c55e",
+     "name": {
+      "ar": "الميزان",
+      "en": "The Balance"
+     },
+     "tagline": {
+      "ar": "بتدي لما تقدر، وبتطلب لما تحتاج.",
+      "en": "You give when you can, and ask when you need."
+     },
+     "desc": {
+      "ar": "إنت صاحب مرتاح: بتحب تسأل عن الناس، بس مش بتنهار لو محدش سأل. عندك حدود واضحة، ومش بتخلي حد يعديها من غير ما تحس. اللي حواليك عارفين إنك موجود، ومش بيحسوا إن عليهم دين نحيتك.",
+      "en": "You're an easy friend: you check on people without falling apart if nobody checks on you. Your limits are clear and you notice when someone crosses them. People around you know you're there without feeling they owe you."
+     },
+     "advice": {
+      "ar": "الناس اللي حواليك مش كلهم بيعرفوا يطلبوا. اسأل مرة: «محتاج حاجة؟» واحد هيفتح كلام ساعتها.",
+      "en": "Not everyone around you knows how to ask. Ask once: 'need anything?' Someone will open up then."
+     },
+     "strengths": {
+      "ar": [
+       "حدودك واضحة",
+       "بتسمع من غير ما تحكم"
+      ],
+      "en": [
+       "Your limits are clear",
+       "You listen without judging"
+      ]
+     },
+     "weaknesses": {
+      "ar": [
+       "ساعات بتسيب مساحة أكتر من اللازم لحد زعلان",
+       "بتفوّت إن حد قريب منك محتاج إشارة أوضح"
+      ],
+      "en": [
+       "You give more space than needed to someone upset",
+       "You miss that a close friend needs a clearer sign"
+      ]
+     }
+    },
+    {
+     "id": "guarded",
+     "emoji": "🧱",
+     "color": "#06b6d4",
+     "name": {
+      "ar": "المتحفظ",
+      "en": "The Guarded"
+     },
+     "tagline": {
+      "ar": "قريب من الكل، ومفتوح لواحد أو اتنين.",
+      "en": "Close to everyone, open to one or two."
+     },
+     "desc": {
+      "ar": "بتتكلم مع الناس كلهم وبتحل مشاكلهم، بس لما الدور ييجي عليك بتقول «الحمد لله، ماشي». مش خوف من الناس، ده إنك اتعلمت بدري إن الكلام بيرجع عليك. المشكلة إن اللي حواليك حاسين بالمسافة دي ومش عارفين يفسروها.",
+      "en": "You talk to everyone and help with their problems, but when it's your turn you say 'all good'. Not fear of people, you learned early that speaking up comes back at you. The trouble is people feel that distance and can't explain it."
+     },
+     "advice": {
+      "ar": "اختار شخص واحد بس وقول له حاجة صغيرة حقيقية عنك النهاردة. مش لازم كل حاجة، جزء واحد كافي إنك تشوف إنه مافيش ضرر.",
+      "en": "Pick one person and tell them one small true thing about you today. Not everything, one part is enough to see nothing breaks."
+     },
+     "strengths": {
+      "ar": [
+       "بتسند غيرك من غير ما تتعبهم",
+       "بتحفظ أسرار بجد"
+      ],
+      "en": [
+       "You support others without burdening them",
+       "You genuinely keep secrets"
+      ]
+     },
+     "weaknesses": {
+      "ar": [
+       "بتشيل كل حاجة لوحدك",
+       "الناس مش عارفين إنت محتاج إيه"
+      ],
+      "en": [
+       "You carry everything alone",
+       "People don't know what you need"
+      ]
+     }
+    },
+    {
+     "id": "taker",
+     "emoji": "🎈",
+     "color": "#8b5cf6",
+     "name": {
+      "ar": "اللي بياخد على طول",
+      "en": "The One Who Takes"
+     },
+     "tagline": {
+      "ar": "إنت مش وحش، بس إنت مشهور إنك بتختفي لما حد يحتاجك.",
+      "en": "You're not bad, you're just known for vanishing when someone needs you."
+     },
+     "desc": {
+      "ar": "بتفتكر أصحابك وقت الفرحة، وقت الزهق، وقت عايز تخرج. ولما حد يبقى محتاج، بتحس إن ده تقيل وتبعد لحد ما تعدي. مش قصدك، بس ده اللي بيحصل، والناس حاسة بيه حتى لو ماقالوش.",
+      "en": "You remember friends when you're happy, bored, or want to go out. When someone needs something, it feels heavy and you drift until it passes. Not intended, but it's what happens, and people feel it even if they never say."
+     },
+     "advice": {
+      "ar": "حط تذكير واحد في الأسبوع: اسأل صاحب من غير أي طلب. مش محتاج تبقى سند دايماً، محتاج تبقى موجود ساعات.",
+      "en": "Set one reminder a week: check on a friend with no ask attached. You don't have to be everyone's rock, just present sometimes."
+     },
+     "strengths": {
+      "ar": [
+       "بتجيب طاقة وفرحة للقعدة",
+       "بتعرف تفصل من غير ما تتقل"
+      ],
+      "en": [
+       "You bring energy to the room",
+       "You keep things light"
+      ]
+     },
+     "weaknesses": {
+      "ar": [
+       "بتختفي وقت الاحتياج",
+       "بتخسر ناس كويسين من غير ما تعرف السبب"
+      ],
+      "en": [
+       "You vanish when things get heavy",
+       "You lose good people without knowing why"
+      ]
+     }
+    }
+   ],
+   "questions": [
+    {
+     "q": {
+      "ar": "آخر مرة اتصلت بصاحب من غير سبب؟",
+      "en": "Last time you called a friend for no reason?"
+     },
+     "o": [
+      {
+       "t": {
+        "ar": "الأسبوع ده، عادي",
+        "en": "This week, casually"
+       },
+       "w": {
+        "giver": 2,
+        "balanced": 1
+       }
+      },
+      {
+       "t": {
+        "ar": "كل فترة، لما أفتكر",
+        "en": "Now and then, when I remember"
+       },
+       "w": {
+        "balanced": 2
+       }
+      },
+      {
+       "t": {
+        "ar": "قليل جداً، بخاف أكون تقيل",
+        "en": "Rarely, I worry about being a burden"
+       },
+       "w": {
+        "guarded": 2
+       }
+      },
+      {
+       "t": {
+        "ar": "لما أحتاج حاجة",
+        "en": "When I need something"
+       },
+       "w": {
+        "taker": 2
+       }
+      }
+     ]
+    },
+    {
+     "q": {
+      "ar": "صاحبك في مشكلة كبيرة واتكلم معاك. بتعمل إيه؟",
+      "en": "A friend has a big problem and tells you. You…"
+     },
+     "o": [
+      {
+       "t": {
+        "ar": "بقعد معاه وأتابع معاه لحد ما تعدي",
+        "en": "Sit with them and follow up until it passes"
+       },
+       "w": {
+        "giver": 2
+       }
+      },
+      {
+       "t": {
+        "ar": "بسمع وبسأل بعدها إزاي بقى",
+        "en": "Listen, and check in after"
+       },
+       "w": {
+        "balanced": 2
+       }
+      },
+      {
+       "t": {
+        "ar": "بسمع وبعديها الموضوع من غير تفاصيل",
+        "en": "Listen, and keep it shallow"
+       },
+       "w": {
+        "guarded": 2
+       }
+      },
+      {
+       "t": {
+        "ar": "بسمع بس بحس إني مش عارف أعمل إيه فببعد",
+        "en": "I listen but feel useless so I drift"
+       },
+       "w": {
+        "taker": 2
+       }
+      }
+     ]
+    },
+    {
+     "q": {
+      "ar": "إنت محتاج حد يسمعك. بتعمل إيه؟",
+      "en": "You need someone to listen. What do you do?"
+     },
+     "o": [
+      {
+       "t": {
+        "ar": "بتصل بواحد وأقول له",
+        "en": "Call someone and say it"
+       },
+       "w": {
+        "giver": 2,
+        "balanced": 1
+       }
+      },
+      {
+       "t": {
+        "ar": "بحاول أحلها لوحدي الأول",
+        "en": "Try to solve it alone first"
+       },
+       "w": {
+        "guarded": 2,
+        "balanced": 1
+       }
+      },
+      {
+       "t": {
+        "ar": "بقول «ماشي» لو حد سأل",
+        "en": "Say 'all good' if someone asks"
+       },
+       "w": {
+        "guarded": 2
+       }
+      },
+      {
+       "t": {
+        "ar": "بكلم حد بس عشان أطلع اللي جوايا مش أكتر",
+        "en": "Talk to someone just to vent, nothing more"
+       },
+       "w": {
+        "taker": 2
+       }
+      }
+     ]
+    },
+    {
+     "q": {
+      "ar": "صاحبك طلب منك حاجة في وقت مش مناسب. ردك؟",
+      "en": "A friend asks for something at a bad time. You…"
+     },
+     "o": [
+      {
+       "t": {
+        "ar": "بقول إني مش قادر النهاردة وأساعد بكرة",
+        "en": "Say not today, and help tomorrow"
+       },
+       "w": {
+        "balanced": 2
+       }
+      },
+      {
+       "t": {
+        "ar": "بوافق وألغي حاجتي",
+        "en": "Agree and cancel my own plans"
+       },
+       "w": {
+        "giver": 2
+       }
+      },
+      {
+       "t": {
+        "ar": "بقول إني مشغول من غير تفاصيل",
+        "en": "Say I'm busy, no details"
+       },
+       "w": {
+        "guarded": 2
+       }
+      },
+      {
+       "t": {
+        "ar": "بعدي الطلب وبعدين أنسى",
+        "en": "Sidestep it and forget"
+       },
+       "w": {
+        "taker": 2
+       }
+      }
+     ]
+    },
+    {
+     "q": {
+      "ar": "مين آخر واحد سأل عنك وأنت مش مبسوط؟",
+      "en": "Who last checked on you when you weren't okay?"
+     },
+     "o": [
+      {
+       "t": {
+        "ar": "فيه حد بيسأل عليّ باستمرار",
+        "en": "Someone checks on me regularly"
+       },
+       "w": {
+        "balanced": 2,
+        "giver": 1
+       }
+      },
+      {
+       "t": {
+        "ar": "فيه ناس، بس أنا اللي مش بقول",
+        "en": "People do, I just don't say"
+       },
+       "w": {
+        "guarded": 2
+       }
+      },
+      {
+       "t": {
+        "ar": "قليل، غالباً أنا اللي بسأل",
+        "en": "Rarely, I'm usually the one asking"
+       },
+       "w": {
+        "giver": 2
+       }
+      },
+      {
+       "t": {
+        "ar": "مش فاكر",
+        "en": "I don't remember"
+       },
+       "w": {
+        "taker": 2
+       }
+      }
+     ]
+    },
+    {
+     "q": {
+      "ar": "لما تحصل مشكلة بين اتنين أصحاب، إنت…",
+      "en": "When two friends fall out, you…"
+     },
+     "o": [
+      {
+       "t": {
+        "ar": "بتكلم الاتنين بصراحة",
+        "en": "Talk to both honestly"
+       },
+       "w": {
+        "balanced": 2
+       }
+      },
+      {
+       "t": {
+        "ar": "بتحاول تصلح بينهم حتى لو على حسابك",
+        "en": "Try to fix it even at my own cost"
+       },
+       "w": {
+        "giver": 2
+       }
+      },
+      {
+       "t": {
+        "ar": "ببعد عن الموضوع خالص",
+        "en": "Stay out of it entirely"
+       },
+       "w": {
+        "guarded": 2
+       }
+      },
+      {
+       "t": {
+        "ar": "بسمع من الاتنين وأنا مش داخل",
+        "en": "Listen to both without taking part"
+       },
+       "w": {
+        "taker": 2
+       }
+      }
+     ]
+    },
+    {
+     "q": {
+      "ar": "لو صاحبك قالك «إنت مش موجود لما بحتاجك»، هتزعل ولا تفهم؟",
+      "en": "If a friend said 'you're not there when I need you', would you be hurt or understand?"
+     },
+     "o": [
+      {
+       "t": {
+        "ar": "هزعل، لأني بجري على الكل",
+        "en": "Hurt, because I run for everyone"
+       },
+       "w": {
+        "giver": 2
+       }
+      },
+      {
+       "t": {
+        "ar": "هسأله إمتى حصل ده وأحاول أفهم",
+        "en": "Ask when that happened and try to understand"
+       },
+       "w": {
+        "balanced": 2
+       }
+      },
+      {
+       "t": {
+        "ar": "هحس إنه بيطلب أكتر من طاقتي",
+        "en": "Feel they're asking beyond my energy"
+       },
+       "w": {
+        "guarded": 2
+       }
+      },
+      {
+       "t": {
+        "ar": "هحس إنه ظلمني، بس في سرّي أعرف إنه صح",
+        "en": "Feel wronged, but privately know they're right"
+       },
+       "w": {
+        "taker": 2
+       }
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

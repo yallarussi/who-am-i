@@ -1,0 +1,495 @@
+{
+ "quizzes": [
+  {
+   "slug": "money-personality",
+   "cat": "self",
+   "emoji": "💸",
+   "title": {
+    "ar": "علاقتك بالفلوس",
+    "en": "Your Money Personality"
+   },
+   "desc": {
+    "ar": "الفلوس مش أرقام بس، دي طريقة بتتعامل بيها مع الخوف والأمان. ٧ أسئلة تقولك إنت نمطك إيه.",
+    "en": "Money isn't just numbers, it's how you handle fear and safety. Seven questions on your pattern."
+   },
+   "results": [
+    {
+     "id": "saver",
+     "emoji": "🔒",
+     "color": "#22c55e",
+     "name": {
+      "ar": "المدخر",
+      "en": "The Saver"
+     },
+     "tagline": {
+      "ar": "معاك فلوس، وبرضه بتحس إنها مش كفاية.",
+      "en": "You have money and still feel it's not enough."
+     },
+     "desc": {
+      "ar": "بتصرف أقل من قدرتك، وبتفرح لما الرقم يزيد، وبتتضايق لما ينقص ولو بحاجة لازمة. المشكلة إن الأمان اللي بتدور عليه مش بييجي من الرقم، فبتفضل تأجّل حاجات نفسك فيها: هدوم، إجازة، حتى دوا. الفلوس بقت هدف مش وسيلة.",
+      "en": "You spend below your means, enjoy watching the number rise, and wince when it drops even for something necessary. The trouble is the safety you're after doesn't come from the number, so you keep postponing things you actually need: clothes, a trip, even medicine. Money became the goal, not the tool."
+     },
+     "advice": {
+      "ar": "حدد مبلغ صغير شهري اسمه «مصروف مسموح»، والشرط الوحيد إنه يتصرف. التدريب ده بيكسر إحساس الخطر اللي بتحسه وإنت بتصرف على نفسك.",
+      "en": "Set a small monthly amount called 'allowed spending', and the only rule is that it gets spent. That practice breaks the danger feeling you get when spending on yourself."
+     },
+     "strengths": {
+      "ar": [
+       "مستقر ومش بتتفاجئ",
+       "بتقدر تستحمل فترات صعبة"
+      ],
+      "en": [
+       "You're stable and rarely caught out",
+       "You can ride out hard periods"
+      ]
+     },
+     "weaknesses": {
+      "ar": [
+       "بتأجّل حاجات محتاجها فعلاً",
+       "القلق من الفلوس مش بيقل مع زيادة الرقم"
+      ],
+      "en": [
+       "You postpone things you genuinely need",
+       "Money worry doesn't drop as the number grows"
+      ]
+     }
+    },
+    {
+     "id": "spender",
+     "emoji": "🎉",
+     "color": "#f59e0b",
+     "name": {
+      "ar": "الصارف",
+      "en": "The Spender"
+     },
+     "tagline": {
+      "ar": "بتصرف على مزاجك، وبتحسب بعدين.",
+      "en": "You spend on the mood and count afterwards."
+     },
+     "desc": {
+      "ar": "الفلوس عندك بتيجي عشان تتحول لحاجة: قعدة، هدية، حاجة نفسك فيها من زمان. ووقت الزهق أو الزعل بتبقى أسهل حاجة تعملها إنك تشتري. مش إنك مش مسؤول، إنت بس بتستخدم الشراء عشان تحس بحاجة، والحساب بييجي بعدين بضيق.",
+      "en": "For you money exists to become something: a night out, a gift, something you've wanted a while. When you're bored or sad, buying is the easiest move. It's not irresponsibility, you use buying to feel something, and the bill arrives later as tightness."
+     },
+     "advice": {
+      "ar": "قاعدة ٤٨ ساعة: أي حاجة فوق مبلغ معين، استنى يومين. نص اللي هتشتريه هتلاقي نفسك مش عايزه، والنص التاني هتشتريه وإنت مرتاح.",
+      "en": "The 48-hour rule: anything above a set amount waits two days. Half of it you'll no longer want, the other half you'll buy without the knot."
+     },
+     "strengths": {
+      "ar": [
+       "بتعيش وتستمتع بفلوسك",
+       "كريم مع الناس حواليك"
+      ],
+      "en": [
+       "You actually enjoy your money",
+       "You're generous with people"
+      ]
+     },
+     "weaknesses": {
+      "ar": [
+       "الآخر بيبقى ضيق دايماً",
+       "بتشتري عشان المزاج مش عشان الحاجة"
+      ],
+      "en": [
+       "The end of the month is always tight",
+       "You buy for the mood, not the need"
+      ]
+     }
+    },
+    {
+     "id": "avoider",
+     "emoji": "🙈",
+     "color": "#ef4444",
+     "name": {
+      "ar": "اللي مابيصصش",
+      "en": "The Avoider"
+     },
+     "tagline": {
+      "ar": "بتفتح التطبيق وبتقفله بسرعة.",
+      "en": "You open the app and close it fast."
+     },
+     "desc": {
+      "ar": "مش مبذر ولا مدخر، إنت مش عايز تعرف. بتفتح حسابك وبتقفله قبل ما تشوف الرقم، وبتأجل الالتزامات لحد ما تبقى مشكلة. اللي مش عارفه مش بيقل، بس إحساسك بيه بيقل، وده اللي بتشتريه بالتفكير ده.",
+      "en": "Not a spender or a saver, you just don't want to look. You open the account and close it before seeing the number, and postpone commitments until they become a problem. What you don't know doesn't shrink, only your awareness of it does, and that's what you're buying."
+     },
+     "advice": {
+      "ar": "مرة واحدة في الأسبوع، ٥ دقايق بس، تبص على الأرقام من غير أي قرار. الغرض إنك تشوف، مش إنك تصلح. الرؤية لوحدها بتقلل القلق.",
+      "en": "Once a week, five minutes, look at the numbers without deciding anything. The goal is to see, not to fix. Seeing alone lowers the anxiety."
+     },
+     "strengths": {
+      "ar": [
+       "مش بتتعلق بالأرقام",
+       "بتقدر تعيش بأقل"
+      ],
+      "en": [
+       "You don't get attached to numbers",
+       "You can live on little"
+      ]
+     },
+     "weaknesses": {
+      "ar": [
+       "بتتفاجئ بحاجات كان ممكن تتوقعها",
+       "بتدفع غرامات وتأخير كنت تقدر تتجنبه"
+      ],
+      "en": [
+       "You get surprised by things you could predict",
+       "You pay late fees you could have avoided"
+      ]
+     }
+    },
+    {
+     "id": "planner",
+     "emoji": "📊",
+     "color": "#06b6d4",
+     "name": {
+      "ar": "المنظّم",
+      "en": "The Planner"
+     },
+     "tagline": {
+      "ar": "عارف فلوسك فين رايحة، ومش مضايق منها.",
+      "en": "You know where your money goes and it doesn't stress you."
+     },
+     "desc": {
+      "ar": "بتقسم، وبتتابع، وبتعرف تفرّق بين اللي محتاجه واللي نفسك فيه. الفلوس عندك أداة بتوصلك لحاجات، مش حاجة بتخوفك. الخطر الوحيد إنك ساعات بتحسب كل حاجة أوي لدرجة إنك تفوت فرص حلوة عشان مش في الخطة.",
+      "en": "You split, you track, you can tell need from want. Money is a tool that gets you things, not something that scares you. Your only risk is calculating so much that you skip good chances because they weren't in the plan."
+     },
+     "advice": {
+      "ar": "خصص جزء صغير للفرص غير المتوقعة: صندوق صغير للـ«ليه لأ». اللي بيخطط من غير مساحة للعفوية بيخسر حاجات حلوة.",
+      "en": "Carve out a small slice for unplanned chances: a little 'why not' fund. Planning with no room for spontaneity loses good things."
+     },
+     "strengths": {
+      "ar": [
+       "بتعرف تخطط وتنفذ",
+       "مش بتتخض من المصاريف الكبيرة"
+      ],
+      "en": [
+       "You plan and follow through",
+       "Big expenses don't shake you"
+      ]
+     },
+     "weaknesses": {
+      "ar": [
+       "بتقلل من الاستمتاع",
+       "بتفكر في الفلوس أكتر من اللازم"
+      ],
+      "en": [
+       "You under-enjoy",
+       "You think about money more than needed"
+      ]
+     }
+    }
+   ],
+   "questions": [
+    {
+     "q": {
+      "ar": "إيه أول حاجة بتعملها أول الشهر؟",
+      "en": "What's the first thing you do at the start of the month?"
+     },
+     "o": [
+      {
+       "t": {
+        "ar": "بحسب وأقسم المبلغ",
+        "en": "Calculate and split the amount"
+       },
+       "w": {
+        "planner": 2
+       }
+      },
+      {
+       "t": {
+        "ar": "بحوش جزء على طول وأصرف الباقي بحرص",
+        "en": "Save a part right away, spend the rest carefully"
+       },
+       "w": {
+        "saver": 2
+       }
+      },
+      {
+       "t": {
+        "ar": "بصرف عادي لحد ما أخلص",
+        "en": "Spend normally until it runs out"
+       },
+       "w": {
+        "spender": 2
+       }
+      },
+      {
+       "t": {
+        "ar": "بفتح الحساب مرة واحدة في النص وبعدين أتضايق",
+        "en": "Check the account mid-month and get annoyed"
+       },
+       "w": {
+        "avoider": 2
+       }
+      }
+     ]
+    },
+    {
+     "q": {
+      "ar": "شفت حاجة نفسك فيها ومش محتاجها فعلاً. بتعمل إيه؟",
+      "en": "You see something you want but don't need. You…"
+     },
+     "o": [
+      {
+       "t": {
+        "ar": "بفكر يومين وبعدها أقرر",
+        "en": "Think two days then decide"
+       },
+       "w": {
+        "planner": 2
+       }
+      },
+      {
+       "t": {
+        "ar": "بعدي وأقول مش وقته",
+        "en": "Skip it, saying it's not the time"
+       },
+       "w": {
+        "saver": 2
+       }
+      },
+      {
+       "t": {
+        "ar": "بشتريها على طول",
+        "en": "Buy it right away"
+       },
+       "w": {
+        "spender": 2
+       }
+      },
+      {
+       "t": {
+        "ar": "بشتريها وأخبي الفاتورة",
+        "en": "Buy it and hide the bill"
+       },
+       "w": {
+        "spender": 1,
+        "avoider": 1
+       }
+      }
+     ]
+    },
+    {
+     "q": {
+      "ar": "لما حد يسألك عن حسابك، إحساسك إيه؟",
+      "en": "When someone asks about your account, how do you feel?"
+     },
+     "o": [
+      {
+       "t": {
+        "ar": "عارف الرقم، عادي",
+        "en": "I know the number, no issue"
+       },
+       "w": {
+        "planner": 2,
+        "saver": 1
+       }
+      },
+      {
+       "t": {
+        "ar": "مش متضايق، بس مش بحب أتكلم فيه",
+        "en": "Fine, I just don't like discussing it"
+       },
+       "w": {
+        "saver": 2
+       }
+      },
+      {
+       "t": {
+        "ar": "بتوتر وبتغير الموضوع",
+        "en": "Uneasy, I change the subject"
+       },
+       "w": {
+        "avoider": 2
+       }
+      },
+      {
+       "t": {
+        "ar": "«أنا مش فاضي للحسابات دي»",
+        "en": "'I'm not free for this accounting stuff'"
+       },
+       "w": {
+        "spender": 2
+       }
+      }
+     ]
+    },
+    {
+     "q": {
+      "ar": "إيه أكتر إحساس بيجيلك وأنت بتصرف؟",
+      "en": "What feeling shows up when you spend?"
+     },
+     "o": [
+      {
+       "t": {
+        "ar": "إحساس طبيعي، حساب مظبوط",
+        "en": "Neutral, it's planned"
+       },
+       "w": {
+        "planner": 2
+       }
+      },
+      {
+       "t": {
+        "ar": "ضيق بسيط وحساب في دماغي",
+        "en": "A small knot, I'm counting"
+       },
+       "w": {
+        "saver": 2
+       }
+      },
+      {
+       "t": {
+        "ar": "فرحة، ولو مؤقتة",
+        "en": "Joy, even if brief"
+       },
+       "w": {
+        "spender": 2
+       }
+      },
+      {
+       "t": {
+        "ar": "بحاول مش أفكر ولا أفتح الحساب",
+        "en": "I try not to think or check"
+       },
+       "w": {
+        "avoider": 2
+       }
+      }
+     ]
+    },
+    {
+     "q": {
+      "ar": "مصروف كبير ومفاجئ. بتعمل إيه؟",
+      "en": "A big surprise expense. You…"
+     },
+     "o": [
+      {
+       "t": {
+        "ar": "بدفعه من مبلغ محدد له",
+        "en": "Pay it from an amount set aside"
+       },
+       "w": {
+        "planner": 2
+       }
+      },
+      {
+       "t": {
+        "ar": "بدفعه وبتضايق وبقلل باقي الشهر",
+        "en": "Pay it, wince, and cut the rest of the month"
+       },
+       "w": {
+        "saver": 2
+       }
+      },
+      {
+       "t": {
+        "ar": "بدفعه وبكمل حياتي عادي",
+        "en": "Pay it and carry on as normal"
+       },
+       "w": {
+        "spender": 2
+       }
+      },
+      {
+       "t": {
+        "ar": "بأجله لحد ما البقى عليه متأخرات",
+        "en": "Delay it until it becomes arrears"
+       },
+       "w": {
+        "avoider": 2
+       }
+      }
+     ]
+    },
+    {
+     "q": {
+      "ar": "فلوس زيادة نزلت مرة واحدة. أول قرار؟",
+      "en": "Extra money lands at once. First decision?"
+     },
+     "o": [
+      {
+       "t": {
+        "ar": "أحطها في الخطة",
+        "en": "Put it in the plan"
+       },
+       "w": {
+        "planner": 2
+       }
+      },
+      {
+       "t": {
+        "ar": "أحوشها كلها وأحس براحة",
+        "en": "Save all of it and feel relief"
+       },
+       "w": {
+        "saver": 2
+       }
+      },
+      {
+       "t": {
+        "ar": "أشتري الحاجة اللي كنت مستنيها",
+        "en": "Buy the thing I was waiting for"
+       },
+       "w": {
+        "spender": 2
+       }
+      },
+      {
+       "t": {
+        "ar": "مش عارف الرقم أصلاً فين",
+        "en": "I don't even know where the numbers are"
+       },
+       "w": {
+        "avoider": 2
+       }
+      }
+     ]
+    },
+    {
+     "q": {
+      "ar": "لو حد قالك «إنت مسؤول أوي في الفلوس»، هتاخدها إزاي؟",
+      "en": "If someone said 'you're very responsible with money', how would you take it?"
+     },
+     "o": [
+      {
+       "t": {
+        "ar": "صح، وده مقصود",
+        "en": "True, and on purpose"
+       },
+       "w": {
+        "planner": 2
+       }
+      },
+      {
+       "t": {
+        "ar": "صح، بس ده بيخليني مش بصرف على نفسي",
+        "en": "True, but it stops me spending on myself"
+       },
+       "w": {
+        "saver": 2
+       }
+      },
+      {
+       "t": {
+        "ar": "مش دقيق، أنا بصرف على المزاج",
+        "en": "Not accurate, I spend on the mood"
+       },
+       "w": {
+        "spender": 2
+       }
+      },
+      {
+       "t": {
+        "ar": "مش عارف، أنا مش عايز أبص على الموضوع ده",
+        "en": "I don't know, I don't want to look at it"
+       },
+       "w": {
+        "avoider": 2
+       }
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
