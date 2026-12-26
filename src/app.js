@@ -98,6 +98,9 @@
   function cat(id) { for (var i = 0; i < CATS.length; i++) if (CATS[i].id === id) return CATS[i]; return CATS[0]; }
   function findQuiz(slug) { if (!DATA) return null; for (var i = 0; i < DATA.quizzes.length; i++) if (DATA.quizzes[i].slug === slug) return DATA.quizzes[i]; return null; }
   function fmt(n) { return String(n); }
+  var AR_D = "٠١٢٣٤٥٦٧٨٩";
+  function dg(n) { return lang === "ar" ? String(n).replace(/[0-9]/g, function (d) { return AR_D[+d]; }) : String(n); }
+  function pctLabel() { return dg(S.result.pct) + (lang === "ar" ? "٪" : "%"); }
 
   function header() {
     return '<header class="site-head"><div class="wrap">' +
@@ -124,9 +127,9 @@
       '<span class="emoji">' + esc(q.emoji) + '</span>' +
       '<h3>' + esc(pick(q.title)) + '</h3>' +
       '<p>' + esc(pick(q.desc)) + '</p>' +
-      '<span class="meta"><span>' + q.questions.length + ' ' + t("questions") + '</span>' +
-      '<span><i>·</i> ' + q.results.length + ' ' + t("resultsCount") + '</span>' +
-      '<span><i>·</i> ' + Math.max(1, Math.round(q.questions.length * 0.3)) + ' ' + t("minutes") + '</span></span></a>';
+      '<span class="meta"><span>' + dg(q.questions.length) + ' ' + t("questions") + '</span>' +
+      '<span><i>·</i> ' + dg(q.results.length) + ' ' + t("resultsCount") + '</span>' +
+      '<span><i>·</i> ' + dg(Math.max(1, Math.round(q.questions.length * 0.3))) + ' ' + t("minutes") + '</span></span></a>';
   }
 
   function renderHome() {
@@ -144,15 +147,15 @@
       '<p class="hero-sub">' + esc(t("heroSub")) + '</p>' +
       '<div class="hero-cta"><button class="btn btn-primary" id="random-btn">🎲 ' + esc(t("random")) + '</button>' +
       '<a class="btn btn-ghost" href="#all">' + esc(t("quizzes")) + '</a></div>' +
-      '<div class="stats"><div><b>' + fmt(qs.length) + '</b>' + esc(t("statQuizzes")) + '</div>' +
-      '<div><b>' + fmt(totalQ) + '</b>' + esc(t("statQuestions")) + '</div>' +
-      '<div><b>' + fmt(totalR) + '</b>' + esc(t("statResults")) + '</div></div>' +
+      '<div class="stats"><div><b>' + dg(qs.length) + '</b>' + esc(t("statQuizzes")) + '</div>' +
+      '<div><b>' + dg(totalQ) + '</b>' + esc(t("statQuestions")) + '</div>' +
+      '<div><b>' + dg(totalR) + '</b>' + esc(t("statResults")) + '</div></div>' +
       '</section>' +
       '<div class="section-head"><h2>' + esc(t("categories")) + '</h2><span>' + esc(t("allCats")) + '</span></div>' +
       '<div class="cats" id="cats">' + '<button class="chip on" data-cat="all">' + esc(t("allCats")) + '</button>' +
       cats.map(function (c) { return '<button class="chip" data-cat="' + c.id + '">' + c.emoji + ' ' + esc(pick(c)) + '</button>'; }).join("") +
       '</div>' +
-      '<div class="section-head" id="all"><h2>' + esc(t("quizzes")) + '</h2><span id="count-lbl">' + qs.length + '</span></div>' +
+      '<div class="section-head" id="all"><h2>' + esc(t("quizzes")) + '</h2><span id="count-lbl">' + dg(qs.length) + '</span></div>' +
       '<div class="grid" id="grid">' + qs.map(quizCard).join("") + '</div>' +
       '</div></main>' + footer();
     app().innerHTML = html;
@@ -170,7 +173,7 @@
       b.classList.add("on");
       var list = id === "all" ? qs : qs.filter(function (q) { return q.cat === id; });
       el("grid").innerHTML = list.map(quizCard).join("");
-      el("count-lbl").textContent = list.length;
+      el("count-lbl").textContent = dg(list.length);
     };
   }
 
@@ -184,9 +187,9 @@
       '<span class="result-eyebrow">' + c.emoji + " " + esc(pick(c)) + '</span>' +
       '<h1>' + esc(pick(q.title)) + '</h1>' +
       '<p>' + esc(pick(q.desc)) + '</p>' +
-      '<div class="meta-row"><span class="meta-chip">' + q.questions.length + " " + esc(t("questions")) + '</span>' +
-      '<span class="meta-chip">~' + Math.max(1, Math.round(q.questions.length * 0.3)) + " " + esc(t("minutes")) + '</span>' +
-      '<span class="meta-chip">' + q.results.length + " " + esc(t("resultsCount")) + '</span></div>' +
+      '<div class="meta-row"><span class="meta-chip">' + dg(q.questions.length) + " " + esc(t("questions")) + '</span>' +
+      '<span class="meta-chip">~' + dg(Math.max(1, Math.round(q.questions.length * 0.3))) + " " + esc(t("minutes")) + '</span>' +
+      '<span class="meta-chip">' + dg(q.results.length) + " " + esc(t("resultsCount")) + '</span></div>' +
       '<button class="btn btn-primary" id="start-btn">' + esc(t("startNow")) + ' →</button>' +
       '</section></div></main>' + footer();
     app().innerHTML = html;
@@ -200,7 +203,7 @@
     var selected = S.answers[i];
     var html = header() + '<main><div class="wrap"><section class="q-screen fade-in">' +
       '<div class="progress"><i style="width:' + Math.max(4, pct) + '%"></i></div>' +
-      '<div class="progress-meta"><span>' + esc(t("questionOf")) + " " + (i + 1) + " " + esc(t("of")) + " " + total + '</span><span>' + esc(pick(q.title)) + '</span></div>' +
+      '<div class="progress-meta"><span>' + esc(t("questionOf")) + " " + dg(i + 1) + " " + esc(t("of")) + " " + dg(total) + '</span><span>' + esc(pick(q.title)) + '</span></div>' +
       '<h2 class="q-text">' + esc(pick(item.q)) + '</h2>' +
       '<div class="opts" id="opts">' + item.o.map(function (o, k) {
         return '<button class="opt' + (selected === k ? " sel" : "") + '" data-k="' + k + '"><span class="key">' + "ABCDE"[k] + '</span><span>' + esc(pick(o.t)) + '</span></button>';
@@ -283,7 +286,7 @@
       '<div class="result-eyebrow">' + esc(t("resultEyebrow")) + ' · ' + esc(pick(q.title)) + '</div>' +
       '<h1 class="result-name">' + esc(pick(r.name)) + '</h1>' +
       '<p class="result-tagline">' + esc(pick(r.tagline)) + '</p>' +
-      '<span class="score-pill">' + esc(t("match")) + ' <b>' + S.result.pct + '%</b></span>' +
+      '<span class="score-pill">' + esc(t("match")) + ' <b>' + pctLabel() + '</b></span>' +
       '</div>' +
       '<div class="card-panel"><canvas id="card-canvas" width="1080" height="1350" aria-label="result card"></canvas>' +
       '<div class="share-row">' +
@@ -346,34 +349,38 @@
     var ctx = cv.getContext("2d");
     var W = cv.width, H = cv.height, ar = lang === "ar";
     var font = ar ? "Cairo" : "Manrope";
+    var M = 70, SAFE = 34;           // card margin + required clearance from the edge
     ctx.clearRect(0, 0, W, H);
     ctx.direction = ar ? "rtl" : "ltr";
     ctx.textAlign = "center";
+
     var g = ctx.createLinearGradient(0, 0, W, H);
     g.addColorStop(0, "#0a0c17"); g.addColorStop(0.55, "#141031"); g.addColorStop(1, "#0a1622");
     ctx.fillStyle = g; ctx.fillRect(0, 0, W, H);
-    var r1 = ctx.createRadialGradient(W * 0.82, H * 0.08, 0, W * 0.82, H * 0.08, W * 0.75);
+    var r1 = ctx.createRadialGradient(W * 0.82, H * 0.06, 0, W * 0.82, H * 0.06, W * 0.8);
     r1.addColorStop(0, "rgba(139,92,246,.55)"); r1.addColorStop(1, "rgba(139,92,246,0)");
     ctx.fillStyle = r1; ctx.fillRect(0, 0, W, H);
-    var r2 = ctx.createRadialGradient(W * 0.1, H * 0.92, 0, W * 0.1, H * 0.92, W * 0.7);
-    r2.addColorStop(0, "rgba(34,211,238,.35)"); r2.addColorStop(1, "rgba(34,211,238,0)");
+    var r2 = ctx.createRadialGradient(W * 0.1, H * 0.95, 0, W * 0.1, H * 0.95, W * 0.75);
+    r2.addColorStop(0, "rgba(34,211,238,.32)"); r2.addColorStop(1, "rgba(34,211,238,0)");
     ctx.fillStyle = r2; ctx.fillRect(0, 0, W, H);
     ctx.strokeStyle = "rgba(255,255,255,.10)"; ctx.lineWidth = 3;
     ctx.strokeRect(34, 34, W - 68, H - 68);
 
+    /* brand */
     ctx.direction = "ltr";
-    ctx.fillStyle = "rgba(255,255,255,.72)";
+    ctx.fillStyle = "rgba(255,255,255,.78)";
     ctx.font = "800 34px " + font;
-    ctx.fillText("WHO AM I?", W / 2, 118);
+    ctx.fillText("WHO AM I?", W / 2, 112);
     ctx.direction = ar ? "rtl" : "ltr";
-    ctx.fillStyle = "rgba(255,255,255,.38)";
+    ctx.fillStyle = "rgba(255,255,255,.42)";
     ctx.font = "600 26px " + font;
-    ctx.fillText(ar ? "مين أنا؟" : "know yourself", W / 2, 158);
+    ctx.fillText(ar ? "مين أنا؟" : "know yourself", W / 2, 150);
 
+    /* result emoji badge */
     var badge = r.color || "#8b5cf6";
+    var bs = 172, bx = W / 2 - bs / 2, by = 196, br = 50;
     ctx.save();
     ctx.beginPath();
-    var bx = W / 2 - 90, by = 220, bs = 180, br = 52;
     ctx.moveTo(bx + br, by); ctx.arcTo(bx + bs, by, bx + bs, by + bs, br); ctx.arcTo(bx + bs, by + bs, bx, by + bs, br);
     ctx.arcTo(bx, by + bs, bx, by, br); ctx.arcTo(bx, by, bx + bs, by, br); ctx.closePath();
     var bg = ctx.createLinearGradient(bx, by, bx + bs, by + bs);
@@ -381,48 +388,67 @@
     ctx.fillStyle = bg; ctx.fill();
     ctx.strokeStyle = "rgba(255,255,255,.16)"; ctx.lineWidth = 2; ctx.stroke();
     ctx.restore();
-    ctx.font = "96px " + font; ctx.fillStyle = "#fff";
-    ctx.fillText(r.emoji || q.emoji || "✨", W / 2, by + 122);
+    ctx.font = "92px " + font; ctx.fillStyle = "#fff";
+    ctx.fillText(r.emoji || q.emoji || "✨", W / 2, by + 116);
 
-    ctx.fillStyle = "rgba(255,255,255,.45)";
-    ctx.font = "700 26px " + font;
-    ctx.fillText((ar ? "نتيجتك في " : "Your result on ") + pick(q.title), W / 2, 470);
+    /* quiz line */
+    var y = 452;
+    ctx.font = "700 27px " + font; ctx.fillStyle = "rgba(255,255,255,.52)";
+    ctx.fillText((ar ? "نتيجتك في " : "Your result on ") + pick(q.title), W / 2, y);
 
-    ctx.font = "900 84px " + font;
-    var nameLines = wrapText(ctx, pick(r.name), W - 200, 2);
+    /* result name */
+    y += 96;
+    ctx.font = "900 86px " + font;
+    var nameLines = wrapText(ctx, pick(r.name), W - 180, 2);
     ctx.fillStyle = "#ffffff";
-    nameLines.forEach(function (ln, i) { ctx.fillText(ln, W / 2, 590 + i * 96); });
+    nameLines.forEach(function (ln, i) { ctx.fillText(ln, W / 2, y + i * 98); });
+    y += (nameLines.length - 1) * 98;
 
-    var tagY = 590 + nameLines.length * 96 + 26;
-    ctx.font = "600 36px " + font; ctx.fillStyle = "rgba(220,225,255,.78)";
-    var tagLines = wrapText(ctx, pick(r.tagline), W - 240, 2);
-    tagLines.forEach(function (ln, i) { ctx.fillText(ln, W / 2, tagY + i * 50); });
+    /* tagline */
+    y += 92;
+    ctx.font = "600 37px " + font; ctx.fillStyle = "rgba(226,230,255,.84)";
+    var tagLines = wrapText(ctx, pick(r.tagline), W - 220, 2);
+    tagLines.forEach(function (ln, i) { ctx.fillText(ln, W / 2, y + i * 50); });
+    y += (tagLines.length - 1) * 50;
 
-    var pillY = tagY + tagLines.length * 50 + 60;
+    /* score pill */
+    y += 76;
     ctx.font = "800 40px " + font;
-    var pillTxt = S.result.pct + "% " + (ar ? "مطابقة" : "match");
+    var pillTxt = pctLabel() + " " + (ar ? "مطابقة" : "match");
     var pw = ctx.measureText(pillTxt).width + 76;
-    ctx.fillStyle = "rgba(255,255,255,.08)";
+    ctx.fillStyle = "rgba(255,255,255,.09)";
     ctx.beginPath();
-    if (ctx.roundRect) ctx.roundRect(W / 2 - pw / 2, pillY - 50, pw, 78, 39);
-    else ctx.rect(W / 2 - pw / 2, pillY - 50, pw, 78);
+    if (ctx.roundRect) ctx.roundRect(W / 2 - pw / 2, y - 50, pw, 78, 39); else ctx.rect(W / 2 - pw / 2, y - 50, pw, 78);
     ctx.fill();
-    ctx.strokeStyle = "rgba(255,255,255,.18)"; ctx.lineWidth = 2; ctx.stroke();
-    ctx.fillStyle = "#ffffff"; ctx.fillText(pillTxt, W / 2, pillY + 2);
+    ctx.strokeStyle = "rgba(255,255,255,.20)"; ctx.lineWidth = 2; ctx.stroke();
+    ctx.fillStyle = "#ffffff"; ctx.fillText(pillTxt, W / 2, y + 2);
 
-    ctx.strokeStyle = "rgba(255,255,255,.10)"; ctx.lineWidth = 2;
-    ctx.beginPath(); ctx.moveTo(W / 2 - 220, pillY + 90); ctx.lineTo(W / 2 + 220, pillY + 90); ctx.stroke();
-    ctx.font = "500 32px " + font; ctx.fillStyle = "rgba(255,255,255,.62)";
-    var advLines = wrapText(ctx, pick(r.advice), W - 300, 2);
-    advLines.forEach(function (ln, i) { ctx.fillText(ln, W / 2, pillY + 170 + i * 48); });
-    ctx.font = "700 30px " + font; ctx.fillStyle = "rgba(255,255,255,.55)";
-    ctx.fillText(ar ? "جرّب الاختبار واعرف شخصيتك" : "Take the quiz, find your type", W / 2, H - 210);
+    /* advice inside the card, centred in the gap above the footer block */
+    var footerTop = H - 236;
+    var gapTop = y + 66, gapBottom = footerTop - 10;
+    ctx.strokeStyle = "rgba(255,255,255,.12)"; ctx.lineWidth = 2;
+    ctx.beginPath(); ctx.moveTo(W / 2 - 210, gapTop); ctx.lineTo(W / 2 + 210, gapTop); ctx.stroke();
+    ctx.font = "600 34px " + font;
+    var advLines = wrapText(ctx, pick(r.advice), W - 300, 3);
+    var blockH = advLines.length * 48;
+    var firstBase = gapTop + 44 + Math.max(0, (gapBottom - gapTop - 44 - blockH) / 2) + 24;
+    if (firstBase + blockH < gapBottom) {
+      ctx.fillStyle = "rgba(238,241,255,.78)";
+      advLines.forEach(function (ln, i) { ctx.fillText(ln, W / 2, firstBase + i * 48); });
+    }
+
+    /* footer: CTA, quiz link, disclaimer — anchored, measured so nothing clips */
+    ctx.font = "700 30px " + font; ctx.fillStyle = "rgba(255,255,255,.62)";
+    ctx.fillText(ar ? "جرّب الاختبار واعرف شخصيتك" : "Take the quiz, find your type", W / 2, H - 196);
     ctx.direction = "ltr";
-    ctx.font = "800 34px " + font; ctx.fillStyle = "#9fe8ff";
-    ctx.fillText(quizUrl(q.slug).replace(/^https?:\/\//, ""), W / 2, H - 158);
+    ctx.font = "800 35px " + font; ctx.fillStyle = "#a8ecff";
+    ctx.fillText(quizUrl(q.slug).replace(/^https?:\/\//, ""), W / 2, H - 138);
     ctx.direction = ar ? "rtl" : "ltr";
-    ctx.font = "500 24px " + font; ctx.fillStyle = "rgba(255,255,255,.32)";
-    ctx.fillText(ar ? "ترفيهي — مش تشخيص نفسي ولا طبي" : "Entertainment only — not a diagnosis", W / 2, H - 100);
+    ctx.font = "600 27px " + font; ctx.fillStyle = "rgba(255,255,255,.66)";
+    var disc = ar ? "ترفيهي — مش تشخيص نفسي ولا طبي" : "Entertainment only — not a diagnosis";
+    var discBottom = H - 74 + 27 * 0.28;          // baseline + descender estimate
+    if (discBottom > H - SAFE) throw new Error("card footer overflow");
+    ctx.fillText(disc, W / 2, H - 74);
   }
 
   function cardBlob(cv) {
