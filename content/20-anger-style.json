@@ -1,0 +1,493 @@
+{
+ "quizzes": [
+  {
+   "slug": "anger-style",
+   "cat": "self",
+   "emoji": "🌡️",
+   "title": {
+    "ar": "إنت بتغضب إزاي؟",
+    "en": "How Do You Get Angry?"
+   },
+   "desc": {
+    "ar": "الغضب مش عيب، الطريقة هي المشكلة. ٧ أسئلة تقولك غضبك بيطلع إزاي وبيمشي إمتى.",
+    "en": "Anger isn't the problem, the shape of it is. Seven questions on how yours rises and how it leaves."
+   },
+   "results": [
+    {
+     "id": "explode",
+     "emoji": "💥",
+     "color": "#ef4444",
+     "name": {
+      "ar": "بينفجر",
+      "en": "The Exploder"
+     },
+     "tagline": {
+      "ar": "بتسكت كتير، وبعدين تنفجر على حاجة صغيرة.",
+      "en": "You stay quiet a long time, then blow up over something small."
+     },
+     "desc": {
+      "ar": "بتستحمل وبتستحمل وبتعدّي، ومحدش بيعرف إنك زعلان، لحد اللحظة اللي تنفجر فيها على حاجة تافهة. اللي قدامك بيتفاجئ لأن من وجهة نظره الموضوع صغير، وإنت بتفاجئ من رد فعلك إنت. المشكلة إن كل غضبك القديم بيتجمع وبيطلع مرة واحدة.",
+      "en": "You tolerate and tolerate and let things pass, nobody knows you're upset, until you explode over something trivial. The person in front of you is shocked because from their side it's small, and you're shocked at your own reaction. The trouble is every old anger arrives at once."
+     },
+     "advice": {
+      "ar": "قول الجملة الصغيرة في وقتها: «الحكاية دي ضايقتني». الجملة الصغيرة بتوفر الانفجار الكبير، وأسهل بكتير في التصليح.",
+      "en": "Say the small sentence at the time: 'that bothered me'. The small sentence saves the big explosion, and it's far easier to repair."
+     },
+     "strengths": {
+      "ar": [
+       "بتستحمل ضغط كبير",
+       "غضبك بيبان فبتعرف تتعامل معاه"
+      ],
+      "en": [
+       "You carry a lot of pressure",
+       "Your anger is visible, so it can be handled"
+      ]
+     },
+     "weaknesses": {
+      "ar": [
+       "بتجرح حد وإنت مش قاصد",
+       "بتخسر مصداقية كلامك الهادي"
+      ],
+      "en": [
+       "You hurt people unintentionally",
+       "Your calm words lose credibility"
+      ]
+     }
+    },
+    {
+     "id": "cold",
+     "emoji": "🧊",
+     "color": "#06b6d4",
+     "name": {
+      "ar": "بيسقع",
+      "en": "The Freezer"
+     },
+     "tagline": {
+      "ar": "غضبك مش صوت عالي، ده سكوت طويل.",
+      "en": "Your anger isn't loud, it's a long silence."
+     },
+     "desc": {
+      "ar": "لما بتغضب مابترفعش صوتك، بتقفل. ردود قصيرة، سلام بارد، واختفاء. واللي قدامك حاسس بكل ده ومش عارف يعمل إيه، لأنك ماقلتش حاجة يقدر يرد عليها. العقاب بالبرود بيدوم أطول من أي خناقة.",
+      "en": "When you're angry you don't raise your voice, you close. Short replies, cold greetings, disappearing. The other person feels all of it and doesn't know what to do, because you never said anything they could answer. Cold punishment outlasts any argument."
+     },
+     "advice": {
+      "ar": "قول جملة واحدة بدل السكوت: «أنا زعلان ومحتاج وقت، وهكلمك لما أهدى». ده بيعطي نفس المسافة من غير ما يبقى عقاب.",
+      "en": "Say one sentence instead of going silent: 'I'm upset, I need time, I'll talk when I'm calm'. Same distance, without the punishment."
+     },
+     "strengths": {
+      "ar": [
+       "مش بتقول حاجة هتندم عليها",
+       "بتحافظ على هدوئك قدام الناس"
+      ],
+      "en": [
+       "You don't say things you'll regret",
+       "You stay composed in public"
+      ]
+     },
+     "weaknesses": {
+      "ar": [
+       "السكوت بيأذي أكتر من الكلام",
+       "الناس مش عارفة إنت زعلان من إيه"
+      ],
+      "en": [
+       "Silence hurts more than words",
+       "People don't know what upset you"
+      ]
+     }
+    },
+    {
+     "id": "logical",
+     "emoji": "⚖️",
+     "color": "#22c55e",
+     "name": {
+      "ar": "بيحسبها",
+      "en": "The Calculator"
+     },
+     "tagline": {
+      "ar": "بتغضب، بس بتفضل عارف إنت بتقول إيه.",
+      "en": "You get angry, but you stay aware of what you're saying."
+     },
+     "desc": {
+      "ar": "غضبك بيمشي في مسار واضح: بتفهم إيه اللي حصل، بتقول إن ده مالوش علاقة بالموضوع، وبتطلب تغيير. مش معناها إنك مش بتغضب، إنت بس بتستخدم الغضب كطاقة تصلح حاجة، مش تهدّها. اللي بيتعبك إن ناس كتير مش بتسمع غير الصوت العالي، فبيحسوك إنك مش مبالي.",
+      "en": "Your anger runs on a track: you work out what happened, say that part isn't fair, and ask for a change. Not that you don't feel it, you use anger to fix something instead of wrecking it. What tires you is that many people only hear volume, so they read you as indifferent."
+     },
+     "advice": {
+      "ar": "قول إنك غضبان بالكلام، مش بس بالمنطق. «أنا متضايق فعلاً» جملة بتمنع الناس إنها تفهمك غلط.",
+      "en": "Say you're angry in words, not only in logic. 'I'm genuinely upset' stops people misreading you."
+     },
+     "strengths": {
+      "ar": [
+       "بتفضل محترم حتى وإنت غضبان",
+       "بتعرف تحوّل الغضب لحل"
+      ],
+      "en": [
+       "You stay respectful while angry",
+       "You turn anger into solutions"
+      ]
+     },
+     "weaknesses": {
+      "ar": [
+       "ساعات بتبان بارد في موقف محتاج إحساس",
+       "بتشرح أكتر من ما بتسمع"
+      ],
+      "en": [
+       "You can look cold in a moment that needs feeling",
+       "You explain more than you listen"
+      ]
+     }
+    },
+    {
+     "id": "delayed",
+     "emoji": "⏳",
+     "color": "#8b5cf6",
+     "name": {
+      "ar": "بيوصل متأخر",
+      "en": "The Late Arrival"
+     },
+     "tagline": {
+      "ar": "بتفهم إنك متضايق بعد يومين.",
+      "en": "You realise you were upset two days later."
+     },
+     "desc": {
+      "ar": "وقت الموقف بتبان هادي تماماً، بتفهم وبتساعد وبتعدّي، وبعدها بيوم أو اتنين بتحس بضيق غريب وإنت مش عارف مصدره. الغضب عندك مش مختفي، هو بس بيوصل متأخر، وبيطلع في وقت مش مناسب على شخص مش هو السبب.",
+      "en": "In the moment you seem completely calm, understanding and accommodating, then a day or two later there's an odd tightness and you can't place it. Your anger isn't gone, it just arrives late, and it lands at a bad time on someone who isn't the cause."
+     },
+     "advice": {
+      "ar": "وقت الموقف، اسأل نفسك سؤال واحد: «أنا موافق على ده ولا بعدّيه؟» لو بعدّيه، قول ده بصوت عالي. التسمية بتمنع التأخير.",
+      "en": "In the moment ask one question: am I okay with this or am I letting it pass? If you're letting it pass, say so out loud. Naming it prevents the delay."
+     },
+     "strengths": {
+      "ar": [
+       "مش بتتصرف في لحظة انفعال",
+       "بتدي الناس فرصة يشرحوا"
+      ],
+      "en": [
+       "You don't act on impulse",
+       "You give people room to explain"
+      ]
+     },
+     "weaknesses": {
+      "ar": [
+       "الضيق بيطلع على الشخص الغلط",
+       "بتكتشف زعلك بعد ما فات وقت التصليح"
+      ],
+      "en": [
+       "The tension lands on the wrong person",
+       "You notice the anger after the time to repair has passed"
+      ]
+     }
+    }
+   ],
+   "questions": [
+    {
+     "q": {
+      "ar": "حد قال حاجة ضايقتك قدام ناس. بتعمل إيه في اللحظة؟",
+      "en": "Someone says something that stings, in front of others. In the moment you…"
+     },
+     "o": [
+      {
+       "t": {
+        "ar": "بسكت وبعدين أنفجر بعدين",
+        "en": "Go quiet, then explode later"
+       },
+       "w": {
+        "explode": 2
+       }
+      },
+      {
+       "t": {
+        "ar": "برد وبختصر الكلام",
+        "en": "Go cold and cut the conversation short"
+       },
+       "w": {
+        "cold": 2
+       }
+      },
+      {
+       "t": {
+        "ar": "بقول إن الكلام ده ضايقني على طول",
+        "en": "Say it bothered me, right there"
+       },
+       "w": {
+        "logical": 2
+       }
+      },
+      {
+       "t": {
+        "ar": "بعديها وأحس بيها بعد يومين",
+        "en": "Let it pass and feel it two days later"
+       },
+       "w": {
+        "delayed": 2
+       }
+      }
+     ]
+    },
+    {
+     "q": {
+      "ar": "آخر مرة غضبت بجد، إيه اللي حصل بعدها؟",
+      "en": "The last time you were really angry, what followed?"
+     },
+     "o": [
+      {
+       "t": {
+        "ar": "صوت عالي وندم بعدها",
+        "en": "Raised voice, then regret"
+       },
+       "w": {
+        "explode": 2
+       }
+      },
+      {
+       "t": {
+        "ar": "أسبوع كلام بارد",
+        "en": "A week of cold talk"
+       },
+       "w": {
+        "cold": 2
+       }
+      },
+      {
+       "t": {
+        "ar": "كلام واضح واتفاق على حل",
+        "en": "A clear talk and an agreed fix"
+       },
+       "w": {
+        "logical": 2
+       }
+      },
+      {
+       "t": {
+        "ar": "مفيش حاجة، بس فضلت متضايق جوايا",
+        "en": "Nothing, I just stayed quietly upset"
+       },
+       "w": {
+        "delayed": 2
+       }
+      }
+     ]
+    },
+    {
+     "q": {
+      "ar": "حد عدّى حدودك للمرة التالتة. ردك؟",
+      "en": "Someone crosses your line a third time. You…"
+     },
+     "o": [
+      {
+       "t": {
+        "ar": "أزعق وأقول كل حاجة متراكمة",
+        "en": "Shout and dump everything piled up"
+       },
+       "w": {
+        "explode": 2
+       }
+      },
+      {
+       "t": {
+        "ar": "أبعد عن الشخص من غير إعلان",
+        "en": "Withdraw from them without announcing it"
+       },
+       "w": {
+        "cold": 2
+       }
+      },
+      {
+       "t": {
+        "ar": "أحدد الحد وأقول نتيجة التعدي",
+        "en": "State the limit and the consequence"
+       },
+       "w": {
+        "logical": 2
+       }
+      },
+      {
+       "t": {
+        "ar": "أستغرب إني لسه متضايق بعد فترة",
+        "en": "Be surprised I'm still upset later"
+       },
+       "w": {
+        "delayed": 2
+       }
+      }
+     ]
+    },
+    {
+     "q": {
+      "ar": "وأنت غضبان، دماغك بيقول إيه؟",
+      "en": "While angry, your head says…"
+     },
+     "o": [
+      {
+       "t": {
+        "ar": "«كل حاجة حصلت قبل كده بتحصل تاني»",
+        "en": "'Everything from before is happening again'"
+       },
+       "w": {
+        "explode": 2
+       }
+      },
+      {
+       "t": {
+        "ar": "«مش هتكلم مع حد»",
+        "en": "'I'm not talking to anyone'"
+       },
+       "w": {
+        "cold": 2
+       }
+      },
+      {
+       "t": {
+        "ar": "«إيه بالظبط اللي مش عادل هنا؟»",
+        "en": "'What exactly is unfair here?'"
+       },
+       "w": {
+        "logical": 2
+       }
+      },
+      {
+       "t": {
+        "ar": "«مش عارف أنا مضايق ليه»",
+        "en": "'I don't know why I'm upset'"
+       },
+       "w": {
+        "delayed": 2
+       }
+      }
+     ]
+    },
+    {
+     "q": {
+      "ar": "الناس بتوصفك إزاي وقت الخلاف؟",
+      "en": "How do people describe you in a conflict?"
+     },
+     "o": [
+      {
+       "t": {
+        "ar": "«بيتفجر فجأة»",
+        "en": "'Blows up out of nowhere'"
+       },
+       "w": {
+        "explode": 2
+       }
+      },
+      {
+       "t": {
+        "ar": "«بيقفل ومش بيتكلم»",
+        "en": "'Shuts down and won't talk'"
+       },
+       "w": {
+        "cold": 2
+       }
+      },
+      {
+       "t": {
+        "ar": "«هادي ومحتوى»",
+        "en": "'Calm and reasonable'"
+       },
+       "w": {
+        "logical": 2
+       }
+      },
+      {
+       "t": {
+        "ar": "«بيقول مفيش مشكلة وهو فيه»",
+        "en": "'Says it's fine when it isn't'"
+       },
+       "w": {
+        "delayed": 2
+       }
+      }
+     ]
+    },
+    {
+     "q": {
+      "ar": "إيه أكتر حاجة بتستفزك فعلاً؟",
+      "en": "What actually sets you off?"
+     },
+     "o": [
+      {
+       "t": {
+        "ar": "إن حد يقلل منك قدام الناس",
+        "en": "Being belittled in front of people"
+       },
+       "w": {
+        "explode": 2
+       }
+      },
+      {
+       "t": {
+        "ar": "إن حد مايعتبركش ولا يرد عليك",
+        "en": "Being ignored or not answered"
+       },
+       "w": {
+        "cold": 2
+       }
+      },
+      {
+       "t": {
+        "ar": "إن حد يظلم حد تاني",
+        "en": "Someone being unfair to someone else"
+       },
+       "w": {
+        "logical": 2
+       }
+      },
+      {
+       "t": {
+        "ar": "مش عارف، بتضايق من حاجات بسيطة",
+        "en": "Not sure, small things get to me"
+       },
+       "w": {
+        "delayed": 2
+       }
+      }
+     ]
+    },
+    {
+     "q": {
+      "ar": "بعد خناقة، بتصالح إزاي؟",
+      "en": "After a fight, how do you make up?"
+     },
+     "o": [
+      {
+       "t": {
+        "ar": "بعد ما أهدى بكتير وبعتذر عن الصوت",
+        "en": "Once I calm down a lot, and apologise for the volume"
+       },
+       "w": {
+        "explode": 2
+       }
+      },
+      {
+       "t": {
+        "ar": "بعد فترة، وبنتكلم كأن مفيش حاجة",
+        "en": "After a while, we talk as if nothing happened"
+       },
+       "w": {
+        "cold": 2
+       }
+      },
+      {
+       "t": {
+        "ar": "بنتكلم ونحدد إيه اللي يتغير",
+        "en": "We talk and agree what changes"
+       },
+       "w": {
+        "logical": 2
+       }
+      },
+      {
+       "t": {
+        "ar": "بعد أيام لما أفهم أنا زعلان من إيه",
+        "en": "Days later, once I understand what upset me"
+       },
+       "w": {
+        "delayed": 2
+       }
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

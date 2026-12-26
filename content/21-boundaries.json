@@ -1,0 +1,494 @@
+{
+ "quizzes": [
+  {
+   "slug": "boundaries",
+   "cat": "friends",
+   "emoji": "🚧",
+   "title": {
+    "ar": "بتعرف تقول لأ؟",
+    "en": "Can You Say No?"
+   },
+   "desc": {
+    "ar": "الحدود مش قسوة، دي تعريف واضح للناس إنت مين. ٧ أسئلة على قدرتك تقول «لأ» من غير ما تحس بذنب.",
+    "en": "Boundaries aren't harshness, they're a clear definition of where you end. Seven questions on saying no without the guilt."
+   },
+   "results": [
+    {
+     "id": "clear",
+     "emoji": "🛡️",
+     "color": "#22c55e",
+     "name": {
+      "ar": "واضح الحدود",
+      "en": "Clear Lines"
+     },
+     "tagline": {
+      "ar": "بتقول لأ من غير خناقة، وبتفضل محبوب.",
+      "en": "You say no without a fight, and stay liked."
+     },
+     "desc": {
+      "ar": "بتعرف ترفض من غير ما تعتذر عشر مرات، وبتعرف تقبل مساعدة من غير إحساس بدين. الناس حواليك عارفين حدودك، وده مريحهم أكتر من ما بيضايقهم، لأن محدش مضطر يخمّن. اللي بيتعبك بس إنك ساعات بتحس إنك بتحمي نفسك أكتر من ما بتسمح بالقرب.",
+      "en": "You can refuse without apologising ten times, and accept help without feeling indebted. People around you know your lines, which comforts them more than it bothers them, because nobody has to guess. What tires you is occasionally feeling you guard yourself more than you allow closeness."
+     },
+     "advice": {
+      "ar": "خلي عندك حد واحد مرن: حاجة واحدة بتقول عليها أيوه حتى لو مرهقة. الحدود الحقيقية فيها باب، مش سور بس.",
+      "en": "Keep one flexible line: one thing you say yes to even when it's tiring. Real boundaries have a door, not just a wall."
+     },
+     "strengths": {
+      "ar": [
+       "بتطلب اللي محتاجه بوضوح",
+       "مش بتتعب من كتر التنازل"
+      ],
+      "en": [
+       "You ask clearly for what you need",
+       "You don't wear out from constant compromise"
+      ]
+     },
+     "weaknesses": {
+      "ar": [
+       "ساعات بتبان جامد في موقف محتاج ليونة",
+       "بتقلل فرص إن حد يقرب منك"
+      ],
+      "en": [
+       "You can seem rigid in a moment needing softness",
+       "You reduce chances for people to get close"
+      ]
+     }
+    },
+    {
+     "id": "soft",
+     "emoji": "🫧",
+     "color": "#f59e0b",
+     "name": {
+      "ar": "بتقول أيوه على طول",
+      "en": "Always Yes"
+     },
+     "tagline": {
+      "ar": "بتوافق في اللحظة، وبتتعب بعدها لوحدك.",
+      "en": "You agree on the spot, and pay for it alone."
+     },
+     "desc": {
+      "ar": "بتقول أيوه قبل ما تفكر، لأن «لأ» بتحس إنها بتزعّل حد. وبعدين تلاقي نفسك مشغول بمهام حد تاني، ومضيّع وقتك، ومتضايق من اللي وافقت له. المشكلة إن اللي قدامك مابيعرفش إنك مش قادر، إنت اللي قلتله إنك قادر.",
+      "en": "You say yes before thinking, because no feels like hurting someone. Then you're busy with someone else's tasks, losing your time, and quietly annoyed at the person you agreed to. The trouble is they don't know you couldn't, you're the one who said you could."
+     },
+     "advice": {
+      "ar": "جملة واحدة تكفي: «خليني أشوف وأرد عليك». الجملة دي بتشتري الوقت اللي بيخلي «لأ» ممكنة.",
+      "en": "One sentence is enough: 'let me check and get back to you'. It buys the time that makes no possible."
+     },
+     "strengths": {
+      "ar": [
+       "حد بيعتمد عليه فعلاً",
+       "بتخلي الناس مرتاحين معاك"
+      ],
+      "en": [
+       "You're genuinely reliable",
+       "You make people comfortable"
+      ]
+     },
+     "weaknesses": {
+      "ar": [
+       "بتوافق وبعدين تتضايق",
+       "بتفضى طاقتك على طلبات غيرك"
+      ],
+      "en": [
+       "You agree then resent",
+       "Your energy goes to other people's asks"
+      ]
+     }
+    },
+    {
+     "id": "guilt",
+     "emoji": "⛓️",
+     "color": "#8b5cf6",
+     "name": {
+      "ar": "بتقول لأ وبتندم",
+      "en": "No, Then Guilt"
+     },
+     "tagline": {
+      "ar": "بتعرف ترفض، بس بتفضل تفكر فيها ساعات.",
+      "en": "You can refuse, then think about it for hours."
+     },
+     "desc": {
+      "ar": "إنت في النص: بتقول لأ لما لازم، بس بعدها بتفضل تراجع نفسك، ويمكن ترجع تقول أيوه في الآخر عشان ترتاح من الإحساس. الحدود عندك موجودة بس متهددة من جوه، وكل مرة بتحتاج مجهود كبير تثبتها.",
+      "en": "You're in the middle: you say no when you must, then keep re-examining it, and sometimes flip to yes just to get rid of the feeling. Your lines exist but they're undermined from inside, and holding each one costs a lot."
+     },
+     "advice": {
+      "ar": "قبل ما ترفض، قرر إنت هتندم قد إيه وقبول ده مسبقاً. الندم البسيط بعد «لأ» طبيعي، ومش معناه إنك غلطت.",
+      "en": "Before refusing, decide how much guilt you'll accept in advance. Mild guilt after a no is normal, it doesn't mean you were wrong."
+     },
+     "strengths": {
+      "ar": [
+       "حساس لاحتياج الناس",
+       "بتفكر قبل ما تحكم على حد"
+      ],
+      "en": [
+       "You're sensitive to people's needs",
+       "You think before judging someone"
+      ]
+     },
+     "weaknesses": {
+      "ar": [
+       "بتنقض قرارك في الآخر",
+       "الذنب بياخد وقت أكبر من القرار نفسه"
+      ],
+      "en": [
+       "You undo your own decision",
+       "The guilt takes longer than the decision"
+      ]
+     }
+    },
+    {
+     "id": "wall",
+     "emoji": "🧱",
+     "color": "#06b6d4",
+     "name": {
+      "ar": "سور مش حدود",
+      "en": "Wall, Not Boundary"
+     },
+     "tagline": {
+      "ar": "بترفض كل حاجة، عشان محدش يطلب منك حاجة.",
+      "en": "You refuse everything so nobody asks anything."
+     },
+     "desc": {
+      "ar": "حدودك قوية لدرجة إنها بتمنع القرب كله: بتقول لأ قبل ما تسمع الطلب، وبتفترض إن أي حد عايز حاجة يبقى مستغل. ده بيحميك فعلاً من وجع قديم، بس بيحميك كمان من ناس كويسين كانوا هيفضلوا.",
+      "en": "Your lines are strong enough to block all closeness: you refuse before hearing the ask, and assume anyone wanting something is using you. It genuinely protects you from an old hurt, and it also protects you from good people who would have stayed."
+     },
+     "advice": {
+      "ar": "جرّب تسمع الطلب كامل قبل ما ترد مرة واحدة في الأسبوع. لو حسيت بضيق، ده مش سبب ترفض، ده سبب تفكر.",
+      "en": "Once a week, hear the full ask before answering. If you feel tightness, that's a reason to think, not a reason to refuse."
+     },
+     "strengths": {
+      "ar": [
+       "مش بتتستغل بسهولة",
+       "بتعرف تحمي وقتك"
+      ],
+      "en": [
+       "You're not easily used",
+       "You protect your time"
+      ]
+     },
+     "weaknesses": {
+      "ar": [
+       "بتخسر قرّب وناس كويسين",
+       "بتفسر الطلبات كأنها هجوم"
+      ],
+      "en": [
+       "You lose closeness and good people",
+       "You read requests as attacks"
+      ]
+     }
+    }
+   ],
+   "questions": [
+    {
+     "q": {
+      "ar": "صاحبك طلب منك حاجة وإنت مش قادر. بتقول إيه؟",
+      "en": "A friend asks for something you can't do. You say…"
+     },
+     "o": [
+      {
+       "t": {
+        "ar": "«مش قادر النهاردة، بس أقدر بكرة»",
+        "en": "'Not today, but I can tomorrow'"
+       },
+       "w": {
+        "clear": 2
+       }
+      },
+      {
+       "t": {
+        "ar": "«ماشي» وبعدين أتوه في التنفيذ",
+        "en": "'Sure', then struggle through it"
+       },
+       "w": {
+        "soft": 2
+       }
+      },
+      {
+       "t": {
+        "ar": "«لأ» وبعدها أفضل أفكر إني قسيت",
+        "en": "'No', then keep thinking I was harsh"
+       },
+       "w": {
+        "guilt": 2
+       }
+      },
+      {
+       "t": {
+        "ar": "«لأ» من غير ما أسمع الطلب كامل",
+        "en": "'No' before hearing the whole ask"
+       },
+       "w": {
+        "wall": 2
+       }
+      }
+     ]
+    },
+    {
+     "q": {
+      "ar": "حد طلب منك خدمة في وقت متأخر وأنت مرهق. أول رد فعلك؟",
+      "en": "Someone asks a favour late while you're exhausted. First reaction?"
+     },
+     "o": [
+      {
+       "t": {
+        "ar": "بقول إني مرهق وأقترح وقت تاني",
+        "en": "Say I'm exhausted and suggest another time"
+       },
+       "w": {
+        "clear": 2
+       }
+      },
+      {
+       "t": {
+        "ar": "بوافق وبعدين أزعل من نفسي",
+        "en": "Agree, then resent myself"
+       },
+       "w": {
+        "soft": 2
+       }
+      },
+      {
+       "t": {
+        "ar": "أرفض وبعدين أفتكرها كتير",
+        "en": "Refuse, then replay it"
+       },
+       "w": {
+        "guilt": 2
+       }
+      },
+      {
+       "t": {
+        "ar": "أرفض على طول من غير تفكير",
+        "en": "Refuse instantly without thinking"
+       },
+       "w": {
+        "wall": 2
+       }
+      }
+     ]
+    },
+    {
+     "q": {
+      "ar": "لما حد يطلب منك حاجة، أول حاجة بتحسها؟",
+      "en": "When someone asks you for something, first feeling?"
+     },
+     "o": [
+      {
+       "t": {
+        "ar": "بحسب إذا كنت أقدر ولا لأ",
+        "en": "I check whether I can"
+       },
+       "w": {
+        "clear": 2
+       }
+      },
+      {
+       "t": {
+        "ar": "إحساس إن لازم أوافق",
+        "en": "A sense I must agree"
+       },
+       "w": {
+        "soft": 2
+       }
+      },
+      {
+       "t": {
+        "ar": "ضيق وبعدين ذنب",
+        "en": "Tightness, then guilt"
+       },
+       "w": {
+        "guilt": 2
+       }
+      },
+      {
+       "t": {
+        "ar": "حس إن حد عايز حاجة مني تاني",
+        "en": "Here's someone wanting something again"
+       },
+       "w": {
+        "wall": 2
+       }
+      }
+     ]
+    },
+    {
+     "q": {
+      "ar": "إيه أصعب جملة عندك؟",
+      "en": "Which sentence is hardest for you?"
+     },
+     "o": [
+      {
+       "t": {
+        "ar": "«لأ» — بس بقولها لما لازم",
+        "en": "'No', though I say it when I must"
+       },
+       "w": {
+        "clear": 2
+       }
+      },
+      {
+       "t": {
+        "ar": "«لأ» — تقريباً مابقولهاش",
+        "en": "'No', I almost never say it"
+       },
+       "w": {
+        "soft": 2
+       }
+      },
+      {
+       "t": {
+        "ar": "«محتاج مساعدة»",
+        "en": "'I need help'"
+       },
+       "w": {
+        "guilt": 1,
+        "wall": 1
+       }
+      },
+      {
+       "t": {
+        "ar": "«تعالى، أنا فاضي»",
+        "en": "'Come, I'm free'"
+       },
+       "w": {
+        "wall": 2
+       }
+      }
+     ]
+    },
+    {
+     "q": {
+      "ar": "لما تحس إن حد قرّب أوي، بتعمل إيه؟",
+      "en": "When someone gets very close, you…"
+     },
+     "o": [
+      {
+       "t": {
+        "ar": "بسمح بالقرب وبحافظ على مساحتي",
+        "en": "Allow it and keep my space"
+       },
+       "w": {
+        "clear": 2
+       }
+      },
+      {
+       "t": {
+        "ar": "بفتح كل حاجة وبنسى نفسي",
+        "en": "Open everything and lose myself"
+       },
+       "w": {
+        "soft": 2
+       }
+      },
+      {
+       "t": {
+        "ar": "بقلق وبعدها ببعد شوية",
+        "en": "Get anxious and step back a bit"
+       },
+       "w": {
+        "guilt": 2
+       }
+      },
+      {
+       "t": {
+        "ar": "ببعد على طول",
+        "en": "Step back right away"
+       },
+       "w": {
+        "wall": 2
+       }
+      }
+     ]
+    },
+    {
+     "q": {
+      "ar": "بعد ما ترفض طلب حد، بتعمل إيه؟",
+      "en": "After refusing someone, you…"
+     },
+     "o": [
+      {
+       "t": {
+        "ar": "بكمل يومي عادي",
+        "en": "Carry on normally"
+       },
+       "w": {
+        "clear": 2
+       }
+      },
+      {
+       "t": {
+        "ar": "ببعت رسالة أطمن وأرجع أوافق",
+        "en": "Text to smooth it over and end up agreeing"
+       },
+       "w": {
+        "soft": 2
+       }
+      },
+      {
+       "t": {
+        "ar": "بفضل أفكر إني كنت قاسي",
+        "en": "Keep thinking I was too harsh"
+       },
+       "w": {
+        "guilt": 2
+       }
+      },
+      {
+       "t": {
+        "ar": "مش بفكر، الرفض عادي عندي",
+        "en": "I don't think about it, refusing is normal for me"
+       },
+       "w": {
+        "wall": 2
+       }
+      }
+     ]
+    },
+    {
+     "q": {
+      "ar": "لو حد قالك «إنت صعب توصل له»، هتاخدها إزاي؟",
+      "en": "If someone said 'you're hard to reach', how would you take it?"
+     },
+     "o": [
+      {
+       "t": {
+        "ar": "غريبة، أنا واضح مع الناس",
+        "en": "Odd, I'm clear with people"
+       },
+       "w": {
+        "clear": 2
+       }
+      },
+      {
+       "t": {
+        "ar": "هزعل وأحاول أكون أسهل",
+        "en": "Be hurt and try to be easier"
+       },
+       "w": {
+        "soft": 2
+       }
+      },
+      {
+       "t": {
+        "ar": "هفكر فيها كتير وأشك في نفسي",
+        "en": "Think about it a lot and doubt myself"
+       },
+       "w": {
+        "guilt": 2
+       }
+      },
+      {
+       "t": {
+        "ar": "عادي، مش لازم كل حد يوصل لي",
+        "en": "Fine, not everyone needs to reach me"
+       },
+       "w": {
+        "wall": 2
+       }
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
