@@ -1,0 +1,495 @@
+{
+ "quizzes": [
+  {
+   "slug": "overthinking",
+   "cat": "self",
+   "emoji": "🌀",
+   "title": {
+    "ar": "التفكير الزائد",
+    "en": "Overthinking"
+   },
+   "desc": {
+    "ar": "التفكير مشكلة بس لما بيلف في نفس المكان. ٧ أسئلة تقولك دماغك بتفكر ولا بتلف.",
+    "en": "Thinking only becomes a problem when it circles the same spot. Seven questions on whether your mind is thinking or spinning."
+   },
+   "results": [
+    {
+     "id": "analyzer",
+     "emoji": "🔍",
+     "color": "#22c55e",
+     "name": {
+      "ar": "المحلل",
+      "en": "The Analyzer"
+     },
+     "tagline": {
+      "ar": "بتفكر كتير، بس بتخرج بنتيجة.",
+      "en": "You think a lot, and you come out with an answer."
+     },
+     "desc": {
+      "ar": "بتفكر في نفس الحاجة أكتر من الناس حواليك، بس عندك مخرج: بتوصل لقرار، بتكتب ملاحظة، بتسأل سؤال أحسن. التفكير عندك أداة شغل مش حلقة. الخط اللي بتعديه ساعات هو إنك تفضل تفكر في حاجة مالهاش حل، بدل ما تسميها كده وتقفلها.",
+      "en": "You think about the same thing more than people around you do, but you have an exit: you reach a decision, write a note, ask a better question. For you thinking is a tool, not a loop. The line you sometimes cross is staying on a problem that has no answer instead of naming it and closing it."
+     },
+     "advice": {
+      "ar": "قبل ما تبدأ تفكر، اسأل: «فيه قرار في آخر التفكير ده؟» لو لأ، التفكير مش تفكير، ده قلق بيلبس شكل تحليل.",
+      "en": "Before you start thinking, ask: does this end in a decision? If not, it isn't thinking, it's worry dressed as analysis."
+     },
+     "strengths": {
+      "ar": [
+       "بتشوف اللي غيرك بيعديه",
+       "بتوصل لقرارات مدروسة فعلاً"
+      ],
+      "en": [
+       "You notice what others walk past",
+       "You reach genuinely considered decisions"
+      ]
+     },
+     "weaknesses": {
+      "ar": [
+       "بتاخد وقت أطول من اللازم في قرارات بسيطة",
+       "ساعات بتفكر بدل ما تسأل الشخص نفسه"
+      ],
+      "en": [
+       "Simple decisions take you too long",
+       "You sometimes think instead of asking the person"
+      ]
+     }
+    },
+    {
+     "id": "loop",
+     "emoji": "🔁",
+     "color": "#ef4444",
+     "name": {
+      "ar": "الحلقة",
+      "en": "The Loop"
+     },
+     "tagline": {
+      "ar": "نفس الموقف، نفس الجملة، نفس الساعة.",
+      "en": "Same scene, same sentence, same hour."
+     },
+     "desc": {
+      "ar": "دماغك بيرجع لنفس الموقف بعد أيام وسنين، ويعيده بزوايا جديدة، وفي كل مرة بيحس إنه قرب يفهمه. المشكلة إن الحلقة مالهاش نهاية طبيعية: مفيش جواب بيقفلها، لأنها مش سؤال، دي محاولة إنك تحس إنك مسيطر على حاجة عدّت.",
+      "en": "Your mind returns to the same scene after days and years, replaying it from new angles, and each time it feels like you're close to understanding it. The trouble is the loop has no natural end: no answer closes it, because it isn't a question, it's an attempt to feel in control of something that's already passed."
+     },
+     "advice": {
+      "ar": "اكتب الموقف مرة واحدة على ورق بجملة واحدة، وحدد إيه الدرس. بعد كده، كل مرة يرجع، قول «ده مكتوب عندي» وماكمّلش. الحلقة بتضعف لما تسيبها من غير وقود.",
+      "en": "Write the scene down once, in one sentence, and name the lesson. After that, every time it comes back, say it's already written and don't continue. A loop weakens when you stop feeding it."
+     },
+     "strengths": {
+      "ar": [
+       "بتاخد المواقف على محمل الجد",
+       "ذاكرتك للتفاصيل قوية"
+      ],
+      "en": [
+       "You take things seriously",
+       "Your memory for detail is strong"
+      ]
+     },
+     "weaknesses": {
+      "ar": [
+       "بتعيد نفس الحوار في دماغك عشر مرات",
+       "بتنام متأخر بسبب حلقة مش بتخلص"
+      ],
+      "en": [
+       "You replay the same conversation ten times",
+       "You sleep late because a loop won't end"
+      ]
+     }
+    },
+    {
+     "id": "reader",
+     "emoji": "👀",
+     "color": "#8b5cf6",
+     "name": {
+      "ar": "قارئ النوايا",
+      "en": "The Mind Reader"
+     },
+     "tagline": {
+      "ar": "«ردّ بكلمة واحدة، أكيد زعلان مني.»",
+      "en": "\"One-word reply. They must be upset with me.\""
+     },
+     "desc": {
+      "ar": "أغلب تفكيرك الزائد عن الناس مش عن نفسك: ليه رد كده؟ ليه ماردّش؟ يعني إيه «تمام» بنقطة؟ إنت بتقرأ نوايا في حاجات صغيرة أوي، وبتتعامل معاها كأنها حقيقة، وبعدين تتصرف على أساسها. المشكلة إن قراءتك ساعات بتطلع صح فعلاً، وده اللي بيخليك تكمّل.",
+      "en": "Most of your overthinking isn't about you, it's about other people: why that reply? why no reply? what does a period after 'fine' mean? You read intentions into very small signals, treat them as fact, then act on them. The trouble is your reading is sometimes genuinely right, which is exactly what keeps you going."
+     },
+     "advice": {
+      "ar": "استخدم قاعدة واحدة: قبل ما تبني على قراءة، اسأل سؤال واحد حقيقي. «إنت كويس؟ حسيت إن ردك كان مختلف.» ده بيوفر عليك أسبوع تفكير.",
+      "en": "Use one rule: before building on a reading, ask one real question. 'You okay? Your reply felt different.' It saves you a week of thinking."
+     },
+     "strengths": {
+      "ar": [
+       "بتلقط تغيّر المزاج بسرعة",
+       "الناس بتحس إنك فاهمهم"
+      ],
+      "en": [
+       "You catch mood shifts fast",
+       "People feel understood by you"
+      ]
+     },
+     "weaknesses": {
+      "ar": [
+       "بتفسّر الحاجات على غير حقيقتها",
+       "بتتصرف على أساس قراءة مش سؤال"
+      ],
+      "en": [
+       "You misread small things",
+       "You act on a reading instead of asking"
+      ]
+     }
+    },
+    {
+     "id": "future",
+     "emoji": "🌫️",
+     "color": "#06b6d4",
+     "name": {
+      "ar": "قلق المستقبل",
+      "en": "The Future Worrier"
+     },
+     "tagline": {
+      "ar": "بتعيش سيناريوهات لسه ماحصلتش، وبتتعب منها دلوقتي.",
+      "en": "You live through scenarios that haven't happened, and get tired of them now."
+     },
+     "desc": {
+      "ar": "تفكيرك الزائد كله لقدام: لو فشلت؟ لو مرضت؟ لو خسرت الشغل؟ دماغك بيشتغل كأنه بيحميك، فبيعملك كل السيناريوهات الوحشة قبل ما تحصل. بس الإحساس اللي بتاخده منها حقيقي، فبتتعب من مصايب ماحصلتش، وساعات بتاخد قرارات خايفة على أساسها.",
+      "en": "All your overthinking points forward: what if I fail, get sick, lose the job? Your mind works as if protecting you, running every bad scenario before it happens. But the feeling it gives you is real, so you tire out from disasters that never occurred, and sometimes make fearful decisions because of them."
+     },
+     "advice": {
+      "ar": "اكتب السيناريو الوحش اللي بيدور في دماغك، وجنبه اكتب: «لو حصل، أول خطوة إيه؟» القلق بيهدى لما يبقى عنده خطة بدل ما يبقى عنده صورة.",
+      "en": "Write the bad scenario running in your head, and next to it write: if it happens, what's step one? Worry settles when it has a plan instead of a picture."
+     },
+     "strengths": {
+      "ar": [
+       "بتستعد للاحتمالات بدري",
+       "بتاخد مسؤولية حياتك بجدية"
+      ],
+      "en": [
+       "You prepare for possibilities early",
+       "You take your life seriously"
+      ]
+     },
+     "weaknesses": {
+      "ar": [
+       "بتتعب من حاجات ماحصلتش",
+       "بتخاف تاخد خطوات فيها مجازفة"
+      ],
+      "en": [
+       "You tire over things that never happened",
+       "You avoid steps that carry risk"
+      ]
+     }
+    }
+   ],
+   "questions": [
+    {
+     "q": {
+      "ar": "بعد كلام مع حد، بتفضل تفكر فيه؟",
+      "en": "After a conversation, do you keep thinking about it?"
+     },
+     "o": [
+      {
+       "t": {
+        "ar": "بفكر شوية وأطلع بفكرة أو قرار",
+        "en": "A bit, and I come out with an idea or decision"
+       },
+       "w": {
+        "analyzer": 2
+       }
+      },
+      {
+       "t": {
+        "ar": "بفضل أعيد نفس الجمل في دماغي",
+        "en": "I replay the same sentences in my head"
+       },
+       "w": {
+        "loop": 2
+       }
+      },
+      {
+       "t": {
+        "ar": "بحلل كل كلمة قالها وحسّها",
+        "en": "I analyse every word and tone"
+       },
+       "w": {
+        "reader": 2
+       }
+      },
+      {
+       "t": {
+        "ar": "بفكر في اللي ممكن يحصل بعدها",
+        "en": "I think about what might happen next"
+       },
+       "w": {
+        "future": 2
+       }
+      }
+     ]
+    },
+    {
+     "q": {
+      "ar": "قبل النوم، دماغك بيعمل إيه؟",
+      "en": "Before sleep, your mind…"
+     },
+     "o": [
+      {
+       "t": {
+        "ar": "بيراجع اليوم بهدوء وبعدين بنام",
+        "en": "Reviews the day calmly, then I sleep"
+       },
+       "w": {
+        "analyzer": 2
+       }
+      },
+      {
+       "t": {
+        "ar": "بيرجع لموقف قديم ويعيده",
+        "en": "Goes back to an old scene and replays it"
+       },
+       "w": {
+        "loop": 2
+       }
+      },
+      {
+       "t": {
+        "ar": "بيفكر في ردود ناس ومواقفهم",
+        "en": "Runs through people's replies and attitudes"
+       },
+       "w": {
+        "reader": 2
+       }
+      },
+      {
+       "t": {
+        "ar": "بيخطط لكل حاجة ممكن تغلط بكرة",
+        "en": "Plans for everything that could go wrong tomorrow"
+       },
+       "w": {
+        "future": 2
+       }
+      }
+     ]
+    },
+    {
+     "q": {
+      "ar": "رسالة من صاحبك ردّ عليها بكلمة واحدة. إيه أول حاجة في دماغك؟",
+      "en": "A friend replies with one word. First thought?"
+     },
+     "o": [
+      {
+       "t": {
+        "ar": "«مشغول غالباً» وبكمّل يومي",
+        "en": "Probably busy, and I move on"
+       },
+       "w": {
+        "analyzer": 2
+       }
+      },
+      {
+       "t": {
+        "ar": "بفتكر آخر مرة اتكلمنا وحصل فيها إيه",
+        "en": "I recall the last time we talked and what happened"
+       },
+       "w": {
+        "loop": 2
+       }
+      },
+      {
+       "t": {
+        "ar": "«أكيد زعلان مني»",
+        "en": "They must be upset with me"
+       },
+       "w": {
+        "reader": 2
+       }
+      },
+      {
+       "t": {
+        "ar": "«أكيد العلاقة بتضعف»",
+        "en": "The friendship must be fading"
+       },
+       "w": {
+        "future": 2,
+        "reader": 1
+       }
+      }
+     ]
+    },
+    {
+     "q": {
+      "ar": "لما تفكر كتير في حاجة، بتوصل لإيه؟",
+      "en": "When you think a lot about something, you end up…"
+     },
+     "o": [
+      {
+       "t": {
+        "ar": "بقرار واضح، حتى لو مش مثالي",
+        "en": "With a clear decision, even if imperfect"
+       },
+       "w": {
+        "analyzer": 2
+       }
+      },
+      {
+       "t": {
+        "ar": "لتعب ومفيش نتيجة جديدة",
+        "en": "Tired with nothing new"
+       },
+       "w": {
+        "loop": 2
+       }
+      },
+      {
+       "t": {
+        "ar": "لتفسير لسلوك حد",
+        "en": "With an explanation for someone's behaviour"
+       },
+       "w": {
+        "reader": 2
+       }
+      },
+      {
+       "t": {
+        "ar": "لسيناريو وحش وحل ممكن له",
+        "en": "A bad scenario and a possible fix"
+       },
+       "w": {
+        "future": 2
+       }
+      }
+     ]
+    },
+    {
+     "q": {
+      "ar": "حاجة وحشة حصلت خلاص وانتهت. إنت…",
+      "en": "Something bad already happened and ended. You…"
+     },
+     "o": [
+      {
+       "t": {
+        "ar": "بتاخد الدرس وبتمشي",
+        "en": "Take the lesson and move on"
+       },
+       "w": {
+        "analyzer": 2
+       }
+      },
+      {
+       "t": {
+        "ar": "بتفضل ترجع لها بالتفكير",
+        "en": "Keep going back to it"
+       },
+       "w": {
+        "loop": 2
+       }
+      },
+      {
+       "t": {
+        "ar": "بتفكر الناس شايفينك إزاي بعدها",
+        "en": "Think about how people see you after it"
+       },
+       "w": {
+        "reader": 2
+       }
+      },
+      {
+       "t": {
+        "ar": "بتفكر إنها بداية لسلسلة أسوأ",
+        "en": "Think it's the start of worse to come"
+       },
+       "w": {
+        "future": 2
+       }
+      }
+     ]
+    },
+    {
+     "q": {
+      "ar": "قرار صغير زي اختيار مطعم. إنت…",
+      "en": "A small decision, like picking a restaurant. You…"
+     },
+     "o": [
+      {
+       "t": {
+        "ar": "بتختار في ثانية",
+        "en": "Choose in a second"
+       },
+       "w": {
+        "analyzer": 1,
+        "future": 1
+       }
+      },
+      {
+       "t": {
+        "ar": "بتقارن كذا مرة وترجع لنفس الخيارات",
+        "en": "Compare repeatedly and circle the same options"
+       },
+       "w": {
+        "loop": 2
+       }
+      },
+      {
+       "t": {
+        "ar": "بتفكر الناس هتحكم عليك إزاي",
+        "en": "Think how people will judge the pick"
+       },
+       "w": {
+        "reader": 2
+       }
+      },
+      {
+       "t": {
+        "ar": "بتفكر لو الاختيار طلع وحش",
+        "en": "Think about it going wrong"
+       },
+       "w": {
+        "future": 2
+       }
+      }
+     ]
+    },
+    {
+     "q": {
+      "ar": "لو حد قالك «إنت بتفكر كتير»، بتحس إن ده…",
+      "en": "If someone says you think too much, it feels…"
+     },
+     "o": [
+      {
+       "t": {
+        "ar": "مش دقيق، أنا بفكر وبوصل لحاجة",
+        "en": "Inaccurate, I think and reach something"
+       },
+       "w": {
+        "analyzer": 2
+       }
+      },
+      {
+       "t": {
+        "ar": "صح، وبضايق منه بس مش عارف أوقفه",
+        "en": "True, and it bothers me but I can't stop"
+       },
+       "w": {
+        "loop": 2
+       }
+      },
+      {
+       "t": {
+        "ar": "صح، بس ده لأني بلقط حاجات غيري مش شايفها",
+        "en": "True, but only because I notice what others miss"
+       },
+       "w": {
+        "reader": 2
+       }
+      },
+      {
+       "t": {
+        "ar": "صح، بس لو مافكرتش هحس إني مش مستعد",
+        "en": "True, but if I don't I'll feel unprepared"
+       },
+       "w": {
+        "future": 2
+       }
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

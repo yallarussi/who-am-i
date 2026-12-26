@@ -1,0 +1,498 @@
+{
+ "quizzes": [
+  {
+   "slug": "study-burnout",
+   "cat": "work",
+   "emoji": "📚",
+   "title": {
+    "ar": "الاحتراق الدراسي",
+    "en": "Student Burnout"
+   },
+   "desc": {
+    "ar": "الاحتراق مش كسل، ومش ضعف في الإرادة. ٧ أسئلة تقولك إنت لسه متحمس، ولا بتستحمل، ولا خلاص اتحرقت.",
+    "en": "Burnout isn't laziness, and it isn't weak willpower. Seven questions on whether you're still eager, just pushing through, or already burned out."
+   },
+   "results": [
+    {
+     "id": "eager",
+     "emoji": "🔥",
+     "color": "#22c55e",
+     "name": {
+      "ar": "لسه مشدود",
+      "en": "Still Eager"
+     },
+     "tagline": {
+      "ar": "المذاكرة بتتعبك، بس لسه فيها حاجة بتحبها.",
+      "en": "Studying tires you, but there's still something in it you love."
+     },
+     "desc": {
+      "ar": "إنت في المنطقة الحلوة: بتتعب وبتزهق زي أي حد، بس في وسط الزهق لسه فيه لحظة بتفتح كتاب من فضول مش من خوف. ده مش طبيعي عند كل الناس، ومحافظتك عليه أهم من أي درجة.",
+      "en": "You're in the good zone: you get tired and bored like anyone, but somewhere in the boredom there's still a moment where you open a book out of curiosity, not fear. Not everyone has that, and keeping it matters more than any grade."
+     },
+     "advice": {
+      "ar": "احمي الحاجة اللي بتستمتع بيها دي: حطّها في وقت تكون فيه فايق، مش آخر اليوم لما دماغك تقفل.",
+      "en": "Protect the part you enjoy: put it where you're actually awake, not at the end of the day when your brain has shut down."
+     },
+     "strengths": {
+      "ar": [
+       "بتفضل فضولي وسط الضغط",
+       "بتعرف تفرّق بين اللي بيحمسك واللي بيجبرك"
+      ],
+      "en": [
+       "You stay curious under pressure",
+       "You can tell what excites you from what forces you"
+      ]
+     },
+     "weaknesses": {
+      "ar": [
+       "ساعات بتستنزف نفسك من غير ما تحس",
+       "بتفتكر إن التعب ده عادي ولازم تكمل"
+      ],
+      "en": [
+       "You drain yourself without noticing",
+       "You assume the tiredness is normal and you must push on"
+      ]
+     }
+    },
+    {
+     "id": "worn",
+     "emoji": "😮‍💨",
+     "color": "#f59e0b",
+     "name": {
+      "ar": "متعب بس مكمل",
+      "en": "Tired But Pushing"
+     },
+     "tagline": {
+      "ar": "بتعمل اللي عليك، بس الحماس بقى حاجة بتفتكرها مش حاجة بتحسها.",
+      "en": "You do what's required, but enthusiasm is now something you remember, not something you feel."
+     },
+     "desc": {
+      "ar": "لسه بتسلّم وبتذاكر، بس بقيت بتعملها بالعافية: بتفتح الملف وتقفل الساعة بعد نص ساعة وأنت مش فاكر إنت قريت إيه. ده أول سلم الاحتراق، وسهل جداً إنه يفضل سر مكانه لشهور لأن شكلك من بره كويس.",
+      "en": "You still show up and study, but it's forced: you open the file, and half an hour later you can't remember what you read. This is the first step of burnout, and it can sit quietly for months because from the outside you look fine."
+     },
+     "advice": {
+      "ar": "اختار مادة واحدة بس وقلل هدف الأسبوع لنصّه. مش هتتأخر، إنت بتحاول تمنع انهيار أكبر.",
+      "en": "Pick one subject and cut this week's target in half. You're not falling behind, you're stopping a bigger collapse."
+     },
+     "strengths": {
+      "ar": [
+       "بتكمّل حتى لما مبسوطش",
+       "عندك انضباط لسه شغال"
+      ],
+      "en": [
+       "You keep going when you're not enjoying it",
+       "Your discipline still works"
+      ]
+     },
+     "weaknesses": {
+      "ar": [
+       "بتذاكر كمية مش فهم",
+       "بتخبي التعب عشان محدش يزعّل منك"
+      ],
+      "en": [
+       "You study quantity, not understanding",
+       "You hide the tiredness so nobody worries"
+      ]
+     }
+    },
+    {
+     "id": "burned",
+     "emoji": "🕯️",
+     "color": "#ef4444",
+     "name": {
+      "ar": "محروق فعلاً",
+      "en": "Actually Burned Out"
+     },
+     "tagline": {
+      "ar": "مش مش قادر تذاكر، إنت خلصت كل اللي عندك.",
+      "en": "It's not that you can't study, it's that you've run out."
+     },
+     "desc": {
+      "ar": "اللي بتسميه تسويف هو في الحقيقة إن جسمك ودماغك رافضين. بتقعد بالساعات قدام الشاشة من غير إنتاج، بتنام وحش، وبتحس بذنب طول اليوم على حاجة مش قادر تعملها. ده مش مشكلة أخلاقية، ده إنذار إن الرصيد خلص.",
+      "en": "What you call procrastination is your body and brain refusing. You sit for hours in front of a screen producing nothing, sleep badly, and feel guilty all day about something you can't do. This isn't a moral failing, it's the account running dry."
+     },
+     "advice": {
+      "ar": "لو ده مستمر أكتر من أسبوعين وبيمنعك عن الدراسة فعلاً، ده وقت تتكلم مع حد مختص. ولو مش جاهز، ابدأ بحاجة واحدة صغيرة النهاردة: ١٥ دقيقة، وبعدها قوم.",
+      "en": "If this has lasted more than two weeks and is actually blocking your studying, it's time to talk to someone qualified. If you're not ready, start with one small thing today: 15 minutes, then stop."
+     },
+     "strengths": {
+      "ar": [
+       "بتعرف تعترف إن فيه مشكلة",
+       "بتستحمل ضغط طويل من غير ما تبان"
+      ],
+      "en": [
+       "You can admit there's a problem",
+       "You carry long pressure without showing it"
+      ]
+     },
+     "weaknesses": {
+      "ar": [
+       "بتسمي الإنهاك تسويف",
+       "بتقارن نفسك بناس بتشوف شكلهم من بره بس"
+      ],
+      "en": [
+       "You call exhaustion procrastination",
+       "You compare yourself to people you only see from outside"
+      ]
+     }
+    },
+    {
+     "id": "detached",
+     "emoji": "🧊",
+     "color": "#64748b",
+     "name": {
+      "ar": "بارد ومنفصل",
+      "en": "Detached"
+     },
+     "tagline": {
+      "ar": "بقيت بتمشي على الإجراءات، والنتيجة مابقتش تفرق.",
+      "en": "You go through the motions, and the result stopped mattering."
+     },
+     "desc": {
+      "ar": "ده أخطر شكل لأنه أهدى: مش بتشتكي، بتسلّم، بتدخل الامتحان وتخرج، بس جواك حاجة قفلت. الدرجة بقت رقم، والمادة بقت إجراء. لما الحماس يموت قبل التعب، الجسم بيحمي نفسه بالبرود.",
+      "en": "This is the quietest and most dangerous shape: you don't complain, you submit, you sit the exam and leave, but something inside has shut. Grades became numbers and subjects became paperwork. When enthusiasm dies before the exhaustion does, the mind protects itself with coldness."
+     },
+     "advice": {
+      "ar": "دور على حاجة واحدة صغيرة في المادة ليها علاقة بحياتك الحقيقية، واربطها بيها. البرود بيتكسر بالمعنى، مش بالانضباط.",
+      "en": "Find one small piece of the subject that touches your real life and connect it there. Coldness breaks on meaning, not on discipline."
+     },
+     "strengths": {
+      "ar": [
+       "بتفضل شغال حتى من غير دافع",
+       "مش بتنهار تحت الضغط"
+      ],
+      "en": [
+       "You keep functioning with no motivation",
+       "You don't fall apart under pressure"
+      ]
+     },
+     "weaknesses": {
+      "ar": [
+       "ساعات بتفقد الاهتمام بأي حاجة",
+       "بتنسى تسأل نفسك إنت عايز إيه"
+      ],
+      "en": [
+       "You sometimes lose interest in everything",
+       "You forget to ask yourself what you want"
+      ]
+     }
+    }
+   ],
+   "questions": [
+    {
+     "q": {
+      "ar": "بتقعد على المكتب، وبعد ربع ساعة تلاقي نفسك…",
+      "en": "You sit down to study. Fifteen minutes later you're…"
+     },
+     "o": [
+      {
+       "t": {
+        "ar": "غرقان في الموضوع ومش حاسس بالوقت",
+        "en": "Deep in it, unaware of time"
+       },
+       "w": {
+        "eager": 2,
+        "worn": 1
+       }
+      },
+      {
+       "t": {
+        "ar": "قريت صفحتين وبصيت على الموبايل",
+        "en": "Two pages in and reaching for your phone"
+       },
+       "w": {
+        "worn": 2
+       }
+      },
+      {
+       "t": {
+        "ar": "قاعد بس مش عارف أبدأ منين",
+        "en": "Sitting there not knowing where to start"
+       },
+       "w": {
+        "burned": 2
+       }
+      },
+      {
+       "t": {
+        "ar": "بذاكر بالعافية عشان لازم، مش أكتر",
+        "en": "Grinding because I have to, nothing more"
+       },
+       "w": {
+        "detached": 2,
+        "worn": 1
+       }
+      }
+     ]
+    },
+    {
+     "q": {
+      "ar": "آخر مرة حسيت إنك متحمس لمادة أو مشروع دراسي كانت…",
+      "en": "The last time you actually felt excited about a subject or project was…"
+     },
+     "o": [
+      {
+       "t": {
+        "ar": "الأسبوع ده",
+        "en": "This week"
+       },
+       "w": {
+        "eager": 2
+       }
+      },
+      {
+       "t": {
+        "ar": "الشهر ده، وحاجات بسيطة",
+        "en": "This month, small things"
+       },
+       "w": {
+        "eager": 1,
+        "worn": 2
+       }
+      },
+      {
+       "t": {
+        "ar": "مش فاكر، فترة طويلة",
+        "en": "I can't remember, it's been long"
+       },
+       "w": {
+        "burned": 2
+       }
+      },
+      {
+       "t": {
+        "ar": "المواضيع نفسها مابقتش تهمني",
+        "en": "Subjects themselves stopped mattering"
+       },
+       "w": {
+        "detached": 2
+       }
+      }
+     ]
+    },
+    {
+     "q": {
+      "ar": "لما تفكر في الدراسة، أول إحساس بيجيلك إيه؟",
+      "en": "When you think about studying, what comes first?"
+     },
+     "o": [
+      {
+       "t": {
+        "ar": "فضول، فيه حاجة عايز أفهمها",
+        "en": "Curiosity, there's something I want to understand"
+       },
+       "w": {
+        "eager": 2
+       }
+      },
+      {
+       "t": {
+        "ar": "ضغط الوقت والتزاماتي",
+        "en": "Time pressure and my commitments"
+       },
+       "w": {
+        "worn": 2
+       }
+      },
+      {
+       "t": {
+        "ar": "تقيل، وحاسس إني مش قادر",
+        "en": "Heavy, like I can't"
+       },
+       "w": {
+        "burned": 2,
+        "worn": 1
+       }
+      },
+      {
+       "t": {
+        "ar": "ولا حاجة، إحساس عادي جداً",
+        "en": "Nothing, just neutral"
+       },
+       "w": {
+        "detached": 2
+       }
+      }
+     ]
+    },
+    {
+     "q": {
+      "ar": "نومك في الفترة الأخيرة؟",
+      "en": "How's your sleep been lately?"
+     },
+     "o": [
+      {
+       "t": {
+        "ar": "منتظم وبقوم مرتاح",
+        "en": "Regular, I wake up rested"
+       },
+       "w": {
+        "eager": 2
+       }
+      },
+      {
+       "t": {
+        "ar": "بسهر عشان بذاكر، وبقوم تعبان",
+        "en": "I stay up studying and wake up tired"
+       },
+       "w": {
+        "worn": 2
+       }
+      },
+      {
+       "t": {
+        "ar": "بنام متأخر جداً وبصحى مش قادر أقوم",
+        "en": "I sleep very late and can't get up"
+       },
+       "w": {
+        "burned": 2
+       }
+      },
+      {
+       "t": {
+        "ar": "بنام كتير أوي أو قليل أوي، ومش مهتم",
+        "en": "Way too much or way too little, and I don't care"
+       },
+       "w": {
+        "detached": 2,
+        "burned": 1
+       }
+      }
+     ]
+    },
+    {
+     "q": {
+      "ar": "لما حد يسألك «الدراسة عاملة إيه؟» بترد إزاي؟",
+      "en": "When someone asks how studying's going, you…"
+     },
+     "o": [
+      {
+       "t": {
+        "ar": "بتكلمه عن حاجة عجبتني",
+        "en": "Tell them about something I liked"
+       },
+       "w": {
+        "eager": 2
+       }
+      },
+      {
+       "t": {
+        "ar": "«ماشي، الحمد لله» وبس",
+        "en": "Fine, thanks, that's it"
+       },
+       "w": {
+        "worn": 2
+       }
+      },
+      {
+       "t": {
+        "ar": "بتضحك وتغيّر الموضوع",
+        "en": "Laugh and change the subject"
+       },
+       "w": {
+        "burned": 2
+       }
+      },
+      {
+       "t": {
+        "ar": "«مش مهم» أو بتسيب السؤال من غير رد",
+        "en": "Doesn't matter, or say nothing"
+       },
+       "w": {
+        "detached": 2
+       }
+      }
+     ]
+    },
+    {
+     "q": {
+      "ar": "الدرجة الحلوة اللي كنت بتفرح بيها زمان، بقت إيه؟",
+      "en": "The good grade you used to be proud of, what is it now?"
+     },
+     "o": [
+      {
+       "t": {
+        "ar": "لسه بفرح بيها وبحتفل",
+        "en": "Still makes me happy, I celebrate"
+       },
+       "w": {
+        "eager": 2
+       }
+      },
+      {
+       "t": {
+        "ar": "بحس براحة يوم وبعدها القلق يرجع",
+        "en": "One day of relief, then the worry returns"
+       },
+       "w": {
+        "worn": 2
+       }
+      },
+      {
+       "t": {
+        "ar": "«كان لازم أجيب أعلى»",
+        "en": "I should have got higher"
+       },
+       "w": {
+        "burned": 2
+       }
+      },
+      {
+       "t": {
+        "ar": "بقيت رقم ومش فارقة",
+        "en": "Just a number, doesn't matter"
+       },
+       "w": {
+        "detached": 2
+       }
+      }
+     ]
+    },
+    {
+     "q": {
+      "ar": "لو خدت أسبوع كامل إجازة من الدراسة، هتحس بإيه؟",
+      "en": "If you took a full week off from studying, you'd feel…"
+     },
+     "o": [
+      {
+       "t": {
+        "ar": "راحة حقيقية وبرجع أحسن",
+        "en": "Real rest, I come back better"
+       },
+       "w": {
+        "eager": 2
+       }
+      },
+      {
+       "t": {
+        "ar": "بفرح أول يومين وبعدين بقلق على اللي ورايا",
+        "en": "Happy for two days then anxious about the backlog"
+       },
+       "w": {
+        "worn": 2
+       }
+      },
+      {
+       "t": {
+        "ar": "ذنب طول الأسبوع ومش هعرف أرتاح",
+        "en": "Guilty all week, I won't be able to rest"
+       },
+       "w": {
+        "burned": 2
+       }
+      },
+      {
+       "t": {
+        "ar": "ولا حاجة، الأيام بتبقى زي بعضيها",
+        "en": "Nothing, days feel the same"
+       },
+       "w": {
+        "detached": 2
+       }
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

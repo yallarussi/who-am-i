@@ -1,0 +1,495 @@
+{
+ "quizzes": [
+  {
+   "slug": "procrastination",
+   "cat": "self",
+   "emoji": "⏳",
+   "title": {
+    "ar": "إنت بتأجّل ليه؟",
+    "en": "Why Do You Procrastinate?"
+   },
+   "desc": {
+    "ar": "التسويف مش نوع واحد. ٧ أسئلة تفرّق بين اللي بيستنى الضغط، واللي بيسعى للكمال، واللي متجمّد، واللي مشتت.",
+    "en": "Procrastination isn't one thing. Seven questions to tell apart the pressure-seeker, the perfectionist, the frozen, and the distracted."
+   },
+   "results": [
+    {
+     "id": "deadline",
+     "emoji": "⏰",
+     "color": "#f59e0b",
+     "name": {
+      "ar": "بتشتغل بالضغط",
+      "en": "The Deadline Sprinter"
+     },
+     "tagline": {
+      "ar": "بتأجّل لحد ما الوقت يخلص، وبعدها بتشتغل أحسن من أي حد.",
+      "en": "You wait until the time is nearly gone, then outwork everyone."
+     },
+     "desc": {
+      "ar": "الضغط بيعمل حاجة في دماغك: بيلغي كل حاجة مالهاش لازمة وبيخليك مركّز. فإنت اتعلمت تستنى اللحظة دي، والنتيجة بتيجي فعلاً. المشكلة إنك بتدفع تمنها في حاجتين: جودة أقل في آخر ١٠٪ من الشغل، وجسمك اللي بياخد جرعة أدرينالين كل تسليمة.",
+      "en": "Pressure does something to your brain: it cancels everything unnecessary and locks your focus. So you learned to wait for that moment, and it does work. The cost is two things: the last 10% of the work is weaker, and your body takes an adrenaline hit every deadline."
+     },
+     "advice": {
+      "ar": "ماتحاولش تشتغل بدري زي الناس، جرّب حاجة أصغر: حدد موعد وهمي قبل الحقيقي بيومين وقول لحد إنه الموعد. الضغط اللي بتحتاجه هييجي، بس بدري.",
+      "en": "Don't try to become an early worker. Try something smaller: set a fake deadline two days early and tell someone it's the real one. You still get the pressure you need, just sooner."
+     },
+     "strengths": {
+      "ar": [
+       "بتشتغل بتركيز عالي تحت الضغط",
+       "بتعرف تفرّق بين المهم والباقي بسرعة"
+      ],
+      "en": [
+       "You focus hard under pressure",
+       "You quickly separate what matters from what doesn't"
+      ]
+     },
+     "weaknesses": {
+      "ar": [
+       "بتنام وحش قبل التسليمات",
+       "بتفوّت تفاصيل في آخر الشغل"
+      ],
+      "en": [
+       "You sleep badly before deadlines",
+       "You miss details in the final stretch"
+      ]
+     }
+    },
+    {
+     "id": "perfection",
+     "emoji": "💎",
+     "color": "#8b5cf6",
+     "name": {
+      "ar": "بتستنى النسخة الكاملة",
+      "en": "The Perfectionist"
+     },
+     "tagline": {
+      "ar": "مش مؤجّل، إنت مستني تبدأ صح.",
+      "en": "You're not delaying, you're waiting to start right."
+     },
+     "desc": {
+      "ar": "الفكرة عندك في دماغك كاملة، فمش عايز تكتبها ناقصة. بتعيد الترتيب، بتغيّر الخطة، بتفتح ملف جديد باسم أحسن، وبيعدّي أسبوع وأنت لسه بتحضّر للبداية. اللي بيوقفك مش الكسل، ده خوف إن أول نسخة تطلع عادية.",
+      "en": "You hold the whole idea in your head and refuse to write it down half-formed. You reorganise, change the plan, open a new file with a better name, and a week passes while you're still preparing to begin. What blocks you isn't laziness, it's fear that the first version will be ordinary."
+     },
+     "advice": {
+      "ar": "اعمل النسخة الوحشة قصداً وبسرعة، وخليك فخور بيها لأنها موجودة. التحسين سهل، البداية هي الصعبة.",
+      "en": "Deliberately make the bad version, fast, and be proud it exists. Improving is easy; starting is the hard part."
+     },
+     "strengths": {
+      "ar": [
+       "معاييرك عالية وبتفرق في النتيجة",
+       "بتشوف الأخطاء اللي غيرك مش شايفها"
+      ],
+      "en": [
+       "Your standards are high and they show",
+       "You see flaws others miss"
+      ]
+     },
+     "weaknesses": {
+      "ar": [
+       "بتخلص حاجات أقل بكتير",
+       "بتخلي الكمال سبب إنك ماتبدأش"
+      ],
+      "en": [
+       "You finish far fewer things",
+       "You use quality as a reason not to start"
+      ]
+     }
+    },
+    {
+     "id": "frozen",
+     "emoji": "🧊",
+     "color": "#64748b",
+     "name": {
+      "ar": "متجمّد",
+      "en": "The Frozen"
+     },
+     "tagline": {
+      "ar": "مش مش عايز تبدأ، إنت مش قادر تختار من فين.",
+      "en": "It's not that you won't start, you can't pick where."
+     },
+     "desc": {
+      "ar": "المهمة بتبان كبيرة أوي في دماغك، فبتتحول من «شغل» لـ«تهديد». وقتها الجسم بيعمل حاجة غريبة: بيقفل. بتقعد ساكت قدام الشاشة، بتعمل حاجات تافهة، وبتحس بذنب في نفس الوقت. ده مش تسويف بالمعنى، ده انسداد.",
+      "en": "The task looks so big in your head that it stops being work and becomes a threat. Then your body does something odd: it shuts. You sit in silence in front of a screen, do trivial things, and feel guilty at the same time. This isn't procrastination in the usual sense, it's a jam."
+     },
+     "advice": {
+      "ar": "ماتحاولش تبدأ المهمة. ابدأ أصغر خطوة ممكنة: افتح الملف بس، أو اكتب عنوان. الحركة بتكسر الانسداد، والقرارات بتيجي بعدها.",
+      "en": "Don't try to start the task. Start the smallest step: just open the file, or type the title. Movement breaks the jam, and the decisions follow."
+     },
+     "strengths": {
+      "ar": [
+       "حساس للمشاكل الحقيقية مش بس السطحية",
+       "لما بتبدأ بتفهم بعمق"
+      ],
+      "en": [
+       "You sense real problems, not just surface ones",
+       "Once you start, you understand deeply"
+      ]
+     },
+     "weaknesses": {
+      "ar": [
+       "بتحمل إحساس تقيل لوحدك",
+       "بتقفل أكتر لما المهمة تكبر"
+      ],
+      "en": [
+       "You carry the heaviness alone",
+       "You shut down more as tasks grow"
+      ]
+     }
+    },
+    {
+     "id": "distracted",
+     "emoji": "📱",
+     "color": "#06b6d4",
+     "name": {
+      "ar": "مشتت",
+      "en": "The Distracted"
+     },
+     "tagline": {
+      "ar": "بتذاكر ٨ ساعات، منهم ٦ على الموبايل.",
+      "en": "You study for eight hours, six of them on your phone."
+     },
+     "desc": {
+      "ar": "إنت مش بتأجّل المهمة، إنت بتعملها في الخلفية وسط عشر حاجات. كل مرة تقوم من المذاكرة وتسيب دماغك تاخد جرعة سريعة، لازم ترجع تبدأ من الأول. التعب الحقيقي مش من الشغل، ده من التنقل بين الشغل.",
+      "en": "You're not avoiding the task, you're doing it in the background among ten others. Every time you get up and give your brain a quick hit, you have to start over. The real tiredness isn't from the work, it's from switching."
+     },
+     "advice": {
+      "ar": "مش محتاج إرادة أقوى، محتاج مسافة: الموبايل في أوضة تانية لمدة ٢٥ دقيقة. جرب مرة واحدة وشوف الفرق بنفسك.",
+      "en": "You don't need more willpower, you need distance: phone in another room for 25 minutes. Try it once and see the difference yourself."
+     },
+     "strengths": {
+      "ar": [
+       "بتلقط أفكار كتير بسرعة",
+       "بتعرف تتعامل مع أكتر من حاجة"
+      ],
+      "en": [
+       "You catch many ideas fast",
+       "You can juggle more than one thing"
+      ]
+     },
+     "weaknesses": {
+      "ar": [
+       "بتبدأ كتير وتخلص قليل",
+       "بتنسى إنت كنت بتعمل إيه"
+      ],
+      "en": [
+       "You start a lot and finish little",
+       "You forget what you were doing"
+      ]
+     }
+    }
+   ],
+   "questions": [
+    {
+     "q": {
+      "ar": "قدامك مهمة تسليمها بعد أسبوع. بتعمل إيه أول يوم؟",
+      "en": "You have a task due in a week. What do you do on day one?"
+     },
+     "o": [
+      {
+       "t": {
+        "ar": "أبدأ على طول وأخلص جزء كبير",
+        "en": "Start right away and finish a big chunk"
+       },
+       "w": {
+        "perfection": 1,
+        "distracted": 1
+       }
+      },
+      {
+       "t": {
+        "ar": "أخطط وأجهز وأعدّل الخطة",
+        "en": "Plan, prepare, refine the plan"
+       },
+       "w": {
+        "perfection": 2
+       }
+      },
+      {
+       "t": {
+        "ar": "أفتح المهمة وأقفلها وأقول هبدأ بكرة",
+        "en": "Open it, close it, say I'll start tomorrow"
+       },
+       "w": {
+        "frozen": 2
+       }
+      },
+      {
+       "t": {
+        "ar": "أعمل أي حاجة تانية وأسيبها لآخر الأسبوع",
+        "en": "Do anything else and leave it for the end"
+       },
+       "w": {
+        "deadline": 2
+       }
+      }
+     ]
+    },
+    {
+     "q": {
+      "ar": "إيه أكتر لحظة بتوقفك؟",
+      "en": "What's the moment that stops you most?"
+     },
+     "o": [
+      {
+       "t": {
+        "ar": "لما أحس إن الوقت ضيق أوي",
+        "en": "When I feel the time is too tight"
+       },
+       "w": {
+        "frozen": 2
+       }
+      },
+      {
+       "t": {
+        "ar": "لما أحس إن اللي بعمله مش أحسن حاجة ممكنة",
+        "en": "When I feel what I'm doing isn't the best possible"
+       },
+       "w": {
+        "perfection": 2
+       }
+      },
+      {
+       "t": {
+        "ar": "لما ييجي إشعار أو حد يكلمني",
+        "en": "When a notification or a person arrives"
+       },
+       "w": {
+        "distracted": 2
+       }
+      },
+      {
+       "t": {
+        "ar": "مفيش، أنا ببدأ بس بعدين بجرّي في الآخر",
+        "en": "Nothing, I start but then sprint at the end"
+       },
+       "w": {
+        "deadline": 2
+       }
+      }
+     ]
+    },
+    {
+     "q": {
+      "ar": "بتقعد ساعتين على المهمة، إيه اللي بيحصل فعلاً؟",
+      "en": "You sit for two hours on the task. What actually happens?"
+     },
+     "o": [
+      {
+       "t": {
+        "ar": "بشتغل متواصل وبكمل بعدها",
+        "en": "I work straight through and keep going"
+       },
+       "w": {
+        "perfection": 1,
+        "deadline": 1
+       }
+      },
+      {
+       "t": {
+        "ar": "ببدأ، بوقف، ببدأ، بوقف",
+        "en": "Start, stop, start, stop"
+       },
+       "w": {
+        "distracted": 2
+       }
+      },
+      {
+       "t": {
+        "ar": "بفضل أبص في الشاشة من غير ما أكتب حاجة",
+        "en": "I stare at the screen without writing anything"
+       },
+       "w": {
+        "frozen": 2
+       }
+      },
+      {
+       "t": {
+        "ar": "بشتغل كويس بس في آخر نص ساعة",
+        "en": "I work well only in the last half hour"
+       },
+       "w": {
+        "deadline": 2
+       }
+      }
+     ]
+    },
+    {
+     "q": {
+      "ar": "لما تلاقي نفسك بتأجّل، بتقول لنفسك إيه؟",
+      "en": "When you catch yourself delaying, what do you tell yourself?"
+     },
+     "o": [
+      {
+       "t": {
+        "ar": "«لسه فيه وقت، هخلصه في الآخر بسرعة»",
+        "en": "There's still time, I'll knock it out at the end"
+       },
+       "w": {
+        "deadline": 2
+       }
+      },
+      {
+       "t": {
+        "ar": "«لازم أعمله صح، مش دلوقتي»",
+        "en": "It has to be done right, not now"
+       },
+       "w": {
+        "perfection": 2
+       }
+      },
+      {
+       "t": {
+        "ar": "«مش عارف أبدأ منين»",
+        "en": "I don't know where to start"
+       },
+       "w": {
+        "frozen": 2
+       }
+      },
+      {
+       "t": {
+        "ar": "«بس أشوف الرسائل دي وبعدين»",
+        "en": "Just these messages and then I'll start"
+       },
+       "w": {
+        "distracted": 2
+       }
+      }
+     ]
+    },
+    {
+     "q": {
+      "ar": "المهمة اللي بتأجلها أكتر، شكلها إيه؟",
+      "en": "The task you delay most, what does it look like?"
+     },
+     "o": [
+      {
+       "t": {
+        "ar": "مملة ومكررة، مالهاش أي معنى",
+        "en": "Boring and repetitive, no meaning"
+       },
+       "w": {
+        "deadline": 2
+       }
+      },
+      {
+       "t": {
+        "ar": "فيها حكم على شغلي، ونتيجتها بتفرق",
+        "en": "It's judged, and the result matters"
+       },
+       "w": {
+        "perfection": 2
+       }
+      },
+      {
+       "t": {
+        "ar": "كبيرة ومش واضحة، مش عارف حجمها",
+        "en": "Big and unclear, I can't size it"
+       },
+       "w": {
+        "frozen": 2
+       }
+      },
+      {
+       "t": {
+        "ar": "مش صعبة، بس سهلة إني أنساها",
+        "en": "Not hard, just easy to forget"
+       },
+       "w": {
+        "distracted": 2
+       }
+      }
+     ]
+    },
+    {
+     "q": {
+      "ar": "قبل التسليمات الكبيرة، نومك بيبقى إيه؟",
+      "en": "Before big deadlines, how do you sleep?"
+     },
+     "o": [
+      {
+       "t": {
+        "ar": "عادي، بس متأخر شوية",
+        "en": "Normal, just a bit late"
+       },
+       "w": {
+        "deadline": 2
+       }
+      },
+      {
+       "t": {
+        "ar": "بحاول أنام وأنا شايل إن فيه حاجة ناقصة",
+        "en": "I try to sleep carrying something unfinished"
+       },
+       "w": {
+        "perfection": 2
+       }
+      },
+      {
+       "t": {
+        "ar": "مش بنام كويس ومش قادر أبدأ الصبح",
+        "en": "I sleep badly and can't start in the morning"
+       },
+       "w": {
+        "frozen": 2
+       }
+      },
+      {
+       "t": {
+        "ar": "بنام متأخر جداً وأنا على الموبايل",
+        "en": "Very late, on my phone"
+       },
+       "w": {
+        "distracted": 2
+       }
+      }
+     ]
+    },
+    {
+     "q": {
+      "ar": "لو جربت تبدأ المهمة على طول، إيه اللي بيمنعك؟",
+      "en": "If you try to start right now, what gets in the way?"
+     },
+     "o": [
+      {
+       "t": {
+        "ar": "مابمنعنيش حاجة لو الضغط بقى حقيقي",
+        "en": "Nothing, once the pressure is real"
+       },
+       "w": {
+        "deadline": 2
+       }
+      },
+      {
+       "t": {
+        "ar": "حاسس إني محتاج أجهز أكتر الأول",
+        "en": "I feel I need to prepare more first"
+       },
+       "w": {
+        "perfection": 2
+       }
+      },
+      {
+       "t": {
+        "ar": "ببص على الحجم الكلي وأتجمّد",
+        "en": "I look at the whole size and freeze"
+       },
+       "w": {
+        "frozen": 2
+       }
+      },
+      {
+       "t": {
+        "ar": "بفتح حاجة تانية من غير ما أحس",
+        "en": "I open something else without noticing"
+       },
+       "w": {
+        "distracted": 2
+       }
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
