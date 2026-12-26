@@ -51,6 +51,13 @@ jobs:
           grep -q '/privacy/' dist/sitemap.xml || fail "sitemap is missing /privacy/"
           grep -q '/terms/'   dist/sitemap.xml || fail "sitemap is missing /terms/"
           grep -q 'site-foot' dist/index.html || fail "site footer (legal links) missing from the landing page"
+          if [ -f ads.json ]; then
+            UNITS=$(node -e 'const a=require("./ads.json");console.log((a.units||[a]).length)')
+            echo "ad units configured: $UNITS"
+            FOUND=$(grep -o 'data-size=' dist/index.html | wc -l)
+            test "$FOUND" -eq "$UNITS" || fail "landing page has $FOUND ad units, expected $UNITS"
+            grep -q 'srcdoc=' dist/index.html || fail "ad units must each run in their own iframe"
+          fi
           BYTES=$(wc -c < dist/data/quizzes.json)
           echo "data bundle bytes: $BYTES"
           test "$BYTES" -gt 200000 || fail "data bundle suspiciously small ($BYTES bytes)"
