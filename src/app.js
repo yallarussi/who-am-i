@@ -492,13 +492,6 @@
       var q = findQuiz(slug);
       if (!q) { notFound(); return; }
       S.quiz = q;
-      var pre = qs("a");
-      if (pre && /^[0-9]+$/.test(pre) && pre.length === q.questions.length) {
-        S.answers = pre.split("").map(function (d) { return Math.min(q.questions[0].o.length - 1, parseInt(d, 10)); });
-        S.idx = q.questions.length - 1;
-        computeResult();
-        return;
-      }
       if (S.result) renderResult(); else if (S.answers.length) renderQuestion(); else renderQuizIntro();
     } else {
       renderHome();
