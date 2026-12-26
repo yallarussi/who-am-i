@@ -232,3 +232,15 @@ h1.hero-title{direction:ltr;unicode-bidi:isolate;display:block}
 .ad-slot:empty{display:none}
 .ad-inner{min-height:250px;width:300px;max-width:100%;overflow:hidden}
 .ad-slot::before{content:"";display:block}
+
+/* ---- legal pages + site footer ---- */
+.legal{max-width:760px;margin:0 auto;padding:32px 20px 8px;line-height:1.9}
+.legal h1{font-size:clamp(1.5rem,5vw,2.1rem);margin:0 0 8px;font-weight:900}
+.legal-lead{color:var(--muted,#9aa3b2);margin:0 0 24px;font-size:.98rem}
+.legal h2{font-size:1.05rem;margin:26px 0 6px;font-weight:800}
+.legal h3{font-size:.86rem;margin:10px 0 4px;font-weight:700;opacity:.62;letter-spacing:.02em;direction:ltr;text-align:left}
+.legal p{margin:0 0 6px;font-size:.95rem}
+.legal p[dir="ltr"]{text-align:left;opacity:.78;font-size:.9rem;line-height:1.75}
+.site-foot{max-width:760px;margin:0 auto;padding:18px 20px 40px;text-align:center;font-size:.85rem;color:var(--muted,#9aa3b2);display:flex;flex-wrap:wrap;gap:6px 10px;justify-content:center;align-items:center}
+.site-foot a{color:inherit;text-decoration:none;border-bottom:1px solid rgba(154,163,178,.35);padding-bottom:1px}
+.site-foot p{flex-basis:100%;margin:6px 0 0;font-size:.78rem;opacity:.75;line-height:1.6}

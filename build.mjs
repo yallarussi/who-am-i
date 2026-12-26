@@ -90,6 +90,33 @@ function html(template, q) {
     .replaceAll("{{ADSLOT}}", adSlot());
 }
 
+function legalPages(cssHash) {
+  const data = JSON.parse(fs.readFileSync(path.join(ROOT, "src/legal.json"), "utf8"));
+  const tpl = fs.readFileSync(path.join(ROOT, "src/legal.html"), "utf8");
+  const out = [];
+  for (const kind of Object.keys(data)) {
+    const page = data[kind];
+    const body = page.sections.map(s =>
+      `<h2>${s.h.ar}</h2>\n<p>${s.p.ar}</p>\n<h3>${s.h.en}</h3>\n<p dir="ltr" lang="en">${s.p.en}</p>`
+    ).join("\n");
+    const head = `<h1>${page.title.ar}</h1>\n<p class="legal-lead">${page.desc.ar}</p>`;
+    const doc = tpl
+      .replaceAll("{{LANG}}", "ar")
+      .replaceAll("{{DIR}}", "rtl")
+      .replaceAll("{{TITLE}}", page.title.ar.replace(/"/g, "&quot;"))
+      .replaceAll("{{DESC}}", page.desc.ar.replace(/"/g, "&quot;"))
+      .replaceAll("{{URL}}", `${SITE}/${kind}/`)
+      .replace("{{BODY}}", head + "\n" + body)
+      .replaceAll("{{ADSLOT}}", adSlot())
+      .replace('href="/assets/styles.css"', `href="/assets/styles.css?v=${cssHash}"`);
+    const dir = path.join(DIST, kind);
+    fs.mkdirSync(dir, { recursive: true });
+    fs.writeFileSync(path.join(dir, "index.html"), doc);
+    out.push(kind);
+  }
+  return out;
+}
+
 function main() {
   const quizzes = readAll();
   const slugs = new Set();
@@ -129,6 +156,7 @@ function main() {
       .replace('src="/assets/app.js"', `src="/assets/app.js?v=${jsHash}"`);
     fs.writeFileSync(fp, htmlOut);
   }
+  const legal = legalPages(cssHash);
   fs.copyFileSync(path.join(ROOT, "src/styles.css"), path.join(DIST, "assets/styles.css"));
   fs.copyFileSync(path.join(ROOT, "src/app.js"), path.join(DIST, "assets/app.js"));
   fs.copyFileSync(path.join(ROOT, "src/favicon.svg"), path.join(DIST, "assets/favicon.svg"));
@@ -142,7 +170,8 @@ function main() {
 
   const sitemap = ['<?xml version="1.0" encoding="UTF-8"?>', '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">',
     `<url><loc>${SITE}/</loc></url>`,
-    ...quizzes.map(q => `<url><loc>${SITE}/q/${q.slug}/</loc></url>`), "</urlset>"].join("\n");
+    ...quizzes.map(q => `<url><loc>${SITE}/q/${q.slug}/</loc></url>`),
+    ...legal.map(k => `<url><loc>${SITE}/${k}/</loc></url>`), "</urlset>"].join("\n");
   fs.writeFileSync(path.join(DIST, "sitemap.xml"), sitemap);
   fs.writeFileSync(path.join(DIST, "robots.txt"), `User-agent: *\nAllow: /\nSitemap: ${SITE}/sitemap.xml\n`);
   const inKey = path.join(ROOT, "indexnow-key.txt");
@@ -158,7 +187,7 @@ function main() {
   const qn = quizzes.reduce((n, q) => n + q.questions.length, 0);
   const on = quizzes.reduce((n, q) => n + q.questions.reduce((m, i) => m + i.o.length, 0), 0);
   const rn = quizzes.reduce((n, q) => n + q.results.length, 0);
-  console.log(JSON.stringify({ quizzes: qCount, questions: qn, options: on, results: rn, pages: qCount + 1,
+  console.log(JSON.stringify({ quizzes: qCount, questions: qn, options: on, results: rn, pages: qCount + 1 + legal.length,
     questionsPerQuiz: [...new Set(quizzes.map(q => q.questions.length))].sort((a,b)=>a-b),
     optionsPerQuestion: [...new Set(quizzes.flatMap(q => q.questions.map(i => i.o.length)))].sort((a,b)=>a-b),
     bytes: fs.readdirSync(DIST, { recursive: true }).length }, null, 2));

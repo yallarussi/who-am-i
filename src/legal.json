@@ -1,0 +1,136 @@
+{
+ "privacy": {
+  "title": {
+   "ar": "الخصوصية — WHO AM I؟",
+   "en": "Privacy — WHO AM I?"
+  },
+  "desc": {
+   "ar": "إيه البيانات اللي بتتجمع في الموقع، وإيه لأ. بصراحة ومن غير كلام كتير.",
+   "en": "What this site collects and what it doesn't. Plainly."
+  },
+  "sections": [
+   {
+    "h": {
+     "ar": "مفيش حسابات ومفيش تسجيل",
+     "en": "No accounts, no sign-up"
+    },
+    "p": {
+     "ar": "الموقع مش بيطلب منك اسم ولا إيميل ولا رقم تليفون، ومفيش أي قاعدة بيانات للمستخدمين. مفيش حاجة بتترفع من جهازك، ونتيجة الاختبار بتتحسب جوه المتصفح بتاعك.",
+     "en": "The site doesn't ask for your name, email or phone, and there is no user database. Nothing is uploaded from your device, and your quiz result is calculated inside your own browser."
+    }
+   },
+   {
+    "h": {
+     "ar": "اللي بيتحفظ على جهازك",
+     "en": "What is stored on your device"
+    },
+    "p": {
+     "ar": "بنحفظ حاجتين بس في التخزين المحلي للمتصفح: اللغة اللي اخترتها (عربي/إنجليزي) والوضع (فاتح/غامق). الحاجتين دول مش بيتبعتوا لأي حد، وبيتمسحوا لو مسحت بيانات المتصفح.",
+     "en": "We keep only two things in your browser's local storage: the language you picked (Arabic/English) and the theme (light/dark). Neither is sent anywhere, and both disappear if you clear your browser data."
+    }
+   },
+   {
+    "h": {
+     "ar": "الصورة اللي بتشاركها",
+     "en": "The card you share"
+    },
+    "p": {
+     "ar": "كارت النتيجة بيتولّد على جهازك كصورة. لما تضغط مشاركة، الصورة بتروح للتطبيق اللي إنت اختارته (زي واتساب) على مسؤوليتك، والموقع مش بيحتفظ بنسخة منها.",
+     "en": "The result card is generated on your device as an image. When you tap share, the image goes to whichever app you picked (WhatsApp, for example) under your own control, and the site keeps no copy."
+    }
+   },
+   {
+    "h": {
+     "ar": "الإعلانات",
+     "en": "Advertising"
+    },
+    "p": {
+     "ar": "الموقع بيعرض إعلانات من شبكة إعلانية خارجية. الشبكة دي ممكن تحط كوكيز أو معرّفات على المتصفح عشان تعرض إعلانات وتقيسها، وده بيحصل على مستوى الشبكة نفسها مش عندنا. تقدر تمنع الكوكيز من إعدادات المتصفح، والموقع هيشتغل عادي من غيرها.",
+     "en": "The site shows ads from a third-party ad network. That network may set cookies or identifiers on your browser to serve and measure ads; that happens on their side, not ours. You can block cookies in your browser settings and the site still works."
+    }
+   },
+   {
+    "h": {
+     "ar": "خطوط جوجل",
+     "en": "Google Fonts"
+    },
+    "p": {
+     "ar": "بنستخدم خطوط من جوجل عشان الشكل يبان صح. جوجل بتشوف عنوان الـIP بتاعك وقت تحميل الخط، زي أي موقع بتحمّل منه ملف.",
+     "en": "We load fonts from Google so the text renders properly. Google sees your IP address when the font loads, as with any site you fetch a file from."
+    }
+   },
+   {
+    "h": {
+     "ar": "مفيش تتبع من عندنا",
+     "en": "No tracking by us"
+    },
+    "p": {
+     "ar": "مفيش أدوات تحليلات، ولا بيكسلات تتبع، ولا بيع بيانات. مفيش حاجة عنك بتتخزن عندنا عشان تتباع.",
+     "en": "There is no analytics tooling, no tracking pixels, and no data selling. Nothing about you is stored on our side to be sold."
+    }
+   }
+  ]
+ },
+ "terms": {
+  "title": {
+   "ar": "الشروط — WHO AM I؟",
+   "en": "Terms — WHO AM I?"
+  },
+  "desc": {
+   "ar": "الموقع ترفيهي. النتائج مش تشخيص نفسي ولا طبي، ومش نصيحة مهنية.",
+   "en": "This site is for entertainment. Results are not a psychological or medical diagnosis, and not professional advice."
+  },
+  "sections": [
+   {
+    "h": {
+     "ar": "ترفيهي — مش تشخيص",
+     "en": "Entertainment, not diagnosis"
+    },
+    "p": {
+     "ar": "كل الاختبارات والنتائج هنا معمولة للتسلية والكلام مع أصحابك. هي مش اختبار نفسي معتمد، ومش تشخيص لحالة طبية أو نفسية، ومش بديل عن رأي مختص. لو حاسس إنك محتاج مساعدة حقيقية، اتكلم مع حد مختص.",
+     "en": "Every quiz and result here exists for fun and for talking with your friends. It is not a validated psychological test, not a diagnosis of any medical or mental condition, and not a replacement for a professional. If you feel you need real help, speak to a qualified person."
+    }
+   },
+   {
+    "h": {
+     "ar": "النتيجة جاية من إجاباتك",
+     "en": "The result comes from your answers"
+    },
+    "p": {
+     "ar": "النتيجة بتتحسب بقواعد ثابتة على إجاباتك إنت. مفيش ذكاء اصطناعي بيحكم عليك، ومفيش حد بيقرا إجاباتك. يعني النتيجة بتتغير لو غيّرت إجاباتك، وده طبيعي.",
+     "en": "The result is calculated with fixed rules from the answers you give. No AI judges you and nobody reads your answers. That means the result changes if you change your answers, and that's expected."
+    }
+   },
+   {
+    "h": {
+     "ar": "الاستخدام",
+     "en": "Use of the site"
+    },
+    "p": {
+     "ar": "تقدر تستخدم الموقع وتشارك الكروت براحتك. ممنوع تعيد نشره كأنه منتجك أو تبيع نتايجه، وممنوع تحاول تعطّله أو تخترق أجزاءه.",
+     "en": "You're free to use the site and share your cards. Don't republish it as your own product or sell its results, and don't attempt to break or breach it."
+    }
+   },
+   {
+    "h": {
+     "ar": "الإعلانات والروابط الخارجية",
+     "en": "Ads and external links"
+    },
+    "p": {
+     "ar": "الموقع فيه إعلانات وروابط لمواقع تانية. إحنا مش مسؤولين عن محتوى المواقع دي ولا عن أي تعامل معاها.",
+     "en": "The site carries ads and links to other sites. We're not responsible for their content or for any dealings with them."
+    }
+   },
+   {
+    "h": {
+     "ar": "من غير ضمانات",
+     "en": "No warranties"
+    },
+    "p": {
+     "ar": "الموقع شغال زي ما هو. ممكن يحصل توقف أو خطأ، ومفيش ضمان إن النتايج دقيقة أو إن الخدمة مستمرة.",
+     "en": "The site is provided as-is. It may break or have errors, and there's no guarantee the results are accurate or the service stays up."
+    }
+   }
+  ]
+ }
+}

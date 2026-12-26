@@ -43,6 +43,14 @@ jobs:
           echo "quizzes in bundle: $QUIZZES"
           test "$QUIZZES" -ge 30 || fail "expected at least 30 quizzes in the data bundle, found $QUIZZES"
           test "$PAGES" -eq "$QUIZZES" || fail "page count $PAGES does not match quiz count $QUIZZES"
+          test -s dist/privacy/index.html || fail "dist/privacy/index.html missing"
+          test -s dist/terms/index.html   || fail "dist/terms/index.html missing"
+          LOCS=$(grep -c '<loc>' dist/sitemap.xml)
+          echo "sitemap urls: $LOCS"
+          test "$LOCS" -eq "$((QUIZZES + 3))" || fail "sitemap has $LOCS urls, expected $((QUIZZES + 3)) (quizzes + home + privacy + terms)"
+          grep -q '/privacy/' dist/sitemap.xml || fail "sitemap is missing /privacy/"
+          grep -q '/terms/'   dist/sitemap.xml || fail "sitemap is missing /terms/"
+          grep -q 'site-foot' dist/index.html || fail "site footer (legal links) missing from the landing page"
           BYTES=$(wc -c < dist/data/quizzes.json)
           echo "data bundle bytes: $BYTES"
           test "$BYTES" -gt 200000 || fail "data bundle suspiciously small ($BYTES bytes)"
