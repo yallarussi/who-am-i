@@ -410,6 +410,11 @@
     ctx.strokeStyle = "rgba(255,255,255,.18)"; ctx.lineWidth = 2; ctx.stroke();
     ctx.fillStyle = "#ffffff"; ctx.fillText(pillTxt, W / 2, pillY + 2);
 
+    ctx.strokeStyle = "rgba(255,255,255,.10)"; ctx.lineWidth = 2;
+    ctx.beginPath(); ctx.moveTo(W / 2 - 220, pillY + 90); ctx.lineTo(W / 2 + 220, pillY + 90); ctx.stroke();
+    ctx.font = "500 32px " + font; ctx.fillStyle = "rgba(255,255,255,.62)";
+    var advLines = wrapText(ctx, pick(r.advice), W - 300, 2);
+    advLines.forEach(function (ln, i) { ctx.fillText(ln, W / 2, pillY + 170 + i * 48); });
     ctx.font = "700 30px " + font; ctx.fillStyle = "rgba(255,255,255,.55)";
     ctx.fillText(ar ? "جرّب الاختبار واعرف شخصيتك" : "Take the quiz, find your type", W / 2, H - 210);
     ctx.direction = "ltr";

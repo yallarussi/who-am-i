@@ -1,5 +1,6 @@
 import fs from "node:fs";
 import path from "node:path";
+import crypto from "node:crypto";
 
 const ROOT = path.dirname(new URL(import.meta.url).pathname);
 const SITE = process.env.SITE_URL || "https://whoam-i-8mt.pages.dev";
@@ -75,7 +76,7 @@ function html(template, q) {
     .replaceAll("{{TITLE}}", m.title.replace(/"/g, "&quot;"))
     .replaceAll("{{DESC}}", m.desc.replace(/"/g, "&quot;"))
     .replaceAll("{{URL}}", url)
-    .replaceAll("{{OGIMAGE}}", q ? `${SITE}/og/${q.slug}.png` : `${SITE}/og/home.png`)
+    .replaceAll("{{OGIMAGE}}", `${SITE}/og/home.png`)
     .replaceAll("{{QUIZ}}", q ? q.slug : "");
 }
 
@@ -100,6 +101,7 @@ function main() {
   fs.mkdirSync(path.join(DIST, "assets"), { recursive: true });
   fs.mkdirSync(path.join(DIST, "data"), { recursive: true });
   fs.mkdirSync(path.join(DIST, "og"), { recursive: true });
+  fs.copyFileSync(path.join(ROOT, "og.png"), path.join(DIST, "og/home.png"));
 
   const template = fs.readFileSync(path.join(ROOT, "src/index.html"), "utf8");
   fs.writeFileSync(path.join(DIST, "index.html"), html(template, null));
@@ -107,6 +109,15 @@ function main() {
     const dir = path.join(DIST, "q", q.slug);
     fs.mkdirSync(dir, { recursive: true });
     fs.writeFileSync(path.join(dir, "index.html"), html(template, q));
+  }
+  const cssHash = crypto.createHash("sha1").update(fs.readFileSync(path.join(ROOT, "src/styles.css"))).digest("hex").slice(0, 8);
+  const jsHash = crypto.createHash("sha1").update(fs.readFileSync(path.join(ROOT, "src/app.js"))).digest("hex").slice(0, 8);
+  for (const f of ["index.html", ...quizzes.map(q => path.join("q", q.slug, "index.html"))]) {
+    const fp = path.join(DIST, f);
+    const htmlOut = fs.readFileSync(fp, "utf8")
+      .replace('href="/assets/styles.css"', `href="/assets/styles.css?v=${cssHash}"`)
+      .replace('src="/assets/app.js"', `src="/assets/app.js?v=${jsHash}"`);
+    fs.writeFileSync(fp, htmlOut);
   }
   fs.copyFileSync(path.join(ROOT, "src/styles.css"), path.join(DIST, "assets/styles.css"));
   fs.copyFileSync(path.join(ROOT, "src/app.js"), path.join(DIST, "assets/app.js"));

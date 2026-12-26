@@ -224,4 +224,5 @@ html[data-theme="light"] .tag-list.bad li{color:#8a5b06}
   .qcard{min-height:auto}
   .site-head .wrap{height:58px}
 }
-.brand-txt b,h1.hero-title{direction:ltr;unicode-bidi:isolate;display:inline-block}
+.brand-txt b{direction:ltr;unicode-bidi:isolate;display:inline-block}
+h1.hero-title{direction:ltr;unicode-bidi:isolate;display:block}
