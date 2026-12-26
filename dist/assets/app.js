@@ -100,7 +100,7 @@
   function fmt(n) { return String(n); }
   var AR_D = "٠١٢٣٤٥٦٧٨٩";
   function dg(n) { return lang === "ar" ? String(n).replace(/[0-9]/g, function (d) { return AR_D[+d]; }) : String(n); }
-  function pctLabel() { return dg(S.result.pct) + (lang === "ar" ? "٪" : "%"); }
+  function pctLabel(p) { return dg(p) + (lang === "ar" ? "٪" : "%"); }
 
   function header() {
     return '<header class="site-head"><div class="wrap">' +
@@ -279,6 +279,7 @@
 
   function renderResult() {
     var q = S.quiz, r = resultOf(), url = quizUrl(q.slug);
+    var pct = S.result.pct;   // captured here: the page pill and the card both draw from this one value
     var isAr = lang === "ar";
     var html = header() + '<main><div class="wrap"><section class="result-wrap fade-in">' +
       '<div class="result-hero">' +
@@ -286,7 +287,7 @@
       '<div class="result-eyebrow">' + esc(t("resultEyebrow")) + ' · ' + esc(pick(q.title)) + '</div>' +
       '<h1 class="result-name">' + esc(pick(r.name)) + '</h1>' +
       '<p class="result-tagline">' + esc(pick(r.tagline)) + '</p>' +
-      '<span class="score-pill">' + esc(t("match")) + ' <b>' + pctLabel() + '</b></span>' +
+      '<span class="score-pill">' + esc(t("match")) + ' <b>' + pctLabel(pct) + '</b></span>' +
       '</div>' +
       '<div class="card-panel"><canvas id="card-canvas" width="1080" height="1350" aria-label="result card"></canvas>' +
       '<div class="share-row">' +
@@ -318,8 +319,8 @@
     wa.href = "https://wa.me/?text=" + encodeURIComponent(shareText + " " + url);
     el("retake-btn").onclick = function () { S.idx = 0; S.answers = []; S.result = null; renderQuizIntro(); };
     var cv = el("card-canvas");
-    if (document.fonts && document.fonts.ready) document.fonts.ready.then(function () { drawCard(cv, q, r); });
-    else drawCard(cv, q, r);
+    if (document.fonts && document.fonts.ready) document.fonts.ready.then(function () { drawCard(cv, q, r, pct); });
+    else drawCard(cv, q, r, pct);
     el("dl-btn").onclick = function () { downloadCard(cv, q); };
     el("share-btn").onclick = function () { shareCard(cv, q, r, shareText, url); };
   }
@@ -345,7 +346,10 @@
     return lines;
   }
 
-  function drawCard(cv, q, r) {
+  function drawCard(cv, q, r, pct) {
+    // the percentage is passed in, never read from S at draw time: the deferred font-ready draw
+    // must not be able to pick up a newer result's number and pair it with this result's name
+    if (typeof pct !== "number" || !isFinite(pct)) throw new Error("drawCard: pct must be a finite number, got " + pct);
     var ctx = cv.getContext("2d");
     var W = cv.width, H = cv.height, ar = lang === "ar";
     var font = ar ? "Cairo" : "Manrope";
@@ -414,7 +418,7 @@
     /* score pill */
     y += 76;
     ctx.font = "800 40px " + font;
-    var numTxt = pctLabel();
+    var numTxt = pctLabel(pct);
     var wordTxt = ar ? "مطابقة" : "match";
     var wNum = ctx.measureText(numTxt).width, wWord = ctx.measureText(wordTxt).width, gap = 16;
     var pw = wNum + gap + wWord + 76;
