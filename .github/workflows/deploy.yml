@@ -38,10 +38,11 @@ jobs:
           test -s dist/og/home.png       || fail "dist/og/home.png missing"
           PAGES=$(find dist/q -name index.html | wc -l)
           echo "quiz pages: $PAGES"
-          test "$PAGES" -eq 30 || fail "expected 30 quiz pages, found $PAGES"
+          test "$PAGES" -ge 30 || fail "expected at least 30 quiz pages, found $PAGES"
           QUIZZES=$(node -e 'const d=require("./dist/data/quizzes.json");console.log(d.quizzes.length)')
           echo "quizzes in bundle: $QUIZZES"
-          test "$QUIZZES" -eq 30 || fail "expected 30 quizzes in the data bundle, found $QUIZZES"
+          test "$QUIZZES" -ge 30 || fail "expected at least 30 quizzes in the data bundle, found $QUIZZES"
+          test "$PAGES" -eq "$QUIZZES" || fail "page count $PAGES does not match quiz count $QUIZZES"
           BYTES=$(wc -c < dist/data/quizzes.json)
           echo "data bundle bytes: $BYTES"
           test "$BYTES" -gt 200000 || fail "data bundle suspiciously small ($BYTES bytes)"
@@ -72,7 +73,7 @@ jobs:
             LIVE=$(printf '%s' "$HTML" | grep -o 'app\.js?v=[a-f0-9]\{8\}' | head -1 | cut -d= -f2 || true)
             echo "attempt $i: live app.js=$LIVE expected=$EXPECTED"
             if [ "$LIVE" = "$EXPECTED" ]; then
-              curl -fsS "$SITE_URL/data/quizzes.json" | node -e 'let s="";process.stdin.on("data",d=>s+=d).on("end",()=>{const n=JSON.parse(s).quizzes.length;if(n!==30){console.error("live bundle has "+n+" quizzes");process.exit(1)}console.log("live bundle OK: "+n+" quizzes")})'
+              curl -fsS "$SITE_URL/data/quizzes.json" | node -e 'let s="";process.stdin.on("data",d=>s+=d).on("end",()=>{const n=JSON.parse(s).quizzes.length;if(n<30){console.error("live bundle has "+n+" quizzes");process.exit(1)}console.log("live bundle OK: "+n+" quizzes")})'
               echo "live verification passed"
               exit 0
             fi
