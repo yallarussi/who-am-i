@@ -414,14 +414,32 @@
     /* score pill */
     y += 76;
     ctx.font = "800 40px " + font;
-    var pillTxt = pctLabel() + " " + (ar ? "مطابقة" : "match");
-    var pw = ctx.measureText(pillTxt).width + 76;
+    var numTxt = pctLabel();
+    var wordTxt = ar ? "مطابقة" : "match";
+    var wNum = ctx.measureText(numTxt).width, wWord = ctx.measureText(wordTxt).width, gap = 16;
+    var pw = wNum + gap + wWord + 76;
     ctx.fillStyle = "rgba(255,255,255,.09)";
     ctx.beginPath();
     if (ctx.roundRect) ctx.roundRect(W / 2 - pw / 2, y - 50, pw, 78, 39); else ctx.rect(W / 2 - pw / 2, y - 50, pw, 78);
     ctx.fill();
     ctx.strokeStyle = "rgba(255,255,255,.20)"; ctx.lineWidth = 2; ctx.stroke();
-    ctx.fillStyle = "#ffffff"; ctx.fillText(pillTxt, W / 2, y + 2);
+    /* draw the number and the label as separate runs: inside one RTL run the bidi
+       algorithm puts the percent sign on the wrong side of the digits */
+    ctx.fillStyle = "#ffffff";
+    ctx.textAlign = "left";
+    var startX = W / 2 - (wNum + gap + wWord) / 2;
+    if (ar) {
+      ctx.direction = "ltr";
+      ctx.fillText(numTxt, startX, y + 2);
+      ctx.direction = "rtl";
+      ctx.fillText(wordTxt, startX + wNum + gap, y + 2);
+    } else {
+      ctx.direction = "ltr";
+      ctx.fillText(wordTxt, startX, y + 2);
+      ctx.fillText(numTxt, startX + wWord + gap, y + 2);
+    }
+    ctx.direction = ar ? "rtl" : "ltr";
+    ctx.textAlign = "center";
 
     /* advice inside the card, centred in the gap above the footer block */
     var footerTop = H - 236;
