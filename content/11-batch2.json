@@ -1,0 +1,1530 @@
+{
+ "quizzes": [
+  {
+   "slug": "secretive",
+   "cat": "social",
+   "emoji": "🤐",
+   "title": {
+    "ar": "هل أنت شخص كتوم؟",
+    "en": "Are You a Secretive Person?"
+   },
+   "desc": {
+    "ar": "فيه حاجات بتفضل جواك وفيه حاجات بتقولها. ٧ أسئلة تقولك إنت بتخبي قد إيه وليه.",
+    "en": "Some things stay inside you and some you say out loud. Seven questions on how much you keep, and why."
+   },
+   "results": [
+    {
+     "id": "vault",
+     "emoji": "🔒",
+     "color": "#8b5cf6",
+     "name": {
+      "ar": "الخزنة",
+      "en": "The Vault"
+     },
+     "tagline": {
+      "ar": "كل حاجة جواك، ومحدش عنده المفتاح.",
+      "en": "Everything stays inside, and nobody holds the key."
+     },
+     "desc": {
+      "ar": "إنت بتخبي الحاجة قبل ما تفكر إذا كانت تستاهل تتخبى ولا لأ. الناس بتعرف عنك الاسم والشغل، ومش بتعرف عنك أي حاجة تانية. ده بيحميك، بس بيعمل حيطة بينك وبين أقرب الناس ليك.",
+      "en": "You hide things before deciding whether they need hiding. People know your name and your job, and nothing else. It protects you, but it builds a wall between you and the people closest to you."
+     },
+     "advice": {
+      "ar": "اختار شخص واحد وابدأ تقوله حاجة صغيرة الأسبوع ده. مش لازم كل حاجة، حاجة واحدة.",
+      "en": "Pick one person and tell them one small thing this week. Not everything, just one thing."
+     },
+     "strengths": {
+      "ar": [
+       "بتحفظ سر غيرك",
+       "مش بتتسرع في الكلام"
+      ],
+      "en": [
+       "You keep other people's secrets",
+       "You don't speak in haste"
+      ]
+     },
+     "weaknesses": {
+      "ar": [
+       "صعب حد يوصلك",
+       "بتفضل شايل لوحدك"
+      ],
+      "en": [
+       "Hard for anyone to reach you",
+       "You carry things alone"
+      ]
+     }
+    },
+    {
+     "id": "selective",
+     "emoji": "🗝️",
+     "color": "#22d3ee",
+     "name": {
+      "ar": "الانتقائي",
+      "en": "The Selective One"
+     },
+     "tagline": {
+      "ar": "بتقول كل حاجة، بس لناس معدودة.",
+      "en": "You tell everything, to a very few."
+     },
+     "desc": {
+      "ar": "عندك دايرة صغيرة جدًا وبتديها كل حاجة. برّا الدايرة إنت شخص محترم ومهذب ومش بتقول كتير. المشكلة إن الدايرة دي بتفضل صغيرة سنين، وساعات بتضيق أكتر من غير ما تحس.",
+      "en": "You have a very small circle and you give it everything. Outside that circle you are polite and quiet. The problem is that the circle stays small for years, and sometimes narrows without you noticing."
+     },
+     "advice": {
+      "ar": "جرّب توسّع الدايرة واحدة واحدة: شخص جديد كل شهر، ومش لازم كل حاجة من أول مرة.",
+      "en": "Widen the circle a step at a time: one new person a month, not everything on day one."
+     },
+     "strengths": {
+      "ar": [
+       "بتختار صح",
+       "اللي جواك بتحس بالأمان"
+      ],
+      "en": [
+       "You choose well",
+       "The people inside feel safe"
+      ]
+     },
+     "weaknesses": {
+      "ar": [
+       "دايرتك صغيرة",
+       "بتخسر ناس كانت ممكن تبقى قريبة"
+      ],
+      "en": [
+       "Your circle is small",
+       "You lose people who could have been close"
+      ]
+     }
+    },
+    {
+     "id": "straight",
+     "emoji": "💬",
+     "color": "#f59e0b",
+     "name": {
+      "ar": "الصريح",
+      "en": "The Straight Talker"
+     },
+     "tagline": {
+      "ar": "بتقول اللي في دماغك، وبتستغرب ليه الناس بتلف وتدور.",
+      "en": "You say what you think and wonder why people circle around."
+     },
+     "desc": {
+      "ar": "إنت مش كتوم، إنت بس مش شايف إن فيه حاجة تستاهل تتخبى. الكلام عندك أسهل من السكوت. ده بيخلي الناس تثق فيك بسرعة، وبيخليك ساعات تقول حاجة كان لازم تتقال في وقت تاني.",
+      "en": "You are not secretive, you just don't see what needs hiding. Talking is easier for you than silence. It makes people trust you fast, and sometimes makes you say a thing at the wrong moment."
+     },
+     "advice": {
+      "ar": "قبل ما تقول، اسأل نفسك سؤال واحد: الشخص ده محتاج يعرف ده دلوقتي؟",
+      "en": "Before you speak, ask one question: does this person need to know this right now?"
+     },
+     "strengths": {
+      "ar": [
+       "واضح",
+       "الناس بتعرف مكانها معاك"
+      ],
+      "en": [
+       "Clear",
+       "People know where they stand"
+      ]
+     },
+     "weaknesses": {
+      "ar": [
+       "بتقول حاجات في وقت غلط",
+       "مش كل حد مستعد يسمع"
+      ],
+      "en": [
+       "You say things at the wrong time",
+       "Not everyone is ready to hear it"
+      ]
+     }
+    },
+    {
+     "id": "openbook",
+     "emoji": "📖",
+     "color": "#34d399",
+     "name": {
+      "ar": "الكتاب المفتوح",
+      "en": "The Open Book"
+     },
+     "tagline": {
+      "ar": "مفيش حاجة مش بتتقال، ومفيش حد مش عارف.",
+      "en": "Nothing goes unsaid, and nobody doesn't know."
+     },
+     "desc": {
+      "ar": "حياتك مكشوفة لأي حد يسأل، وده مش سذاجة — إنت بتحس إن التخبي تعب أكتر من الكلام. الناس بتحبك على ده، بس مش كل حد بيستحق يعرف كل حاجة عنك، وده اللي بتتعلمه بالطريقة الصعبة.",
+      "en": "Your life is open to anyone who asks, and that is not naivety — hiding feels harder to you than talking. People love you for it, but not everyone deserves to know everything about you, and you learn that the hard way."
+     },
+     "advice": {
+      "ar": "مش كل سؤال لازم يتجاوب. جرّب مرة واحدة تقول «مش عايز أتكلم في ده» وشوف إن الدنيا مش هتقع.",
+      "en": "Not every question needs an answer. Try once: I'd rather not get into that. The world does not end."
+     },
+     "strengths": {
+      "ar": [
+       "محدش بيحس إنك بتخبي عليه",
+       "قريب من الناس بسرعة"
+      ],
+      "en": [
+       "Nobody feels shut out",
+       "You get close to people fast"
+      ]
+     },
+     "weaknesses": {
+      "ar": [
+       "بتدي معلومات لأي حد",
+       "ساعات بتندم على اللي قلته"
+      ],
+      "en": [
+       "You give information to anyone",
+       "Sometimes you regret what you said"
+      ]
+     }
+    }
+   ],
+   "questions": [
+    {
+     "q": {
+      "ar": "لما يحصلك موقف وحش في الشغل، أول حاجة بتعملها…",
+      "en": "When something bad happens at work, the first thing you do is…"
+     },
+     "o": [
+      {
+       "t": {
+        "ar": "بسكت خالص ومحدش بيعرف",
+        "en": "Go quiet, nobody finds out"
+       },
+       "w": {
+        "vault": 2,
+        "selective": 1
+       }
+      },
+      {
+       "t": {
+        "ar": "بحكي لواحد صاحبي بس",
+        "en": "Tell one friend only"
+       },
+       "w": {
+        "selective": 2,
+        "vault": 1
+       }
+      },
+      {
+       "t": {
+        "ar": "بحكيها عادي لأي حد قاعد",
+        "en": "Tell whoever is around"
+       },
+       "w": {
+        "straight": 2,
+        "openbook": 1
+       }
+      },
+      {
+       "t": {
+        "ar": "بنزلها على السوشيال على طول",
+        "en": "Post it right away"
+       },
+       "w": {
+        "openbook": 2,
+        "straight": 1
+       }
+      }
+     ]
+    },
+    {
+     "q": {
+      "ar": "حد سألك سؤال شخصي مش مرتاح له، بتعمل إيه؟",
+      "en": "Someone asks a personal question you don't like. What do you do?"
+     },
+     "o": [
+      {
+       "t": {
+        "ar": "بغيّر الموضوع ومش بجاوب",
+        "en": "Change the subject and don't answer"
+       },
+       "w": {
+        "vault": 2,
+        "selective": 1
+       }
+      },
+      {
+       "t": {
+        "ar": "بجاوب بس بشكل عام",
+        "en": "Answer, but in general terms"
+       },
+       "w": {
+        "selective": 2,
+        "straight": 1
+       }
+      },
+      {
+       "t": {
+        "ar": "بجاوب بصراحة وأقول إن السؤال مش مريح",
+        "en": "Answer honestly and say the question is uncomfortable"
+       },
+       "w": {
+        "straight": 2,
+        "vault": 1
+       }
+      },
+      {
+       "t": {
+        "ar": "بجاوب كل حاجة وبعدين أستغرب إني قلت كده",
+        "en": "Answer everything, then wonder why I said it"
+       },
+       "w": {
+        "openbook": 2,
+        "straight": 1
+       }
+      }
+     ]
+    },
+    {
+     "q": {
+      "ar": "السر اللي محدش يعرفه عنك، هو…",
+      "en": "The secret nobody knows about you is…"
+     },
+     "o": [
+      {
+       "t": {
+        "ar": "فيه حاجات كتير كده",
+        "en": "There are many of them"
+       },
+       "w": {
+        "vault": 2,
+        "selective": 1
+       }
+      },
+      {
+       "t": {
+        "ar": "حاجة أو اتنين",
+        "en": "One or two"
+       },
+       "w": {
+        "selective": 2,
+        "vault": 1
+       }
+      },
+      {
+       "t": {
+        "ar": "مفيش تقريبًا، معظم حاجتي معروفة",
+        "en": "Almost nothing, most things about me are known"
+       },
+       "w": {
+        "straight": 2,
+        "openbook": 1
+       }
+      },
+      {
+       "t": {
+        "ar": "أنا بنسى إني خبيت حاجة أصلًا",
+        "en": "I forget I ever hid anything"
+       },
+       "w": {
+        "openbook": 2
+       }
+      }
+     ]
+    },
+    {
+     "q": {
+      "ar": "صحابك بيقولوا عنك…",
+      "en": "Your friends say about you…"
+     },
+     "o": [
+      {
+       "t": {
+        "ar": "مش بنعرف عنه حاجة",
+        "en": "We know nothing about him"
+       },
+       "w": {
+        "vault": 2,
+        "selective": 1
+       }
+      },
+      {
+       "t": {
+        "ar": "بنتكلم معاه بس في حاجات معينة",
+        "en": "We talk to him about certain things only"
+       },
+       "w": {
+        "selective": 2,
+        "straight": 1
+       }
+      },
+      {
+       "t": {
+        "ar": "بيقول اللي في دماغه",
+        "en": "He says what's on his mind"
+       },
+       "w": {
+        "straight": 2,
+        "openbook": 1
+       }
+      },
+      {
+       "t": {
+        "ar": "بيحكيلنا كل حاجة",
+        "en": "He tells us everything"
+       },
+       "w": {
+        "openbook": 2,
+        "straight": 1
+       }
+      }
+     ]
+    },
+    {
+     "q": {
+      "ar": "لما حد يشاركك سر، إنت…",
+      "en": "When someone shares a secret with you, you…"
+     },
+     "o": [
+      {
+       "t": {
+        "ar": "بنساه على طول ومش بفكر فيه",
+        "en": "Forget it and never think about it"
+       },
+       "w": {
+        "vault": 2,
+        "selective": 1
+       }
+      },
+      {
+       "t": {
+        "ar": "بحطه في خانة ومش بجيب سيرته",
+        "en": "File it away and never bring it up"
+       },
+       "w": {
+        "selective": 2,
+        "vault": 1
+       }
+      },
+      {
+       "t": {
+        "ar": "بسأل صاحبي رأيه من غير ما أقول الاسم",
+        "en": "Ask a friend's opinion without naming anyone"
+       },
+       "w": {
+        "straight": 2,
+        "selective": 1
+       }
+      },
+      {
+       "t": {
+        "ar": "بحكي لحد تاني من غير ما أقصد",
+        "en": "End up telling someone else by accident"
+       },
+       "w": {
+        "openbook": 2,
+        "straight": 1
+       }
+      }
+     ]
+    },
+    {
+     "q": {
+      "ar": "أول مرة تقابل ناس جديدة، بتتكلم عن…",
+      "en": "Meeting new people, you talk about…"
+     },
+     "o": [
+      {
+       "t": {
+        "ar": "حاجات عامة بس",
+        "en": "General things only"
+       },
+       "w": {
+        "vault": 2,
+        "selective": 1
+       }
+      },
+      {
+       "t": {
+        "ar": "الشغل والدنيا",
+        "en": "Work and life"
+       },
+       "w": {
+        "selective": 2,
+        "straight": 1
+       }
+      },
+      {
+       "t": {
+        "ar": "رأيك في حاجات حصلت",
+        "en": "Your opinion on things that happened"
+       },
+       "w": {
+        "straight": 2,
+        "openbook": 1
+       }
+      },
+      {
+       "t": {
+        "ar": "قصصك الشخصية",
+        "en": "Your own stories"
+       },
+       "w": {
+        "openbook": 2
+       }
+      }
+     ]
+    },
+    {
+     "q": {
+      "ar": "حاجة مضايقاك من حد قريب منك، إنت…",
+      "en": "Something bothers you about someone close. You…"
+     },
+     "o": [
+      {
+       "t": {
+        "ar": "بتسكت وبتشيلها",
+        "en": "Stay quiet and carry it"
+       },
+       "w": {
+        "vault": 2,
+        "selective": 1
+       }
+      },
+      {
+       "t": {
+        "ar": "بتفكر كتير وبعدين تقول",
+        "en": "Think a lot, then say it"
+       },
+       "w": {
+        "selective": 2,
+        "straight": 1
+       }
+      },
+      {
+       "t": {
+        "ar": "بتقولها في نفس اللحظة",
+        "en": "Say it in the moment"
+       },
+       "w": {
+        "straight": 2
+       }
+      },
+      {
+       "t": {
+        "ar": "بتقولها لكل الناس ما عدا هو",
+        "en": "Tell everyone except them"
+       },
+       "w": {
+        "openbook": 2,
+        "selective": 1
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "burnout",
+   "cat": "work",
+   "emoji": "🔥",
+   "title": {
+    "ar": "اختبار الاحتراق الوظيفي",
+    "en": "Burnout Check"
+   },
+   "desc": {
+    "ar": "مش كل تعب شغل اسمه احتراق. ٧ أسئلة تفرّق بين إنك مضغوط وإنك خلصت خلاص.",
+    "en": "Not every kind of work tired is burnout. Seven questions that tell pressure apart from running on empty."
+   },
+   "results": [
+    {
+     "id": "charged",
+     "emoji": "⚡",
+     "color": "#34d399",
+     "name": {
+      "ar": "مشحون",
+      "en": "Charged"
+     },
+     "tagline": {
+      "ar": "الضغط بيحرّكك، مش بيوقفك.",
+      "en": "Pressure moves you instead of stopping you."
+     },
+     "desc": {
+      "ar": "إنت بتتعب، بس بتعرف ترجع. عندك حاجات بترجّعك لنفسك بعد يوم طويل: نوم، حد بتحبه، حاجة بتعملها لنفسك. التعب عندك موجة، مش حالة دائمة، وده الفرق بينك وبين اللي محترق.",
+      "en": "You get tired, but you know how to come back. You have things that reset you after a long day: sleep, someone you love, something you do for yourself. Tiredness is a wave for you, not a permanent state, and that is the difference between you and someone who is burned out."
+     },
+     "advice": {
+      "ar": "حافظ على الحاجات اللي بترجّعك دي زي ما بتحافظ على شغلك، لأنها اللي بتخليك شغال.",
+      "en": "Protect the things that reset you the way you protect your job. They are why you can still work."
+     },
+     "strengths": {
+      "ar": [
+       "بترجع بسرعة",
+       "عندك حدود واضحة"
+      ],
+      "en": [
+       "You recover quickly",
+       "You have clear limits"
+      ]
+     },
+     "weaknesses": {
+      "ar": [
+       "ساعات بتوافق على كتير",
+       "بتنسى تاخد راحة لحد ما تتعب"
+      ],
+      "en": [
+       "You sometimes say yes to too much",
+       "You forget to rest until you're tired"
+      ]
+     }
+    },
+    {
+     "id": "edge",
+     "emoji": "🧨",
+     "color": "#f59e0b",
+     "name": {
+      "ar": "على الحافة",
+      "en": "On the Edge"
+     },
+     "tagline": {
+      "ar": "لسه ماسك، بس إيدك بتوجعك.",
+      "en": "Still holding on, but your hands hurt."
+     },
+     "desc": {
+      "ar": "إنت بتكمّل بالعافية. النوم مش كافي، والصبر بقى قصير، وحاجات كانت سهلة بقت بتاخد منك يوم. إنت مش محترق لسه، بس كل علامة من دول بتقول إن الطريق ده بيخلص في حيطة.",
+      "en": "You are getting through on willpower. Sleep isn't enough, patience is short, and things that used to be easy now take a day. You are not burned out yet, but every one of these signs says this road ends at a wall."
+     },
+     "advice": {
+      "ar": "اختار حاجة واحدة تشيلها من أسبوعك الأسبوع الجاي، وقول لأ لحاجة واحدة بتاخد منك وقت مش بتاعك.",
+      "en": "Take one thing out of next week, and say no to one thing that takes time that isn't yours."
+     },
+     "strengths": {
+      "ar": [
+       "بتكمّل مهما كان",
+       "مسؤول"
+      ],
+      "en": [
+       "You finish what you start",
+       "Responsible"
+      ]
+     },
+     "weaknesses": {
+      "ar": [
+       "بتحمّل أكتر من طاقتك",
+       "بتأجل الراحة"
+      ],
+      "en": [
+       "You carry more than your capacity",
+       "You postpone rest"
+      ]
+     }
+    },
+    {
+     "id": "burned",
+     "emoji": "🔥",
+     "color": "#ef4444",
+     "name": {
+      "ar": "محترق",
+      "en": "Burned Out"
+     },
+     "tagline": {
+      "ar": "مفيش حاجة فاضلة تحرقها.",
+      "en": "There is nothing left to burn."
+     },
+     "desc": {
+      "ar": "ده مش كسل ولا ضعف. ده جسم ودماغ اشتغلوا فوق طاقتهم مدة طويلة، وبقوا مش قادرين. إنت بتصحى تعبان، وبتحس إن الشغل بقى بعيد عنك، وإن كل حاجة بتاخد مجهود مضاعف. ده بيحتاج راحة حقيقية، مش نهاية أسبوع.",
+      "en": "This is not laziness or weakness. This is a body and a mind that ran past their capacity for a long time and cannot anymore. You wake up tired, work feels distant, and everything costs double. This needs real rest, not a weekend."
+     },
+     "advice": {
+      "ar": "لو تقدر تاخد أيام متصلة بعيد عن الشغل، خدها. ولو مش تقدر، ابدأ بأصغر حاجة: نوم منتظم، وشغل أقل ساعة كل يوم.",
+      "en": "If you can take consecutive days off, take them. If not, start with the smallest thing: regular sleep and one hour less work a day."
+     },
+     "strengths": {
+      "ar": [
+       "بتعرف إن فيه مشكلة",
+       "لسه بتدور على حل"
+      ],
+      "en": [
+       "You know something is wrong",
+       "You're still looking for a way out"
+      ]
+     },
+     "weaknesses": {
+      "ar": [
+       "طاقتك خلصت",
+       "مش قادر تفرح بحاجة"
+      ],
+      "en": [
+       "Your energy is gone",
+       "You can't enjoy anything"
+      ]
+     }
+    },
+    {
+     "id": "detached",
+     "emoji": "🌫️",
+     "color": "#94a3b8",
+     "name": {
+      "ar": "بعيد",
+      "en": "Checked Out"
+     },
+     "tagline": {
+      "ar": "جسمك في الشغل، دماغك مش هنا.",
+      "en": "Your body is at work, your head is elsewhere."
+     },
+     "desc": {
+      "ar": "إنت مش محترق بالمعنى الحرفي، إنت سحبت نفسك. بتعمل اللي مطلوب بالحد الأدنى، وبطّلت تبالي بالنتيجة. ده بيحميك دلوقتي، بس على المدى الطويل بيموّت أي حاجة كنت بتحبها في شغلك.",
+      "en": "You are not burned out in the literal sense, you have withdrawn. You do the minimum, and you stopped caring about the outcome. That protects you now, but over time it kills whatever you used to like about the work."
+     },
+     "advice": {
+      "ar": "اسأل نفسك سؤال واحد بصراحة: إيه اللي خلاك تسحب نفسك؟ الإجابة غالبًا هي الحاجة اللي لازم تتغير أو تتكلم فيها.",
+      "en": "Ask yourself one honest question: what made you withdraw? The answer is usually the thing that has to change or be discussed."
+     },
+     "strengths": {
+      "ar": [
+       "بتحمي نفسك",
+       "بتشوف الشغل على حقيقته"
+      ],
+      "en": [
+       "You protect yourself",
+       "You see the job for what it is"
+      ]
+     },
+     "weaknesses": {
+      "ar": [
+       "بطّلت تبالي",
+       "بتضيّع سنين في مكان مش بتاعك"
+      ],
+      "en": [
+       "You stopped caring",
+       "You spend years somewhere that isn't yours"
+      ]
+     }
+    }
+   ],
+   "questions": [
+    {
+     "q": {
+      "ar": "بتصحى الصبح قبل الشغل، أول إحساس بتحس بيه…",
+      "en": "You wake up before work. The first feeling is…"
+     },
+     "o": [
+      {
+       "t": {
+        "ar": "تعب عادي، وبعد القهوة بتبقى تمام",
+        "en": "Ordinary tired, fine after coffee"
+       },
+       "w": {
+        "charged": 2,
+        "edge": 1
+       }
+      },
+      {
+       "t": {
+        "ar": "ضيق، وبعدّ الدقايق لحد ما أقوم",
+        "en": "A heaviness, counting minutes before getting up"
+       },
+       "w": {
+        "edge": 2,
+        "burned": 1
+       }
+      },
+      {
+       "t": {
+        "ar": "إني مش قادر أقوم أصلًا",
+        "en": "That I can't get up at all"
+       },
+       "w": {
+        "burned": 2
+       }
+      },
+      {
+       "t": {
+        "ar": "لا حاجة، بقيت بعمل الحركة وبس",
+        "en": "Nothing, I just go through the motions"
+       },
+       "w": {
+        "detached": 2,
+        "edge": 1
+       }
+      }
+     ]
+    },
+    {
+     "q": {
+      "ar": "آخر مرة حسيت إنك خلصت شغل وحسيت بفرحة حقيقية…",
+      "en": "The last time you finished work and felt real satisfaction…"
+     },
+     "o": [
+      {
+       "t": {
+        "ar": "الأسبوع ده",
+        "en": "This week"
+       },
+       "w": {
+        "charged": 2
+       }
+      },
+      {
+       "t": {
+        "ar": "من شهر تقريبًا",
+        "en": "About a month ago"
+       },
+       "w": {
+        "edge": 2,
+        "charged": 1
+       }
+      },
+      {
+       "t": {
+        "ar": "مش فاكر بصراحة",
+        "en": "I honestly can't remember"
+       },
+       "w": {
+        "burned": 2,
+        "detached": 1
+       }
+      },
+      {
+       "t": {
+        "ar": "بقيت مش بستنى حاجة من الشغل",
+        "en": "I stopped expecting anything from work"
+       },
+       "w": {
+        "detached": 2
+       }
+      }
+     ]
+    },
+    {
+     "q": {
+      "ar": "حد طلب منك شغل زيادة وأنت خلصان، بتعمل إيه؟",
+      "en": "Someone asks for extra work when you're done for the day. You…"
+     },
+     "o": [
+      {
+       "t": {
+        "ar": "بقول تمام وأعمله، وبكمل يومي عادي",
+        "en": "Say fine and do it, day continues normally"
+       },
+       "w": {
+        "charged": 2,
+        "edge": 1
+       }
+      },
+      {
+       "t": {
+        "ar": "بقول تمام وأنا مضايق، وبفضل شايلها",
+        "en": "Say fine while annoyed, and carry it"
+       },
+       "w": {
+        "edge": 2,
+        "burned": 1
+       }
+      },
+      {
+       "t": {
+        "ar": "بقول مش قادر، وده بيحصل كل يوم",
+        "en": "Say I can't, and that happens every day"
+       },
+       "w": {
+        "burned": 2
+       }
+      },
+      {
+       "t": {
+        "ar": "بقول تمام ومش بعمله فعلًا",
+        "en": "Say fine and don't actually do it"
+       },
+       "w": {
+        "detached": 2
+       }
+      }
+     ]
+    },
+    {
+     "q": {
+      "ar": "إجازة أسبوع كامل من غير شغل، هتعمل فيها إيه؟",
+      "en": "A full week off work, no calls. What happens?"
+     },
+     "o": [
+      {
+       "t": {
+        "ar": "هرتاح وأرجع بنشاط",
+        "en": "I rest and come back energized"
+       },
+       "w": {
+        "charged": 2
+       }
+      },
+      {
+       "t": {
+        "ar": "هرتاح أول يومين وبعدين أفكر في الشغل",
+        "en": "Rest two days, then think about work"
+       },
+       "w": {
+        "edge": 2,
+        "charged": 1
+       }
+      },
+      {
+       "t": {
+        "ar": "هفضل تعبان حتى لو نمت كتير",
+        "en": "I stay tired even with lots of sleep"
+       },
+       "w": {
+        "burned": 2
+       }
+      },
+      {
+       "t": {
+        "ar": "مش هيفرق معايا، مفيش حاجة بتحمسني",
+        "en": "It won't matter, nothing excites me"
+       },
+       "w": {
+        "detached": 2
+       }
+      }
+     ]
+    },
+    {
+     "q": {
+      "ar": "زميلك بياخد credit على شغلك، بتعمل إيه؟",
+      "en": "A colleague takes credit for your work. You…"
+     },
+     "o": [
+      {
+       "t": {
+        "ar": "بتكلمه وبتوضح الموقف وبتخلص",
+        "en": "Talk to him, clear it up, move on"
+       },
+       "w": {
+        "charged": 2,
+        "edge": 1
+       }
+      },
+      {
+       "t": {
+        "ar": "بتزعل وبتسكت وبتفضل فاكرها",
+        "en": "Get upset, stay quiet, keep score"
+       },
+       "w": {
+        "edge": 2
+       }
+      },
+      {
+       "t": {
+        "ar": "مش هتفرق، خلاص مبقتش بستنى تقدير",
+        "en": "Doesn't matter, I stopped expecting credit"
+       },
+       "w": {
+        "detached": 2,
+        "burned": 1
+       }
+      },
+      {
+       "t": {
+        "ar": "بقيت بفكر أسيب الشغل خالص",
+        "en": "I start thinking about leaving altogether"
+       },
+       "w": {
+        "burned": 2,
+        "detached": 1
+       }
+      }
+     ]
+    },
+    {
+     "q": {
+      "ar": "جسمك، آخر شهر، بيقولك إيه؟",
+      "en": "Your body, the last month, is telling you…"
+     },
+     "o": [
+      {
+       "t": {
+        "ar": "نومي كويس وأكلي عادي",
+        "en": "Sleep is fine, eating is normal"
+       },
+       "w": {
+        "charged": 2
+       }
+      },
+      {
+       "t": {
+        "ar": "نومي مش منتظم وصداع كتير",
+        "en": "Irregular sleep, frequent headaches"
+       },
+       "w": {
+        "edge": 2,
+        "burned": 1
+       }
+      },
+      {
+       "t": {
+        "ar": "تعب مستمر ووجع في الجسم",
+        "en": "Constant fatigue, body aches"
+       },
+       "w": {
+        "burned": 2
+       }
+      },
+      {
+       "t": {
+        "ar": "مفيش حاجة، بس مش حاسس بحاجة",
+        "en": "Nothing, but I don't feel much of anything"
+       },
+       "w": {
+        "detached": 2
+       }
+      }
+     ]
+    },
+    {
+     "q": {
+      "ar": "لو الشغل ده فضل زي ما هو سنة كمان، إنت…",
+      "en": "If this job stays exactly as it is for another year, you…"
+     },
+     "o": [
+      {
+       "t": {
+        "ar": "هكون اتعلمت واتقدمت",
+        "en": "Will have learned and moved up"
+       },
+       "w": {
+        "charged": 2
+       }
+      },
+      {
+       "t": {
+        "ar": "هكون تعبان أكتر بس هكون كمّلت",
+        "en": "Will be more tired but still going"
+       },
+       "w": {
+        "edge": 2,
+        "burned": 1
+       }
+      },
+      {
+       "t": {
+        "ar": "مش هقدر أكمّل",
+        "en": "Won't be able to keep going"
+       },
+       "w": {
+        "burned": 2
+       }
+      },
+      {
+       "t": {
+        "ar": "هكون هنا بس مش هنا",
+        "en": "Will be here but not really here"
+       },
+       "w": {
+        "detached": 2,
+        "burned": 1
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "sensitivity",
+   "cat": "self",
+   "emoji": "🌾",
+   "title": {
+    "ar": "هل أنت شخص حساس؟",
+    "en": "Are You Highly Sensitive?"
+   },
+   "desc": {
+    "ar": "بتتأثر بالكلام والجو والناس أكتر من غيرك؟ ٧ أسئلة على الحساسية اللي مش ضعف.",
+    "en": "Do words, rooms and people hit you harder than they hit others? Seven questions on sensitivity that is not weakness."
+   },
+   "results": [
+    {
+     "id": "high",
+     "emoji": "🌊",
+     "color": "#8b5cf6",
+     "name": {
+      "ar": "حساس جدًا",
+      "en": "Highly Sensitive"
+     },
+     "tagline": {
+      "ar": "بتشيل إحساس المكان كله، ومحدش شايف ده.",
+      "en": "You carry the feeling of the whole room, and nobody sees it."
+     },
+     "desc": {
+      "ar": "جهازك العصبي بيسجل التفاصيل اللي غيرك مش واخد باله منها: نبرة الصوت، وشوش الناس، الإضاءة، الزحمة. ده مش ضعف، ده حساسية عالية، وهي سلاح لو عرفت تحمي نفسك من الزحمة والضجيج.",
+      "en": "Your nervous system registers details others miss: tone of voice, faces, light, noise. This is not weakness, it is high sensitivity, and it is an asset if you learn to protect yourself from noise and crowds."
+     },
+     "advice": {
+      "ar": "حدد وقت في اليوم يكون فيه هدوء كامل، وقلل الأماكن الزحمة اللي مش لازم تكون فيها. الحماية مش رفاهية عندك، دي ضرورة.",
+      "en": "Block quiet time every day and cut the crowded places you don't have to be in. Protection is not a luxury for you, it is a necessity."
+     },
+     "strengths": {
+      "ar": [
+       "بتفهم الناس بسرعة",
+       "بتلاحظ التفاصيل"
+      ],
+      "en": [
+       "You read people fast",
+       "You notice detail"
+      ]
+     },
+     "weaknesses": {
+      "ar": [
+       "بتتعب من الزحمة",
+       "بتاخد الكلام على قلبك"
+      ],
+      "en": [
+       "Crowds drain you",
+       "You take words to heart"
+      ]
+     }
+    },
+    {
+     "id": "tuned",
+     "emoji": "🎧",
+     "color": "#22d3ee",
+     "name": {
+      "ar": "حساس بذكاء",
+      "en": "Sensitive and Tuned"
+     },
+     "tagline": {
+      "ar": "بتتحسس، بس بتعرف ترجع لنفسك.",
+      "en": "You feel it, but you know how to come back."
+     },
+     "desc": {
+      "ar": "إنت بتتأثر زي أي حد حساس، بس عندك أدوات: بتعرف تمشي من مكان تعبان، وبتعرف تفصل بين رأي حد وبين قيمتك. ده أنضج شكل من الحساسية، وهو اللي بيخلي الناس تحس إنك فاهمهم.",
+      "en": "You are affected like any sensitive person, but you have tools: you know when to leave a draining room, and you can separate someone's opinion from your worth. This is the most mature form of sensitivity, and it is why people feel understood by you."
+     },
+     "advice": {
+      "ar": "كمّل زي ما إنت، وحاول تقول للناس اللي بتحبهم إيه اللي بيريّحك، عشان ميخمنوش.",
+      "en": "Keep going, and tell the people you love what settles you, so they don't have to guess."
+     },
+     "strengths": {
+      "ar": [
+       "بتفهم من غير كلام كتير",
+       "بتعرف تحمي نفسك"
+      ],
+      "en": [
+       "You understand without many words",
+       "You know how to protect yourself"
+      ]
+     },
+     "weaknesses": {
+      "ar": [
+       "ساعات بتسكت بدل ما تطلب",
+       "بتتعب أكتر من اللي بيبان"
+      ],
+      "en": [
+       "You sometimes stay quiet instead of asking",
+       "You get more tired than you show"
+      ]
+     }
+    },
+    {
+     "id": "steady",
+     "emoji": "⛰️",
+     "color": "#34d399",
+     "name": {
+      "ar": "متوازن",
+      "en": "Steady"
+     },
+     "tagline": {
+      "ar": "بتتأثر، وبتعدّي.",
+      "en": "You are affected, and you move on."
+     },
+     "desc": {
+      "ar": "إنت بتحس بالكلام والمواقف، بس مش بتفضل شايلها. عندك قدرة إنك تسيب الحاجة تمشي، وده مش برود — ده توازن. الناس بتلاقي عندك راحة لأنك مش بتكبر الموضوع ولا بتصغّره.",
+      "en": "You feel words and situations, but you don't carry them around. You can let things pass, and that is not coldness, it is balance. People find you restful because you neither inflate nor dismiss things."
+     },
+     "advice": {
+      "ar": "خلي بالك من الحاجات اللي بتعديها بسرعة — ساعات الحاجة اللي عدّيتها بترجع في وقت تاني.",
+      "en": "Watch the things you let pass quickly — sometimes they come back later."
+     },
+     "strengths": {
+      "ar": [
+       "بتعدّي بسرعة",
+       "مش بتاخد الأمور بشكل شخصي"
+      ],
+      "en": [
+       "You move on fast",
+       "You don't take things personally"
+      ]
+     },
+     "weaknesses": {
+      "ar": [
+       "ساعات بتعدّي حاجة محتاجة كلام",
+       "الناس مش عارفة إنت بتحس بإيه"
+      ],
+      "en": [
+       "You sometimes let go of something that needed saying",
+       "People don't know how you feel"
+      ]
+     }
+    },
+    {
+     "id": "thick",
+     "emoji": "🧱",
+     "color": "#94a3b8",
+     "name": {
+      "ar": "جلد سميك",
+      "en": "Thick-Skinned"
+     },
+     "tagline": {
+      "ar": "الكلام بيرتد عنك، وده بيحميك.",
+      "en": "Words bounce off you, and that protects you."
+     },
+     "desc": {
+      "ar": "قليل اللي بيوصل لك. ده بيخليك ثابت في المواقف الصعبة، وبيخلي الناس تعتمد عليك. بس ساعات الحد ده بيخليك متاخدش بالك من حد قريب منك تعبان، أو من حاجة جوّاك إنت نفسك مش سامعها.",
+      "en": "Very little gets through to you. That keeps you steady in hard moments and makes people rely on you. But sometimes the wall keeps you from noticing someone close who is struggling, or something inside you that you are not hearing."
+     },
+     "advice": {
+      "ar": "اسأل حد قريب منك مرة: إيه اللي حسّيته في الموقف ده؟ الإجابة هتفتح لك حاجة إنت مش شايفها.",
+      "en": "Ask someone close once: what did you feel in that moment? The answer opens something you don't see."
+     },
+     "strengths": {
+      "ar": [
+       "ثابت تحت الضغط",
+       "مش بتتهز بسهولة"
+      ],
+      "en": [
+       "Steady under pressure",
+       "You are not easily shaken"
+      ]
+     },
+     "weaknesses": {
+      "ar": [
+       "ساعات مش بتاخد بالك من القريب",
+       "بتفوّت إشارات محتاجة انتباه"
+      ],
+      "en": [
+       "You sometimes miss what's close",
+       "You skip signals that needed attention"
+      ]
+     }
+    }
+   ],
+   "questions": [
+    {
+     "q": {
+      "ar": "دخلت مكان فيه ناس كتير وأصوات عالية، إحساسك بعد ربع ساعة…",
+      "en": "You walk into a loud, crowded room. Twenty minutes later you feel…"
+     },
+     "o": [
+      {
+       "t": {
+        "ar": "مش قادر أكمّل، محتاج أخرج",
+        "en": "I can't continue, I need out"
+       },
+       "w": {
+        "high": 2,
+        "tuned": 1
+       }
+      },
+      {
+       "t": {
+        "ar": "تعبان، بس بعرف أكمّل",
+        "en": "Drained, but I manage"
+       },
+       "w": {
+        "tuned": 2,
+        "high": 1
+       }
+      },
+      {
+       "t": {
+        "ar": "عادي، الدنيا ماشية",
+        "en": "Fine, it's normal"
+       },
+       "w": {
+        "steady": 2,
+        "thick": 1
+       }
+      },
+      {
+       "t": {
+        "ar": "مش فارقة معايا خالص",
+        "en": "Doesn't affect me at all"
+       },
+       "w": {
+        "thick": 2
+       }
+      }
+     ]
+    },
+    {
+     "q": {
+      "ar": "صاحبك قال لك كلمة جارحة وهو مش قاصد، إنت…",
+      "en": "A friend says something harsh without meaning it. You…"
+     },
+     "o": [
+      {
+       "t": {
+        "ar": "بتفضل فاكرها أيام",
+        "en": "Remember it for days"
+       },
+       "w": {
+        "high": 2,
+        "tuned": 1
+       }
+      },
+      {
+       "t": {
+        "ar": "بتزعل ساعة وبعدين بتتكلم معاه",
+        "en": "Hurt for an hour, then talk to them"
+       },
+       "w": {
+        "tuned": 2,
+        "steady": 1
+       }
+      },
+      {
+       "t": {
+        "ar": "بتعديها وبتكمل عادي",
+        "en": "Let it go and carry on"
+       },
+       "w": {
+        "steady": 2,
+        "thick": 1
+       }
+      },
+      {
+       "t": {
+        "ar": "مش لاحظت أصلًا إنها جارحة",
+        "en": "Didn't even notice it was harsh"
+       },
+       "w": {
+        "thick": 2
+       }
+      }
+     ]
+    },
+    {
+     "q": {
+      "ar": "مشهد في فيلم أثّر فيك، بتعمل إيه؟",
+      "en": "A scene in a film hits you. What happens?"
+     },
+     "o": [
+      {
+       "t": {
+        "ar": "بقعد أفكر فيه ساعات، وأحيانًا أعيط",
+        "en": "Think about it for hours, sometimes cry"
+       },
+       "w": {
+        "high": 2,
+        "tuned": 1
+       }
+      },
+      {
+       "t": {
+        "ar": "بتأثر، وبعد شوية برجع طبيعي",
+        "en": "Moved, then back to normal after a while"
+       },
+       "w": {
+        "tuned": 2,
+        "steady": 1
+       }
+      },
+      {
+       "t": {
+        "ar": "بكمّل الفيلم وبنساه",
+        "en": "Finish the film and forget it"
+       },
+       "w": {
+        "steady": 2
+       }
+      },
+      {
+       "t": {
+        "ar": "مش بتأثر فيّ المشاهد غالبًا",
+        "en": "Scenes rarely move me"
+       },
+       "w": {
+        "thick": 2
+       }
+      }
+     ]
+    },
+    {
+     "q": {
+      "ar": "لما حد يزعل قدامك، إنت…",
+      "en": "When someone is upset in front of you…"
+     },
+     "o": [
+      {
+       "t": {
+        "ar": "بحس بإحساسه في جسمي وبقعد مش قادر أتكلم",
+        "en": "Feel it in my body and can't speak"
+       },
+       "w": {
+        "high": 2,
+        "tuned": 1
+       }
+      },
+      {
+       "t": {
+        "ar": "بحس بيه وبحاول أساعده بهدوء",
+        "en": "Feel it and try to help calmly"
+       },
+       "w": {
+        "tuned": 2,
+        "steady": 1
+       }
+      },
+      {
+       "t": {
+        "ar": "بسمع وبحاول أحل المشكلة",
+        "en": "Listen and try to solve the problem"
+       },
+       "w": {
+        "steady": 2,
+        "thick": 1
+       }
+      },
+      {
+       "t": {
+        "ar": "بستنى الموضوع يخلص",
+        "en": "Wait for it to be over"
+       },
+       "w": {
+        "thick": 2
+       }
+      }
+     ]
+    },
+    {
+     "q": {
+      "ar": "الضوء والصوت في البيت، إنت…",
+      "en": "Light and sound at home…"
+     },
+     "o": [
+      {
+       "t": {
+        "ar": "بحس بكل حاجة، وبنام صعب لو فيه صوت",
+        "en": "I notice everything, and sleep badly with any noise"
+       },
+       "w": {
+        "high": 2,
+        "tuned": 1
+       }
+      },
+      {
+       "t": {
+        "ar": "بحس بس بعرف أظبط المكان",
+        "en": "I notice, but I adjust the space"
+       },
+       "w": {
+        "tuned": 2,
+        "steady": 1
+       }
+      },
+      {
+       "t": {
+        "ar": "مش بيفرق معايا كتير",
+        "en": "Doesn't matter much to me"
+       },
+       "w": {
+        "steady": 2,
+        "thick": 1
+       }
+      },
+      {
+       "t": {
+        "ar": "بنام في أي مكان وفي أي نور",
+        "en": "I can sleep anywhere, in any light"
+       },
+       "w": {
+        "thick": 2
+       }
+      }
+     ]
+    },
+    {
+     "q": {
+      "ar": "رأي حد فيك مش عاجبك، إنت…",
+      "en": "Someone's opinion of you stings. You…"
+     },
+     "o": [
+      {
+       "t": {
+        "ar": "بفضل شايلها وبفكر فيها كتير",
+        "en": "Carry it and think about it a lot"
+       },
+       "w": {
+        "high": 2,
+        "tuned": 1
+       }
+      },
+      {
+       "t": {
+        "ar": "بتأثر، وبعدين بشوف إذا كانت صح ولا لأ",
+        "en": "Feel it, then check whether it's fair"
+       },
+       "w": {
+        "tuned": 2,
+        "steady": 1
+       }
+      },
+      {
+       "t": {
+        "ar": "بسمعها وبكمل، رأيه مش مشكلتي",
+        "en": "Hear it and move on, it's their view"
+       },
+       "w": {
+        "steady": 2,
+        "thick": 1
+       }
+      },
+      {
+       "t": {
+        "ar": "مش بتهزني أصلًا",
+        "en": "Doesn't move me at all"
+       },
+       "w": {
+        "thick": 2
+       }
+      }
+     ]
+    },
+    {
+     "q": {
+      "ar": "بعد يوم طويل، إيه اللي بيرجّعك لنفسك؟",
+      "en": "After a long day, what brings you back to yourself?"
+     },
+     "o": [
+      {
+       "t": {
+        "ar": "هدوء كامل لوحدي، ومحدش يكلمني",
+        "en": "Total quiet alone, nobody talking to me"
+       },
+       "w": {
+        "high": 2,
+        "tuned": 1
+       }
+      },
+      {
+       "t": {
+        "ar": "حد قريب أتكلم معاه بهدوء",
+        "en": "Someone close to talk to quietly"
+       },
+       "w": {
+        "tuned": 2,
+        "steady": 1
+       }
+      },
+      {
+       "t": {
+        "ar": "أخرج وأشوف ناس وأنسى اليوم",
+        "en": "Go out, see people, forget the day"
+       },
+       "w": {
+        "steady": 2,
+        "thick": 1
+       }
+      },
+      {
+       "t": {
+        "ar": "مفيش حاجة، اليوم بيخلص وبس",
+        "en": "Nothing, the day just ends"
+       },
+       "w": {
+        "thick": 2
+       }
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

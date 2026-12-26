@@ -100,7 +100,7 @@ function main() {
   }
   const perCat = {};
   for (const q of quizzes) perCat[q.cat] = (perCat[q.cat] || 0) + 1;
-  for (const c of CATS) if ((perCat[c] || 0) !== 3) errors.push(`category ${c} has ${perCat[c] || 0} quizzes (need 3)`);
+  for (const c of CATS) if ((perCat[c] || 0) < 3) errors.push(`category ${c} has ${perCat[c] || 0} quizzes (need at least 3)`);
   if (errors.length) {
     console.error("CONTENT VALIDATION FAILED:\n" + errors.slice(0, 60).join("\n"));
     console.error(`\n${errors.length} error(s)`);
