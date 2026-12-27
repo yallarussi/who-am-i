@@ -1,0 +1,497 @@
+{
+ "quizzes": [
+  {
+   "slug": "famous-duo",
+   "cat": "celebrity",
+   "emoji": "🎬",
+   "title": {
+    "ar": "إنت مين في الثنائي الشهير؟",
+    "en": "Which Half of the Famous Duo?"
+   },
+   "desc": {
+    "ar": "كل ثنائي مشهور فيه واحد بيقود وواحد بيكمل. ٧ أسئلة تقولك إنت مين فيهم.",
+    "en": "Every famous duo has one who leads and one who completes. Seven questions on which half you are."
+   },
+   "results": [
+    {
+     "id": "lead",
+     "emoji": "🎤",
+     "color": "#ef4444",
+     "name": {
+      "ar": "اللي بيقود",
+      "en": "The One Who Leads"
+     },
+     "tagline": {
+      "ar": "إنت اللي بيمسك الميكروفون الأول.",
+      "en": "You're the one who grabs the mic first."
+     },
+     "desc": {
+      "ar": "بتتكلم الأول، بتقرر الأول، وبتفتح الباب. الناس بتعرف إنت مين عشان إنت اللي بتعرف نفسك. المشكلة إنك ساعات بتاخد مساحة اللي معاك من غير ما تحس، وبعدها تستغرب ليه ساكت.",
+      "en": "You speak first, decide first, open the door. People know who you are because you're the one who knows. The trouble is you sometimes take the other person's space without noticing, then wonder why they went quiet."
+     },
+     "advice": {
+      "ar": "في كل قعدة، اسأل اللي معاك سؤال وسيب الإجابة تكمل لآخرها من غير ما تقطعها. هتكتشف حاجات مكنتش بتسمعها.",
+      "en": "In every conversation, ask one question and let the answer finish without cutting in. You'll hear things you weren't hearing."
+     },
+     "strengths": {
+      "ar": [
+       "بتحرك أي مجموعة واقفة",
+       "بتاخد قرار في وقت محدش بياخد فيه"
+      ],
+      "en": [
+       "You move any stalled group",
+       "You decide when nobody else will"
+      ]
+     },
+     "weaknesses": {
+      "ar": [
+       "بتاخد مساحة غيرك",
+       "ساعات بتقرر لوحدك في حاجة كانت محتاجة رأي تاني"
+      ],
+      "en": [
+       "You take others' space",
+       "You sometimes decide alone what needed a second view"
+      ]
+     }
+    },
+    {
+     "id": "support",
+     "emoji": "🎧",
+     "color": "#22c55e",
+     "name": {
+      "ar": "اللي بيكمّل",
+      "en": "The One Who Holds It"
+     },
+     "tagline": {
+      "ar": "إنت اللي بيخلي الشكل النهائي يبان حلو.",
+      "en": "You're the reason the final thing looks good."
+     },
+     "desc": {
+      "ar": "بتشوف اللي ناقص وبتعمله من غير ما حد يطلب، وبتفهم الشخص اللي قدامك قبل ما يتكلم. أغلب الشغل الحقيقي بيحصل في مكانك، بس اسمك ساعات بييجي في الآخر.",
+      "en": "You see what's missing and do it unasked, and you read the person in front of you before they speak. Most of the real work happens in your position, but your name sometimes comes last."
+     },
+     "advice": {
+      "ar": "قول اللي عملته بصوت عالي مرة واحدة على الأقل. مش تفاخر، ده إن الناس مابتعرفش اللي مابيتقال.",
+      "en": "Say what you did out loud at least once. That isn't bragging, it's that people don't know what isn't said."
+     },
+     "strengths": {
+      "ar": [
+       "بتخلي أي حد يبان أحسن",
+       "بتلقط اللي ناقص من غير كلام"
+      ],
+      "en": [
+       "You make everyone look better",
+       "You catch what's missing silently"
+      ]
+     },
+     "weaknesses": {
+      "ar": [
+       "بتشتغل أكتر من نصيبك",
+       "بتزعل لما محدش يلاحظ"
+      ],
+      "en": [
+       "You work beyond your share",
+       "You get hurt when nobody notices"
+      ]
+     }
+    },
+    {
+     "id": "spark",
+     "emoji": "✨",
+     "color": "#f59e0b",
+     "name": {
+      "ar": "اللي بيولّع الفكرة",
+      "en": "The Spark"
+     },
+     "tagline": {
+      "ar": "إنت بتبدأ الحكاية، وحد تاني بيكملها.",
+      "en": "You start the story; someone else finishes it."
+     },
+     "desc": {
+      "ar": "عندك الطاقة الأولى: الفكرة، الحماس، «تعالى نعملها». بتخلي الناس تتحرك، بس بتزهق بسرعة لما الشغل يبقى تفاصيل، فبتسيبها للي بيكمل. مش عيب، بس محتاج شريك بيكمل فعلاً.",
+      "en": "You carry the first energy: the idea, the hype, 'let's do it'. You get people moving, but you tire fast once it becomes detail, so you hand it on. Not a flaw, but it needs a partner who genuinely finishes."
+     },
+     "advice": {
+      "ar": "اختار مشروع واحد بس وتعهد بإنك تخلصه لحد آخر خطوة. مرة واحدة كفاية تعرف إنك تقدر.",
+      "en": "Pick one project and commit to the last step. Once is enough to know you can."
+     },
+     "strengths": {
+      "ar": [
+       "بتخلي الناس تبدأ",
+       "بتشوف الاحتمالات قبل حد"
+      ],
+      "en": [
+       "You get people to start",
+       "You see possibilities early"
+      ]
+     },
+     "weaknesses": {
+      "ar": [
+       "بتسيب الشغل في النص",
+       "بتوعد بأكتر من وقتك"
+      ],
+      "en": [
+       "You leave work half done",
+       "You promise more than your time"
+      ]
+     }
+    },
+    {
+     "id": "anchor",
+     "emoji": "⚓",
+     "color": "#8b5cf6",
+     "name": {
+      "ar": "اللي بيثبت",
+      "en": "The Anchor"
+     },
+     "tagline": {
+      "ar": "إنت اللي بيفضل موجود لما الحماس يخلص.",
+      "en": "You're the one still there after the excitement ends."
+     },
+     "desc": {
+      "ar": "مش أول واحد بيتكلم، بس آخر واحد بيمشي. بتفكر في النتائج، وبتفكر في الناس اللي هيتأثروا، وعشان كده بتوقف قرارات متسرعة. المشكلة إن الهدوء الزيادة بيخلي الناس تفتكرك مش مهتم.",
+      "en": "Not the first to speak, but the last to leave. You think about consequences and who gets affected, which is why you slow down rash calls. The trouble is that much calm reads as indifference."
+     },
+     "advice": {
+      "ar": "قول إنك مهتم بالكلام مش بس بالأفعال. جملة واحدة بتفرق مع الناس أكتر من عشر مواقف صامتة.",
+      "en": "Say you care, not only by doing. One sentence lands harder than ten silent rescues."
+     },
+     "strengths": {
+      "ar": [
+       "حد بيعتمد عليه فعلاً",
+       "بتوقف قرارات هتتندم عليها"
+      ],
+      "en": [
+       "You're genuinely reliable",
+       "You stop decisions people would regret"
+      ]
+     },
+     "weaknesses": {
+      "ar": [
+       "بتبان بارد وإنت مهتم",
+       "بتأجل قرار لحد ما يفوت وقته"
+      ],
+      "en": [
+       "You look cold while caring",
+       "You delay until the moment passes"
+      ]
+     }
+    }
+   ],
+   "questions": [
+    {
+     "q": {
+      "ar": "قعدة فيها ناس مش عارفهم. بتعمل إيه؟",
+      "en": "A room of strangers. You…"
+     },
+     "o": [
+      {
+       "t": {
+        "ar": "بتفتح كلام وبتعرف الناس بنفسك",
+        "en": "Open the conversation and introduce yourself"
+       },
+       "w": {
+        "lead": 2,
+        "spark": 1
+       }
+      },
+      {
+       "t": {
+        "ar": "بتقعد مع اللي شكله لوحده وتتكلم معاه",
+        "en": "Sit with whoever looks alone"
+       },
+       "w": {
+        "support": 2,
+        "anchor": 1
+       }
+      },
+      {
+       "t": {
+        "ar": "بتلاقي حاجة ناقصة وتظبطها",
+        "en": "Find something missing and fix it"
+       },
+       "w": {
+        "support": 2
+       }
+      },
+      {
+       "t": {
+        "ar": "بتقعد وتراقب لحد ما تفهم الجو",
+        "en": "Sit and read the room first"
+       },
+       "w": {
+        "anchor": 2
+       }
+      }
+     ]
+    },
+    {
+     "q": {
+      "ar": "في مشروع مشترك، دورك الطبيعي؟",
+      "en": "On a joint project, your natural role?"
+     },
+     "o": [
+      {
+       "t": {
+        "ar": "أوزع الشغل وأتابع",
+        "en": "Split the work and follow up"
+       },
+       "w": {
+        "lead": 2
+       }
+      },
+      {
+       "t": {
+        "ar": "أعمل الجزء اللي محدش عايزه",
+        "en": "Take the part nobody wants"
+       },
+       "w": {
+        "support": 2
+       }
+      },
+      {
+       "t": {
+        "ar": "أجيب الفكرة وأول دفعة حماس",
+        "en": "Bring the idea and the first push"
+       },
+       "w": {
+        "spark": 2
+       }
+      },
+      {
+       "t": {
+        "ar": "أمسك الجدول وأتأكد إن مفيش حاجة هتقع",
+        "en": "Hold the schedule and catch what falls"
+       },
+       "w": {
+        "anchor": 2
+       }
+      }
+     ]
+    },
+    {
+     "q": {
+      "ar": "الناس بتوصفك إزاي؟",
+      "en": "How do people describe you?"
+     },
+     "o": [
+      {
+       "t": {
+        "ar": "«ده اللي بيمشي الحكاية»",
+        "en": "'The one who moves things'"
+       },
+       "w": {
+        "lead": 2
+       }
+      },
+      {
+       "t": {
+        "ar": "«ده اللي بيسند»",
+        "en": "'The one who backs you up'"
+       },
+       "w": {
+        "support": 2
+       }
+      },
+      {
+       "t": {
+        "ar": "«ده اللي عنده أفكار»",
+        "en": "'The one with ideas'"
+       },
+       "w": {
+        "spark": 2
+       }
+      },
+      {
+       "t": {
+        "ar": "«ده اللي بيعتمد عليه»",
+        "en": "'The one you can count on'"
+       },
+       "w": {
+        "anchor": 2
+       }
+      }
+     ]
+    },
+    {
+     "q": {
+      "ar": "لما الشغل يبقى تفاصيل مملة، إنت…",
+      "en": "When the work turns into dull detail, you…"
+     },
+     "o": [
+      {
+       "t": {
+        "ar": "بكمّل عادي، ده جزء من الشغل",
+        "en": "Keep going, it's part of it"
+       },
+       "w": {
+        "anchor": 2,
+        "support": 1
+       }
+      },
+      {
+       "t": {
+        "ar": "بفقد الحماس وبفكر أسيب",
+        "en": "Lose interest and think of quitting"
+       },
+       "w": {
+        "spark": 2
+       }
+      },
+      {
+       "t": {
+        "ar": "بوزعها على حد وبكمل حاجة تانية",
+        "en": "Hand it off and move to something else"
+       },
+       "w": {
+        "lead": 2
+       }
+      },
+      {
+       "t": {
+        "ar": "بعملها وأنا ساكت عشان محدش يتضايق",
+        "en": "Do it quietly so nobody's bothered"
+       },
+       "w": {
+        "support": 2
+       }
+      }
+     ]
+    },
+    {
+     "q": {
+      "ar": "في لحظة خلاف، صوتك بيبقى إيه؟",
+      "en": "In a conflict, your voice is…"
+     },
+     "o": [
+      {
+       "t": {
+        "ar": "أعلى صوت وأوضح كلام",
+        "en": "The loudest and clearest"
+       },
+       "w": {
+        "lead": 2
+       }
+      },
+      {
+       "t": {
+        "ar": "بسكت وأحاول أهدي",
+        "en": "Quiet, trying to calm it"
+       },
+       "w": {
+        "support": 2
+       }
+      },
+      {
+       "t": {
+        "ar": "بحوّل الموضوع لحل عملي",
+        "en": "Turn it into a practical fix"
+       },
+       "w": {
+        "spark": 2,
+        "lead": 1
+       }
+      },
+      {
+       "t": {
+        "ar": "بستنى الكلام يخلص وأقول رأيي مرة",
+        "en": "Wait it out and say my view once"
+       },
+       "w": {
+        "anchor": 2
+       }
+      }
+     ]
+    },
+    {
+     "q": {
+      "ar": "إيه أصعب حاجة في الشغل مع حد؟",
+      "en": "What's hardest about working with someone?"
+     },
+     "o": [
+      {
+       "t": {
+        "ar": "إن محدش ياخد القرار",
+        "en": "Nobody takes the decision"
+       },
+       "w": {
+        "lead": 2
+       }
+      },
+      {
+       "t": {
+        "ar": "إن حد ياخد كل المساحة",
+        "en": "Someone takes all the space"
+       },
+       "w": {
+        "support": 2
+       }
+      },
+      {
+       "t": {
+        "ar": "إن الشغل يبقى بطيء",
+        "en": "How slow it gets"
+       },
+       "w": {
+        "spark": 2
+       }
+      },
+      {
+       "t": {
+        "ar": "إن حد يوعد بحاجة ومايعملهاش",
+        "en": "Someone promises and doesn't deliver"
+       },
+       "w": {
+        "anchor": 2
+       }
+      }
+     ]
+    },
+    {
+     "q": {
+      "ar": "لو اتعمل فيلم عن حياتك، إنت مين في الثنائي؟",
+      "en": "If a film were made of your life, which half are you?"
+     },
+     "o": [
+      {
+       "t": {
+        "ar": "اللي بيقف قدام الجمهور",
+        "en": "The one facing the crowd"
+       },
+       "w": {
+        "lead": 2
+       }
+      },
+      {
+       "t": {
+        "ar": "اللي بيظبط كل حاجة من ورا الكواليس",
+        "en": "The one running things backstage"
+       },
+       "w": {
+        "support": 2
+       }
+      },
+      {
+       "t": {
+        "ar": "اللي بيفتح كل باب جديد",
+        "en": "The one opening every new door"
+       },
+       "w": {
+        "spark": 2
+       }
+      },
+      {
+       "t": {
+        "ar": "اللي بيفضل موجود لما كل الناس تمشي",
+        "en": "The one still there when everyone leaves"
+       },
+       "w": {
+        "anchor": 2
+       }
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,496 @@
+{
+ "quizzes": [
+  {
+   "slug": "memory-style",
+   "cat": "challenge",
+   "emoji": "🗂️",
+   "title": {
+    "ar": "ذاكرتك بتشتغل إزاي؟",
+    "en": "How Does Your Memory Work?"
+   },
+   "desc": {
+    "ar": "فيه ناس بتفتكر الوش ومش الأسماء، وناس بتفتكر الأرقام ومش الموقف. ٧ أسئلة على نوع ذاكرتك.",
+    "en": "Some people remember faces and not names, others remember numbers and not the moment. Seven questions on your kind of memory."
+   },
+   "results": [
+    {
+     "id": "visual",
+     "emoji": "👁️",
+     "color": "#06b6d4",
+     "name": {
+      "ar": "بتفتكر بالشكل",
+      "en": "Visual Memory"
+     },
+     "tagline": {
+      "ar": "بتفتكر المكان والوش واللون، وبعدين الأسماء.",
+      "en": "You remember the place, the face, the colour. Names come later."
+     },
+     "desc": {
+      "ar": "دماغك بيخزن الصور الأول: شكل الأوضة، ترتيب الحاجات، الوش اللي شفته مرة. عشان كده بتضيع لما الأسماء تيجي من غير صورة، وبتبقى ممتاز في إنك تلاقي حاجة ضاعت أو تحس إن مكان اتغير.",
+      "en": "Your mind stores pictures first: the room, the order of things, a face seen once. That's why names without a picture slip, and why you're excellent at finding lost things or noticing a room changed."
+     },
+     "advice": {
+      "ar": "لما تسمع اسم جديد، اربطه بصورة في دماغك على طول. الاسم لوحده بيطير، الاسم مع صورة بيفضل.",
+      "en": "When you hear a new name, attach an image immediately. A name alone drifts; a name with a picture stays."
+     },
+     "strengths": {
+      "ar": [
+       "بتلقط التفاصيل البصرية بسرعة",
+       "بتفتكر الأماكن والطرق"
+      ],
+      "en": [
+       "You catch visual detail fast",
+       "You remember places and routes"
+      ]
+     },
+     "weaknesses": {
+      "ar": [
+       "بتنسى الأسماء",
+       "بتفتكر الشكل وتنسى الكلام"
+      ],
+      "en": [
+       "Names slip",
+       "You recall the look, not the words"
+      ]
+     }
+    },
+    {
+     "id": "verbal",
+     "emoji": "💬",
+     "color": "#8b5cf6",
+     "name": {
+      "ar": "بتفتكر بالكلام",
+      "en": "Verbal Memory"
+     },
+     "tagline": {
+      "ar": "بتفتكر الجملة نفسها، ونبرة الصوت.",
+      "en": "You remember the exact sentence, and the tone."
+     },
+     "desc": {
+      "ar": "بتفتكر اللي اتقال حرفياً، ومين قاله، وإمتى. ده بيخليك قوي في الامتحانات والكلام، وبيخليك كمان بتفتكر جملة ضايقتك من سنين كأنها لسه اتقالت.",
+      "en": "You remember what was said, word for word, who said it and when. It makes you strong in exams and arguments, and it also means a sentence that hurt you years ago arrives as if it were just said."
+     },
+     "advice": {
+      "ar": "لما جملة قديمة ترجع، اسأل: «مين قالها؟ وهل هو لسه شخص مهم؟» الجملة مش بتضعف، بس وزنها بيتغير.",
+      "en": "When an old sentence returns, ask: who said it, and do they still matter? The sentence doesn't fade, but its weight changes."
+     },
+     "strengths": {
+      "ar": [
+       "ذاكرة قوية للتفاصيل الكلامية",
+       "بتعرف تستشهد باللي اتقال"
+      ],
+      "en": [
+       "Strong recall of spoken detail",
+       "You can cite what was said"
+      ]
+     },
+     "weaknesses": {
+      "ar": [
+       "بتعيد جمل قديمة في دماغك",
+       "بتفتكر الكلام وتنسى الموقف كله"
+      ],
+      "en": [
+       "Old lines replay in your head",
+       "You keep the words and lose the situation"
+      ]
+     }
+    },
+    {
+     "id": "associative",
+     "emoji": "🔗",
+     "color": "#22c55e",
+     "name": {
+      "ar": "بتفتكر بالربط",
+      "en": "Associative Memory"
+     },
+     "tagline": {
+      "ar": "حاجة صغيرة بتفتح لك ملف كامل.",
+      "en": "One small thing opens a whole file."
+     },
+     "desc": {
+      "ar": "ريحة، أغنية، طعم، أو كلمة بتفتح موقف كامل بتفاصيله. ذاكرتك ماشية بالخيوط مش بالترتيب، فبتفتكر حاجات مفيش حد فاكرها، وبتنسى حاجات لازم تتقال في وقتها زي موعد أو رد.",
+      "en": "A smell, a song, a taste, or a word opens a whole scene in detail. Your memory runs on threads rather than order, so you recall things nobody else does, and forget things that needed to be said on time, like an appointment or a reply."
+     },
+     "advice": {
+      "ar": "خلي المواعيد بره دماغك: تذكير في التليفون. ذاكرتك ممتازة في المعنى وضعيفة في التوقيت، فماتحملش التوقيت لها.",
+      "en": "Keep appointments outside your head: a phone reminder. Your memory is excellent with meaning and weak with timing, so don't make it carry timing."
+     },
+     "strengths": {
+      "ar": [
+       "بتفتكر الإحساس والموقف كامل",
+       "بتوصل أفكار مفيش حد واصلها"
+      ],
+      "en": [
+       "You recall the whole feel of a moment",
+       "You connect ideas others miss"
+      ]
+     },
+     "weaknesses": {
+      "ar": [
+       "بتنسى المواعيد والمهام",
+       "بتوه في وسط حكاية"
+      ],
+      "en": [
+       "Appointments and tasks slip",
+       "You wander off mid-story"
+      ]
+     }
+    },
+    {
+     "id": "structured",
+     "emoji": "📋",
+     "color": "#f59e0b",
+     "name": {
+      "ar": "بتفتكر بالنظام",
+      "en": "Structured Memory"
+     },
+     "tagline": {
+      "ar": "بتفتكر لأنك رتبت، مش لأنك حفظت.",
+      "en": "You remember because you filed it, not because you memorised it."
+     },
+     "desc": {
+      "ar": "بتعتمد على قوائم، تصنيفات، وترتيب. لما الحاجة بتبقى مرتبة بتبقى ذاكرتك قوية جداً، ولما النظام يتكسر بتحس إن كل حاجة ضاعت. ده بيخليك منظم ومحسود، وبيخليك قلق لو حد غير ترتيبك.",
+      "en": "You rely on lists, categories and order. When things are filed your memory is very strong; when the system breaks everything feels lost. It makes you organised and envied, and anxious when someone moves your arrangement."
+     },
+     "advice": {
+      "ar": "سيب مساحة صغيرة للفوضى في نظامك: ملف اسمه «مش مرتب» بتحدده أسبوعياً. النظام اللي فيه مرونة بيعيش أطول.",
+      "en": "Leave a small allowance for mess: a file called 'unsorted' that you clear weekly. A system with flex lasts longer."
+     },
+     "strengths": {
+      "ar": [
+       "مش بتنسى حاجة مكتوبة",
+       "بتلاقي أي معلومة بسرعة"
+      ],
+      "en": [
+       "Nothing written is lost",
+       "You find information fast"
+      ]
+     },
+     "weaknesses": {
+      "ar": [
+       "بتتعب لو النظام اتكسر",
+       "بتعتمد على الورق أكتر من دماغك"
+      ],
+      "en": [
+       "A broken system wears you out",
+       "You lean on paper more than your head"
+      ]
+     }
+    }
+   ],
+   "questions": [
+    {
+     "q": {
+      "ar": "شخص قابلته مرة واحدة. بتفتكر إيه عنه؟",
+      "en": "Someone you met once. What do you remember?"
+     },
+     "o": [
+      {
+       "t": {
+        "ar": "شكله ولبسه",
+        "en": "Their look and clothes"
+       },
+       "w": {
+        "visual": 2
+       }
+      },
+      {
+       "t": {
+        "ar": "كلامه بالظبط",
+        "en": "Exactly what they said"
+       },
+       "w": {
+        "verbal": 2
+       }
+      },
+      {
+       "t": {
+        "ar": "إحساس الموقف والجو",
+        "en": "The feel of the moment"
+       },
+       "w": {
+        "associative": 2
+       }
+      },
+      {
+       "t": {
+        "ar": "اسمه ومكان شغله",
+        "en": "Their name and where they work"
+       },
+       "w": {
+        "structured": 2
+       }
+      }
+     ]
+    },
+    {
+     "q": {
+      "ar": "ضاع منك حاجة في البيت. بتعمل إيه؟",
+      "en": "Something's lost at home. You…"
+     },
+     "o": [
+      {
+       "t": {
+        "ar": "بتتصور آخر مكان شفتها فيه",
+        "en": "Picture the last place you saw it"
+       },
+       "w": {
+        "visual": 2
+       }
+      },
+      {
+       "t": {
+        "ar": "بتفتكر آخر مرة حد قال فين حطها",
+        "en": "Recall who last said where it was"
+       },
+       "w": {
+        "verbal": 2
+       }
+      },
+      {
+       "t": {
+        "ar": "بتمشي على الخيوط: مين كان موجود وإيه اللي حصل",
+        "en": "Follow the thread: who was there, what happened"
+       },
+       "w": {
+        "associative": 2
+       }
+      },
+      {
+       "t": {
+        "ar": "بتراجع الأماكن اللي بتتحط فيها عادةً",
+        "en": "Check the usual places in order"
+       },
+       "w": {
+        "structured": 2
+       }
+      }
+     ]
+    },
+    {
+     "q": {
+      "ar": "بتذاكر أو بتتعلم حاجة جديدة إزاي؟",
+      "en": "How do you study or learn something new?"
+     },
+     "o": [
+      {
+       "t": {
+        "ar": "برسم أو بعمل خرائط ومخططات",
+        "en": "Draw or make diagrams"
+       },
+       "w": {
+        "visual": 2
+       }
+      },
+      {
+       "t": {
+        "ar": "بقرا بصوت عالي أو بشرح لنفسي",
+        "en": "Read aloud or explain to myself"
+       },
+       "w": {
+        "verbal": 2
+       }
+      },
+      {
+       "t": {
+        "ar": "بربطها بحاجة أعرفها",
+        "en": "Link it to something I know"
+       },
+       "w": {
+        "associative": 2
+       }
+      },
+      {
+       "t": {
+        "ar": "بعمل ملخص ونقاط مرتبة",
+        "en": "Make a tidy summary"
+       },
+       "w": {
+        "structured": 2
+       }
+      }
+     ]
+    },
+    {
+     "q": {
+      "ar": "إيه أكتر حاجة بتنسيها؟",
+      "en": "What do you forget most?"
+     },
+     "o": [
+      {
+       "t": {
+        "ar": "الأسماء",
+        "en": "Names"
+       },
+       "w": {
+        "visual": 2,
+        "associative": 1
+       }
+      },
+      {
+       "t": {
+        "ar": "الأرقام والتواريخ",
+        "en": "Numbers and dates"
+       },
+       "w": {
+        "associative": 2
+       }
+      },
+      {
+       "t": {
+        "ar": "الكلام اللي وعدت بيه",
+        "en": "Things I promised"
+       },
+       "w": {
+        "structured": 2,
+        "associative": 1
+       }
+      },
+      {
+       "t": {
+        "ar": "المواعيد",
+        "en": "Appointments"
+       },
+       "w": {
+        "associative": 2,
+        "visual": 1
+       }
+      }
+     ]
+    },
+    {
+     "q": {
+      "ar": "لما تفتكر موقف من سنين، إيه أول حاجة بترجعلك؟",
+      "en": "Recalling a scene from years ago, what returns first?"
+     },
+     "o": [
+      {
+       "t": {
+        "ar": "صورة المكان",
+        "en": "A picture of the place"
+       },
+       "w": {
+        "visual": 2
+       }
+      },
+      {
+       "t": {
+        "ar": "جملة اتقالت",
+        "en": "A sentence said"
+       },
+       "w": {
+        "verbal": 2
+       }
+      },
+      {
+       "t": {
+        "ar": "إحساس أو ريحة",
+        "en": "A feeling or a smell"
+       },
+       "w": {
+        "associative": 2
+       }
+      },
+      {
+       "t": {
+        "ar": "التاريخ والمكان بالترتيب",
+        "en": "The date and place, in order"
+       },
+       "w": {
+        "structured": 2
+       }
+      }
+     ]
+    },
+    {
+     "q": {
+      "ar": "حد غير ترتيب حاجاتك. إحساسك؟",
+      "en": "Someone rearranged your things. How does it feel?"
+     },
+     "o": [
+      {
+       "t": {
+        "ar": "مش حاسس بفرق، بفتكر بالشكل العام",
+        "en": "No big deal, I work off the general look"
+       },
+       "w": {
+        "visual": 2
+       }
+      },
+      {
+       "t": {
+        "ar": "بسأل مين عمل كده وليه",
+        "en": "I ask who did it and why"
+       },
+       "w": {
+        "verbal": 2
+       }
+      },
+      {
+       "t": {
+        "ar": "بنسى أصلاً إني مرتبها",
+        "en": "I forget I had arranged them"
+       },
+       "w": {
+        "associative": 2
+       }
+      },
+      {
+       "t": {
+        "ar": "بتضايق جداً وبعيد الترتيب",
+        "en": "It bothers me a lot and I redo it"
+       },
+       "w": {
+        "structured": 2
+       }
+      }
+     ]
+    },
+    {
+     "q": {
+      "ar": "إيه اللي بيخلي المعلومة تثبت في دماغك؟",
+      "en": "What makes information stick for you?"
+     },
+     "o": [
+      {
+       "t": {
+        "ar": "إني أشوفها مرة واحدة واضحة",
+        "en": "Seeing it once, clearly"
+       },
+       "w": {
+        "visual": 2
+       }
+      },
+      {
+       "t": {
+        "ar": "إني أسمعها بصوت عالي",
+        "en": "Hearing it spoken"
+       },
+       "w": {
+        "verbal": 2
+       }
+      },
+      {
+       "t": {
+        "ar": "إني أربطها بحاجة حصلت معايا",
+        "en": "Linking it to something that happened to me"
+       },
+       "w": {
+        "associative": 2
+       }
+      },
+      {
+       "t": {
+        "ar": "إني أكتبها في مكان مرتب",
+        "en": "Writing it somewhere organised"
+       },
+       "w": {
+        "structured": 2
+       }
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,496 @@
+{
+ "quizzes": [
+  {
+   "slug": "logic-traps",
+   "cat": "logic",
+   "emoji": "🧠",
+   "title": {
+    "ar": "بتفكر ولا بتخمّن؟",
+    "en": "Thinking or Guessing?"
+   },
+   "desc": {
+    "ar": "دماغك بتاخد طرق مختصرة، وده مفيد غالباً وبيغلط ساعات. ٧ أسئلة على طريقة تفكيرك.",
+    "en": "Your brain takes shortcuts. Usually useful, sometimes wrong. Seven questions on how you reason."
+   },
+   "results": [
+    {
+     "id": "systematic",
+     "emoji": "🧮",
+     "color": "#22c55e",
+     "name": {
+      "ar": "بتحسبها خطوة خطوة",
+      "en": "Step by Step"
+     },
+     "tagline": {
+      "ar": "بتفكك المشكلة قبل ما تجاوب.",
+      "en": "You break the problem down before answering."
+     },
+     "desc": {
+      "ar": "قبل ما تقرر، بتفصل اللي عارفه عن اللي بتفترضه، وبتدور على الحالة اللي تكسر كلامك. ده بيمنع عنك أخطاء كتير، بس بيخليك بطيء في مواقف محتاجة رد في ثانية، وساعات بتفكر أكتر من اللازم في قرارات تافهة.",
+      "en": "Before deciding, you separate what you know from what you assume, and look for the case that breaks your answer. It saves you a lot of errors, but it makes you slow in moments that need a quick reply, and you sometimes overthink trivial choices."
+     },
+     "advice": {
+      "ar": "حدد مسبقاً القرارات اللي مش مستاهلة تحليل (إيه نأكل، أنهي فيلم) وخدها في ١٠ ثواني. وفّر طاقتك للقرارات الكبيرة.",
+      "en": "Decide in advance which choices don't deserve analysis (what to eat, which film) and take them in ten seconds. Save your energy for the big ones."
+     },
+     "strengths": {
+      "ar": [
+       "أخطاؤك قليلة",
+       "بتعرف تشرح أسبابك"
+      ],
+      "en": [
+       "You make few errors",
+       "You can explain your reasoning"
+      ]
+     },
+     "weaknesses": {
+      "ar": [
+       "بتاخد وقت أطول",
+       "ساعات بتوقف تماماً لو البيانات ناقصة"
+      ],
+      "en": [
+       "You take longer",
+       "You stall completely when data is missing"
+      ]
+     }
+    },
+    {
+     "id": "intuitive",
+     "emoji": "⚡",
+     "color": "#f59e0b",
+     "name": {
+      "ar": "بتاخدها بالإحساس",
+      "en": "Gut First"
+     },
+     "tagline": {
+      "ar": "قرارك بيوصلك قبل ما تعرف سببه.",
+      "en": "Your decision arrives before you know the reason."
+     },
+     "desc": {
+      "ar": "بتقرأ الموقف بسرعة من غير ما تفكك أسبابه، وكثير من الأوقات بتبقى صح لأن خبرتك مخزنة في مكان مش بتروح له بالكلام. المشكلة إن الإحساس بيتأثر بحاجات مالهاش علاقة: مزاجك، آخر حاجة سمعتها، وشكل اللي قدامك.",
+      "en": "You read situations fast without unpacking them, and often you're right because your experience is stored somewhere speech doesn't reach. The trouble is the gut is swayed by irrelevant things: your mood, the last thing you heard, how someone looks."
+     },
+     "advice": {
+      "ar": "سيب قرارك زي ما هو، بس اسأل نفسك سؤال واحد: «إيه اللي لو طلع غلط يخلي القرار ده غلط؟» مش هتغير رأيك، بس هتعرف إنت مبني على إيه.",
+      "en": "Keep the decision, but ask one question: what would have to be true for this to be wrong? You won't change your mind, you'll just know what it rests on."
+     },
+     "strengths": {
+      "ar": [
+       "سريع في المواقف الحرجة",
+       "بتلقط النية من ورا الكلام"
+      ],
+      "en": [
+       "Fast in critical moments",
+       "You catch intent behind words"
+      ]
+     },
+     "weaknesses": {
+      "ar": [
+       "بتغلط لما الموضوع محتاج حساب",
+       "بتدافع عن قرار مش عارف سببه"
+      ],
+      "en": [
+       "You slip when numbers matter",
+       "You defend a choice you can't explain"
+      ]
+     }
+    },
+    {
+     "id": "evidence",
+     "emoji": "🔍",
+     "color": "#8b5cf6",
+     "name": {
+      "ar": "بتسأل عن الدليل",
+      "en": "Show Me"
+     },
+     "tagline": {
+      "ar": "«مين قال؟ وإيه اللي بيخليك تقول كده؟»",
+      "en": "\"Who said that, and why would it be true?\""
+     },
+     "desc": {
+      "ar": "مش بتقبل الكلام لأنه منتشر أو لأن ناس كتير بتقوله. بتسأل عن المصدر، وبتفرّق بين رأي وواقعة. ده بيحميك من كلام كتير غلط، بس بيخلي ناس تحس إنك بتحقق معاهم بدل ما تتكلم معاهم.",
+      "en": "You don't accept something because it's everywhere or many people repeat it. You ask about the source and separate opinion from fact. It protects you from a lot of nonsense, but it makes people feel interrogated instead of talked to."
+     },
+     "advice": {
+      "ar": "في الكلام العادي، سيب التحقق للآخر. اسأل «إنت شايف إيه؟» الأول، والدليل ييجي لو الموضوع يستاهل.",
+      "en": "In ordinary conversation, hold the check. Ask 'what do you think?' first, and bring evidence only if it matters."
+     },
+     "strengths": {
+      "ar": [
+       "مش بتتأثر بالكلام المتكرر",
+       "بتفرّق بين الرأي والحقيقة"
+      ],
+      "en": [
+       "Repetition doesn't move you",
+       "You tell opinion from fact"
+      ]
+     },
+     "weaknesses": {
+      "ar": [
+       "بتبان بارد في كلام ودّي",
+       "بتطلب دليل في مواقف محتاجة طمأنة"
+      ],
+      "en": [
+       "You seem cold in warm moments",
+       "You ask for proof where comfort was needed"
+      ]
+     }
+    },
+    {
+     "id": "social",
+     "emoji": "👥",
+     "color": "#06b6d4",
+     "name": {
+      "ar": "بتفكر باللي حواليك",
+      "en": "Social Reasoning"
+     },
+     "tagline": {
+      "ar": "قرارك بيتأثر برأي اللي حواليك، وإنت مش حاسس.",
+      "en": "Your call shifts with the room, and you don't notice."
+     },
+     "desc": {
+      "ar": "بتفكر بذكاء، بس في وسط ناس بتفكيرك بيتحرك ناحيتهم: لو الكل متفق، بتبدأ تشك في اعتراضك، ولو حد واثق أوي، بتبطّل تسأل. مش ضعف شخصية، ده دماغ بتحسب التكلفة الاجتماعية قبل الحقيقة.",
+      "en": "You reason well, but in a group your thinking drifts toward theirs: if everyone agrees you start doubting your objection, and if someone is very confident you stop asking. It isn't weak character, it's a mind pricing social cost above accuracy."
+     },
+     "advice": {
+      "ar": "اكتب رأيك قبل ما تسمع آراء الباقي. اللي مكتوب قبل الاجتماع بيبان بعده، والباقي بيتغير من غير ما تلاحظ.",
+      "en": "Write your view before hearing anyone else's. What's written before the meeting is still visible after it; the rest moves without you noticing."
+     },
+     "strengths": {
+      "ar": [
+       "بتفهم اللي حواليك بسرعة",
+       "بتعرف توصل اتفاق"
+      ],
+      "en": [
+       "You read the room fast",
+       "You can reach agreement"
+      ]
+     },
+     "weaknesses": {
+      "ar": [
+       "بتسيب رأيك الصح بسرعة",
+       "بتوافق في الاجتماع وتزعل بعده"
+      ],
+      "en": [
+       "You drop a right answer too fast",
+       "You agree in the meeting and resent it after"
+      ]
+     }
+    }
+   ],
+   "questions": [
+    {
+     "q": {
+      "ar": "حد قالك حاجة غريبة في قعدة. أول حاجة في دماغك؟",
+      "en": "Someone says something odd at a gathering. First thought?"
+     },
+     "o": [
+      {
+       "t": {
+        "ar": "إيه دليله على الكلام ده؟",
+        "en": "What's their evidence?"
+       },
+       "w": {
+        "evidence": 2
+       }
+      },
+      {
+       "t": {
+        "ar": "مين تاني متفق معاه؟",
+        "en": "Who else agrees with them?"
+       },
+       "w": {
+        "social": 2
+       }
+      },
+      {
+       "t": {
+        "ar": "حاسس إنه صح من غير ما أعرف ليه",
+        "en": "Feels right without knowing why"
+       },
+       "w": {
+        "intuitive": 2
+       }
+      },
+      {
+       "t": {
+        "ar": "خليني أفككها جزء جزء",
+        "en": "Let me break it down"
+       },
+       "w": {
+        "systematic": 2
+       }
+      }
+     ]
+    },
+    {
+     "q": {
+      "ar": "قرار مهم ومعلوماتك ناقصة. بتعمل إيه؟",
+      "en": "An important decision with missing information. You…"
+     },
+     "o": [
+      {
+       "t": {
+        "ar": "بجمع اللي ناقص قبل ما أقرر",
+        "en": "Collect what's missing before deciding"
+       },
+       "w": {
+        "systematic": 2
+       }
+      },
+      {
+       "t": {
+        "ar": "بقرر وأنا حاسس إنه الاتجاه الصح",
+        "en": "Decide on the feel of it"
+       },
+       "w": {
+        "intuitive": 2
+       }
+      },
+      {
+       "t": {
+        "ar": "بدور على حد عنده تجربة مشابهة",
+        "en": "Find someone with a similar case"
+       },
+       "w": {
+        "evidence": 2,
+        "social": 1
+       }
+      },
+      {
+       "t": {
+        "ar": "بسأل الناس وأمشي مع الأغلبية",
+        "en": "Ask around and go with the majority"
+       },
+       "w": {
+        "social": 2
+       }
+      }
+     ]
+    },
+    {
+     "q": {
+      "ar": "في اجتماع، رأيك ضد رأي الكل. بتعمل إيه؟",
+      "en": "In a meeting your view is against everyone's. You…"
+     },
+     "o": [
+      {
+       "t": {
+        "ar": "بقول رأيي وأسبابي وأسيبهم يقرروا",
+        "en": "State my view and reasons, then let them decide"
+       },
+       "w": {
+        "systematic": 2,
+        "evidence": 1
+       }
+      },
+      {
+       "t": {
+        "ar": "بسكت وبقول لنفسي مش مهم",
+        "en": "Stay quiet and tell myself it doesn't matter"
+       },
+       "w": {
+        "social": 2
+       }
+      },
+      {
+       "t": {
+        "ar": "بحس إن حد فيهم شايف حاجة أنا مش شايفها",
+        "en": "Feel someone sees something I don't"
+       },
+       "w": {
+        "social": 1,
+        "intuitive": 1
+       }
+      },
+      {
+       "t": {
+        "ar": "بسأل: مين قال الكلام ده الأول؟",
+        "en": "Ask: who first said this?"
+       },
+       "w": {
+        "evidence": 2
+       }
+      }
+     ]
+    },
+    {
+     "q": {
+      "ar": "إزاي بتعرف إن خبر على الإنترنت صح؟",
+      "en": "How do you know a piece of news is true?"
+     },
+     "o": [
+      {
+       "t": {
+        "ar": "بدور على المصدر الأصلي",
+        "en": "Find the original source"
+       },
+       "w": {
+        "evidence": 2
+       }
+      },
+      {
+       "t": {
+        "ar": "بقارن أكتر من مصدر",
+        "en": "Compare more than one source"
+       },
+       "w": {
+        "systematic": 2
+       }
+      },
+      {
+       "t": {
+        "ar": "لو حسيت إنه منطقي صدقته",
+        "en": "If it feels plausible I believe it"
+       },
+       "w": {
+        "intuitive": 2
+       }
+      },
+      {
+       "t": {
+        "ar": "لو ناس كتير بتنشره يبقى غالباً صح",
+        "en": "If many share it, probably true"
+       },
+       "w": {
+        "social": 2
+       }
+      }
+     ]
+    },
+    {
+     "q": {
+      "ar": "غلطت في حاجة قدام ناس. بترد إزاي؟",
+      "en": "You got something wrong in front of others. You…"
+     },
+     "o": [
+      {
+       "t": {
+        "ar": "بقول إني غلطت وأصحح",
+        "en": "Say I was wrong and correct it"
+       },
+       "w": {
+        "systematic": 2
+       }
+      },
+      {
+       "t": {
+        "ar": "بحاول أشرح إزاي وصلت للنتيجة",
+        "en": "Explain how I got there"
+       },
+       "w": {
+        "evidence": 2
+       }
+      },
+      {
+       "t": {
+        "ar": "بحس بإحراج وبسكت",
+        "en": "Feel embarrassed and go quiet"
+       },
+       "w": {
+        "social": 2
+       }
+      },
+      {
+       "t": {
+        "ar": "بعديها بسرعة وبكمل",
+        "en": "Shrug it off and move on"
+       },
+       "w": {
+        "intuitive": 2
+       }
+      }
+     ]
+    },
+    {
+     "q": {
+      "ar": "مشكلة في شغلك، ومفيش حل واضح. أول خطوة؟",
+      "en": "A problem at work with no clear fix. First step?"
+     },
+     "o": [
+      {
+       "t": {
+        "ar": "أكتب المشكلة وأقسّمها",
+        "en": "Write it down and split it up"
+       },
+       "w": {
+        "systematic": 2
+       }
+      },
+      {
+       "t": {
+        "ar": "أجرب حل بسرعة وأشوف",
+        "en": "Try a fix fast and see"
+       },
+       "w": {
+        "intuitive": 2
+       }
+      },
+      {
+       "t": {
+        "ar": "أشوف حد مرّ بنفس المشكلة",
+        "en": "Find someone who's been through it"
+       },
+       "w": {
+        "evidence": 2
+       }
+      },
+      {
+       "t": {
+        "ar": "أجمع الفريق ونتكلم",
+        "en": "Gather the team and talk"
+       },
+       "w": {
+        "social": 2
+       }
+      }
+     ]
+    },
+    {
+     "q": {
+      "ar": "إيه أكتر حاجة بتخليك تغير رأيك؟",
+      "en": "What most makes you change your mind?"
+     },
+     "o": [
+      {
+       "t": {
+        "ar": "دليل واضح يخالف اللي أنا شايفه",
+        "en": "Clear evidence against my view"
+       },
+       "w": {
+        "evidence": 2
+       }
+      },
+      {
+       "t": {
+        "ar": "إني أفكر فيها تاني لوحدي",
+        "en": "Thinking it through alone again"
+       },
+       "w": {
+        "systematic": 2
+       }
+      },
+      {
+       "t": {
+        "ar": "حد أثق في حكمه يقولي رأيه",
+        "en": "Someone I trust telling me their view"
+       },
+       "w": {
+        "social": 2
+       }
+      },
+      {
+       "t": {
+        "ar": "إحساسي إن الحاجة مش مظبوطة",
+        "en": "A feeling that something's off"
+       },
+       "w": {
+        "intuitive": 2
+       }
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
