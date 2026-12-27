@@ -88,6 +88,20 @@ function adSlot() {
   return `<div class="ad-slot" aria-hidden="true">${inner}</div>`;
 }
 
+function quizIndex() {
+  const quizzes = readAll().slice().sort((a, b) => a.cat.localeCompare(b.cat) || a.slug.localeCompare(b.slug));
+  const byCat = new Map();
+  for (const q of quizzes) {
+    if (!byCat.has(q.cat)) byCat.set(q.cat, []);
+    byCat.get(q.cat).push(q);
+  }
+  const groups = [...byCat.entries()].map(([cat, list]) =>
+    `<div class="qi-group"><h3>${cat}</h3><ul>` +
+    list.map(q => `<li><a href="/q/${q.slug}/">${q.emoji} ${q.title.ar}</a></li>`).join("") +
+    `</ul></div>`).join("");
+  return `<nav class="quiz-index" aria-label="كل الاختبارات"><h2>كل الاختبارات — All quizzes</h2>${groups}</nav>`;
+}
+
 function html(template, q) {
   const m = pageMeta(q);
   const url = q ? `${SITE}/q/${q.slug}/` : `${SITE}/`;
@@ -97,7 +111,8 @@ function html(template, q) {
     .replaceAll("{{URL}}", url)
     .replaceAll("{{OGIMAGE}}", `${SITE}/og/home.png`)
     .replaceAll("{{QUIZ}}", q ? q.slug : "")
-    .replaceAll("{{ADSLOT}}", adSlot());
+    .replaceAll("{{ADSLOT}}", adSlot())
+    .replaceAll("{{QUIZINDEX}}", q ? "" : quizIndex());
 }
 
 function legalPages(cssHash) {
