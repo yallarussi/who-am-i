@@ -75,15 +75,15 @@ function adSlot() {
   const cfg = JSON.parse(fs.readFileSync(p, "utf8"));
   const units = Array.isArray(cfg.units) ? cfg.units : (cfg.key ? [{ key: cfg.key, w: 300, h: 250, src: cfg.src }] : []);
   if (!units.length) return "";
-  // each unit runs in its own srcdoc iframe: Adsterra's atOptions is a page global, so two units
-  // on one page would otherwise overwrite each other and only one would ever render.
+  // Inline tags, one after another. Adsterra's publisher terms forbid placing the ad tag inside an
+  // iframe without their written consent, and their banner script reads the atOptions global when it
+  // runs, so sequential inline pairs work without any iframe wrapper.
   const inner = units.map(u => {
-    const doc = '<!doctype html><html><body style="margin:0;overflow:hidden">'
+    const src2 = (u.src || "https://bicea.org/22/") + u.key;
+    return `<div class="ad-unit" data-size="${u.w}x${u.h}">`
       + "<script>atOptions={'key':'" + u.key + "','format':'iframe','height':" + u.h + ",'width':" + u.w + ",'params':{}};<\/script>"
-      + '<script async data-cfasync="false" src="' + (u.src || "https://bicea.org/22/") + u.key + '"><\/script>'
-      + '</body></html>';
-    const esc = doc.replace(/&/g, "&amp;").replace(/"/g, "&quot;");
-    return `<div class="ad-unit" data-size="${u.w}x${u.h}"><iframe title="ad" width="${u.w}" height="${u.h}" style="border:0;max-width:100%;display:block" srcdoc="${esc}"></iframe></div>`;
+      + '<script data-cfasync="false" src="' + src2 + '"><\/script>'
+      + "</div>";
   }).join("");
   return `<div class="ad-slot" aria-hidden="true">${inner}</div>`;
 }

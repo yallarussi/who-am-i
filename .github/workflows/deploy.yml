@@ -56,7 +56,9 @@ jobs:
             echo "ad units configured: $UNITS"
             FOUND=$(grep -o 'data-size=' dist/index.html | wc -l)
             test "$FOUND" -eq "$UNITS" || fail "landing page has $FOUND ad units, expected $UNITS"
-            grep -q 'srcdoc=' dist/index.html || fail "ad units must each run in their own iframe"
+            test "$(grep -o 'data-size=' dist/index.html | wc -l)" -eq "$UNITS" || fail "landing page ad unit count mismatch"
+            if grep -q 'srcdoc=' dist/index.html; then fail "ad tags must not be placed inside an iframe (Adsterra publisher terms 4.7)"; fi
+            grep -q 'bicea.org/22/' dist/index.html || fail "ad script src missing from the landing page"
           fi
           BYTES=$(wc -c < dist/data/quizzes.json)
           echo "data bundle bytes: $BYTES"
