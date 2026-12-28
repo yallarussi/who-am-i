@@ -51,6 +51,9 @@ jobs:
           grep -q '/privacy/' dist/sitemap.xml || fail "sitemap is missing /privacy/"
           grep -q '/terms/'   dist/sitemap.xml || fail "sitemap is missing /terms/"
           grep -q 'site-foot' dist/index.html || fail "site footer (legal links) missing from the landing page"
+          QLINKS=$(grep -o 'href="/q/[^"]*"' dist/q/mental-age/index.html | wc -l)
+          echo "internal quiz links on a quiz page: $QLINKS"
+          test "$QLINKS" -ge 4 || fail "quiz pages must link to other quizzes ($QLINKS links found)"
           LINKS=$(grep -o 'href="/q/[^"]*"' dist/index.html | wc -l)
           echo "static quiz links on the landing page: $LINKS"
           test "$LINKS" -eq "$QUIZZES" || fail "landing page has $LINKS static quiz links, expected $QUIZZES (internal pages must be crawlable without JS)"

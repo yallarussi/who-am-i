@@ -102,6 +102,15 @@ function quizIndex() {
   return `<nav class="quiz-index" aria-label="كل الاختبارات"><h2>كل الاختبارات — All quizzes</h2>${groups}</nav>`;
 }
 
+function relatedLinks(q) {
+  const all = readAll().filter(x => x.slug !== q.slug);
+  const same = all.filter(x => x.cat === q.cat);
+  const rest = all.filter(x => x.cat !== q.cat);
+  const pick = [...same.slice(0, 4), ...rest.slice(0, 2)];
+  const items = pick.map(x => `<li><a href="/q/${x.slug}/">${x.emoji} ${x.title.ar}</a></li>`).join("");
+  return `<nav class="related" aria-label="اختبارات تانية"><h2>اختبارات تانية — More quizzes</h2><ul>${items}</ul><p><a href="/">كل الاختبارات</a></p></nav>`;
+}
+
 function html(template, q) {
   const m = pageMeta(q);
   const url = q ? `${SITE}/q/${q.slug}/` : `${SITE}/`;
@@ -112,7 +121,8 @@ function html(template, q) {
     .replaceAll("{{OGIMAGE}}", `${SITE}/og/home.png`)
     .replaceAll("{{QUIZ}}", q ? q.slug : "")
     .replaceAll("{{ADSLOT}}", adSlot())
-    .replaceAll("{{QUIZINDEX}}", q ? "" : quizIndex());
+    .replaceAll("{{QUIZINDEX}}", q ? "" : quizIndex())
+    .replaceAll("{{RELATED}}", q ? relatedLinks(q) : "");
 }
 
 function legalPages(cssHash) {
